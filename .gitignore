@@ -1,10 +1,70 @@
-# Only public map packages, ROM-hacking files, and documentation belong in this repository.
-/*
-!/.gitignore
-!/Maps/
-!/Romhacking/
-!/First_Steps.md
-!/README.md
-!/LICENSE.txt
-First_Steps.md
-First_Steps.md
+# Generated builds, local dependencies, and preserved recovery material
+/build/
+/Android/build/
+/Android/original/
+/Android/AndroidManifest.xml.orig
+/Tools/
+/Releases/
+/Archive/
+/Archive.zip
+/Assets/artwork/welcome-bottom-prompt.txt
+**/__pycache__/
+*.py[cod]
+*.class
+
+# Private development files
+AGENTS.md
+AGENTS.override.md
+CLAUDE.md
+Claude.md
+GEMINI.md
+.cursorrules
+.cursorignore
+.cursorindexingignore
+.windsurfrules
+.aider*
+.clinerules
+.roorules
+.continueignore
+/Agents/
+.agents/
+.codex/
+.claude/
+.gemini/
+.cursor/
+.windsurf/
+.continue/
+.aider/
+.cline/
+.roo/
+.ai/
+.prompts/
+
+# Private development configuration
+.github/agents/
+.github/prompts/
+.github/instructions/
+.github/copilot-instructions.md
+
+# Private notes, experiments, and reports
+.private/
+.local/
+.dev-notes/
+.scratch/
+
+# Local environment and signing configuration
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p12
+
+# ROMs, saves, and memory captures are supplied locally
+*.gba
+*.gbc
+*.nes
+*.nds
+*.iso
+*.sav
+*.state
