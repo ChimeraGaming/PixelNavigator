@@ -1,0 +1,257 @@
+Event group,First choice formation(s),First choice enemies,Second choice formation(s),Second choice enemies
+0,0,0: Silver Lobo,0,0: Silver Lobo
+1,2,"2: Guard, Guard",2,"2: Guard, Guard"
+2,1,"1: Silver Lobo, Silver Lobo",1,"1: Silver Lobo, Silver Lobo"
+3,41,"41: Silver Lobo, Guard, Guard",41,"41: Silver Lobo, Guard, Guard"
+4,84,"84: Megalodoth, Megalodoth, Guard, Guard",84,"84: Megalodoth, Megalodoth, Guard, Guard"
+5,17,"17: Megalodoth, Silver Lobo",17,"17: Megalodoth, Silver Lobo"
+6,4,"4: Silver Lobo, Silver Lobo, Guard Leader",4,"4: Silver Lobo, Silver Lobo, Guard Leader"
+7,38,"38: Nautiloid, Exocite",39,"39: Lesser Lopros, Exocite, Exocite"
+8,35,"35: Lesser Lopros, Lesser Lopros",37,"37: Nautiloid, Exocite, Lesser Lopros"
+9,40,40: Cadet,40,40: Cadet
+10,43,43: Merchant,43,43: Merchant
+11,64,64: Heavy Armor,64,64: Heavy Armor
+12,58,"58: Templar, Templar",62,"62: Doberman, Doberman, Doberman"
+13,63,"63: Soldier, Soldier, Soldier",60,"60: Soldier, Soldier, Soldier, Soldier"
+14,59,"59: Officer, Soldier, Soldier",59,"59: Officer, Soldier, Soldier"
+15,27,27: Magitek Armor,27,27: Magitek Armor
+16,25,"25: Imperial Soldier, Imperial Soldier, Magitek Armor",25,"25: Imperial Soldier, Imperial Soldier, Magitek Armor"
+17,34,"34: Magitek Armor, Magitek Armor",34,"34: Magitek Armor, Magitek Armor"
+18,79,"79: Opinicus Fish, Opinicus Fish",79,"79: Opinicus Fish, Opinicus Fish"
+19,47,"47: Actinian, Actinian, Actinian",82,82: Anguiform
+20,86,"86: Anguiform, Actinian, Aspiran",86,"86: Anguiform, Actinian, Aspiran"
+21,83,"83: Anguiform, Anguiform",67,"67: Actinian, Actinian, Actinian, Aspiran, Aspiran"
+22,91,"91: Corporal, Corporal, Corporal, Corporal",92,"92: Hunting Hound, Corporal, Corporal"
+23,89,"89: Fidor, Corporal",88,"88: Heavy Armor, Corporal, Corporal"
+24,87,87: Hell's Rider,87,87: Hell's Rider
+25,112,"112: Goetia, Stunner, Stunner",113,"113: Stunner, Goetia, Stunner, Stunner, Goetia"
+26,408,408: Mega Armor,408,408: Mega Armor
+27,418,418: Sergeant,418,418: Sergeant
+28,404,"404: Proto Armor, Onion Knight, Onion Knight",403,"403: Proto Armor, Proto Armor"
+29,115,"115: Belzecue, Belzecue, Sergeant, Sergeant",116,"116: Belzecue, Belzecue, Sergeant"
+30,157,"157: Imperial Elite, Imperial Elite, Imperial Elite",157,"157: Imperial Elite, Imperial Elite, Imperial Elite"
+31,158,"158: Balloon, Balloon, Balloon",159,"159: Balloon, Balloon, Balloon, Balloon, Balloon, Balloon"
+32,61,61: Satellite,61,61: Satellite
+33,122,122: Chaser,123,"123: Chaser, Onion Knight, Onion Knight, Onion Knight"
+34,476,476: Apparition,476,476: Apparition
+35,270,270: Gorgimera,270,270: Gorgimera
+36,313,"313: Pluto Armor, Schmidt",316,316: Weredragon
+37,170,170: Gigantos,170,170: Gigantos
+38,379,"379: Darkside, Darkside",380,"380: Darkside, Specter, Eukaryote, Eukaryote, Eukaryote"
+39,416,"416: Sergeant, Sergeant, Sergeant, Sergeant",416,"416: Sergeant, Sergeant, Sergeant, Sergeant"
+40,417,"417: Mega Armor, Proto Armor",417,"417: Mega Armor, Proto Armor"
+41,111,111: Magna Roader,117,"117: Magna Roader, Magna Roader"
+42,62,"62: Doberman, Doberman, Doberman",46,"46: Doberman, Doberman"
+43,412,"412: Imperial Soldier, Imperial Soldier",412,"412: Imperial Soldier, Imperial Soldier"
+44,410,"410: Templar, Templar, Imperial Soldier, Imperial Soldier",410,"410: Templar, Templar, Imperial Soldier, Imperial Soldier"
+45,411,"411: Balloon, Balloon, Balloon, Balloon",411,"411: Balloon, Balloon, Balloon, Balloon"
+46,409,409: Captain,409,409: Captain
+47,65,65: Ghost,66,"66: Ghost, Ghost, Ghost"
+48,496,496: Imperial Soldier,496,496: Imperial Soldier
+49,497,497: unnamed monster 378,497,497: unnamed monster 378
+50,498,498: unnamed monster 378,498,498: unnamed monster 378
+51,499,499: unnamed monster 366,499,499: unnamed monster 366
+52,500,500: unnamed monster 368,500,500: unnamed monster 368
+53,501,501: Zone Eater,501,501: Zone Eater
+54,502,502: unnamed monster 370,502,502: unnamed monster 370
+55,503,503: Officer,503,503: Officer
+56,504,504: ,504,"504: "
+57,505,505: Kefka,505,505: Kefka
+58,506,506: Level 60 Magic,506,506: Level 60 Magic
+59,507,507: Cadet,507,507: Cadet
+60,508,508: unnamed monster 375,508,508: unnamed monster 375
+61,509,509: unnamed monster 376,509,509: unnamed monster 376
+62,510,510: unnamed monster 379,510,510: unnamed monster 379
+63,511,511: Ultima Buster,511,511: Ultima Buster
+64,432,"432: Ymir, Ymir",432,"432: Ymir, Ymir"
+65,434,"434: Magitek Armor, Magitek Armor",434,"434: Magitek Armor, Magitek Armor"
+66,435,"435: Vargas, Ipooh, Ipooh",435,"435: Vargas, Ipooh, Ipooh"
+67,436,436: Tunnel Armor,436,436: Tunnel Armor
+68,437,437: Phantom Train,437,437: Phantom Train
+69,438,438: Dadaluma,438,438: Dadaluma
+70,439,439: Ifrit,439,439: Ifrit
+71,440,"440: Crane, Crane",440,"440: Crane, Crane"
+72,441,441: Number 024,441,441: Number 024
+73,442,"442: Number 128, Left Blade, Right Blade",442,"442: Number 128, Left Blade, Right Blade"
+74,443,443: Yeti,443,443: Yeti
+75,445,445: Guardian,445,445: Guardian
+76,446,446: Guardian,446,446: Guardian
+77,447,447: Frozen Esper,447,447: Frozen Esper
+78,448,448: Valigarmanda,448,448: Valigarmanda
+79,449,449: Flame Eater,449,449: Flame Eater
+80,450,450: Ultima Weapon,450,450: Ultima Weapon
+81,451,451: Nelapa,451,451: Nelapa
+82,452,452: Behemoth King,452,452: Behemoth King
+83,453,453: Kefka,453,453: Kefka
+84,454,"454: Tentacle, Tentacle, Tentacle, Tentacle",454,"454: Tentacle, Tentacle, Tentacle, Tentacle"
+85,455,455: Dullahan,455,455: Dullahan
+86,456,456: Chadarnook,456,456: Chadarnook
+87,457,457: Prometheus,457,457: Prometheus
+88,458,458: Earth Dragon,458,458: Earth Dragon
+89,459,"459: Air Force, Laser Gun, Missile Bay",459,"459: Air Force, Laser Gun, Missile Bay"
+90,460,"460: Curlax, Laragorn, Moebius",460,"460: Curlax, Laragorn, Moebius"
+91,461,461: Giant,461,461: Giant
+92,462,"462: Wrexsoul, Soul Saver, Soul Saver",462,"462: Wrexsoul, Soul Saver, Soul Saver"
+93,463,463: Deathgaze,463,463: Deathgaze
+94,464,"464: Hidon, Erebus, Erebus, Erebus, Erebus",464,"464: Hidon, Erebus, Erebus, Erebus, Erebus"
+95,465,465: Samurai Soul,465,465: Samurai Soul
+96,466,"466: Level 70 Magic, Level 70 Magic, Level 50 Magic",466,"466: Level 70 Magic, Level 70 Magic, Level 50 Magic"
+97,392,392: unnamed monster 378,392,392: unnamed monster 378
+98,468,468: Fiend,468,468: Fiend
+99,469,469: Goddess,469,469: Goddess
+100,470,470: Demon,470,470: Demon
+101,471,"471: Short Arm, Long Arm, Visage",471,"471: Short Arm, Long Arm, Visage"
+102,472,"472: Level 90 Magic, Level 60 Magic",472,"472: Level 90 Magic, Level 60 Magic"
+103,473,473: Ultros,473,473: Ultros
+104,474,474: Ultros,474,474: Ultros
+105,389,389: unnamed monster 379,389,389: unnamed monster 379
+106,390,390: unnamed monster 379,390,390: unnamed monster 379
+107,477,477: Ultros,477,477: Ultros
+108,478,"478: Level 40 Magic, Level 50 Magic, Level 60 Magic",478,"478: Level 40 Magic, Level 50 Magic, Level 60 Magic"
+109,479,479: Siegfried,479,479: Siegfried
+110,480,"480: Level 80 Magic, Level 80 Magic",480,"480: Level 80 Magic, Level 80 Magic"
+111,481,481: Holy Dragon,481,481: Holy Dragon
+112,482,482: Ultima Buster,482,482: Ultima Buster
+113,483,483: Master Tonberry,483,483: Master Tonberry
+114,484,"484: Inferno, Ketu, Rahu",484,"484: Inferno, Ketu, Rahu"
+115,485,"485: Imperial Soldier, Imperial Soldier, Imperial Soldier",485,"485: Imperial Soldier, Imperial Soldier, Imperial Soldier"
+116,433,"433: Angler Whelk, Angler Whelk",433,"433: Angler Whelk, Angler Whelk"
+117,444,444: Yeti,444,444: Yeti
+118,391,391: Imperial Soldier,391,391: Imperial Soldier
+119,487,487: Valigarmanda,487,487: Valigarmanda
+120,488,488: Valigarmanda,488,488: Valigarmanda
+121,384,384: unnamed monster 379,384,384: unnamed monster 379
+122,385,385: unnamed monster 379,385,385: unnamed monster 379
+123,386,386: unnamed monster 379,386,386: unnamed monster 379
+124,388,388: unnamed monster 371,388,388: unnamed monster 371
+125,387,387: Ultros,387,387: Ultros
+126,175,"175: Sky Armor, Sky Armor, Spitfire",176,"176: Sky Armor, Spitfire"
+127,393,393: unnamed monster 379,393,393: unnamed monster 379
+128,420,420: Humbaba,420,420: Humbaba
+129,421,421: Humbaba,421,421: Humbaba
+130,422,422: Humbaba,422,422: Humbaba
+131,423,423: Humbaba,423,423: Humbaba
+132,366,366: Ice Dragon,366,366: Ice Dragon
+133,367,367: Storm Dragon,367,367: Storm Dragon
+134,368,368: Earth Dragon,368,368: Earth Dragon
+135,369,369: Gold Dragon,369,369: Gold Dragon
+136,370,370: Skull Dragon,370,370: Skull Dragon
+137,371,371: Blue Dragon,371,371: Blue Dragon
+138,372,372: Red Dragon,372,372: Red Dragon
+139,481,481: Holy Dragon,481,481: Holy Dragon
+140,446,446: Guardian,446,446: Guardian
+141,419,419: Naude,419,419: Naude
+142,419,419: Naude,419,419: Naude
+143,419,419: Naude,419,419: Naude
+144,406,"406: Magna Roader, Magna Roader",407,"407: Magna Roader, Magna Roader, Magna Roader, Magna Roader"
+145,354,354: Magic Master,354,354: Magic Master
+146,288,"288: Misty, Misty",288,"288: Misty, Misty"
+147,289,"289: Rafflesia, Rafflesia, Rafflesia",289,"289: Rafflesia, Rafflesia, Rafflesia"
+148,290,290: Still Life,290,290: Still Life
+149,524,524: Ninja,524,524: Ninja
+150,211,"211: Nightwalker, Nightwalker, Nightwalker, Nightwalker",211,"211: Nightwalker, Nightwalker, Nightwalker, Nightwalker"
+151,287,"287: Blade Dancer, Coeurl Cat, Coeurl Cat, Coeurl Cat, Coeurl Cat",287,"287: Blade Dancer, Coeurl Cat, Coeurl Cat, Coeurl Cat, Coeurl Cat"
+152,235,"235: Tonberries, Tonberries, Tonberries",235,"235: Tonberries, Tonberries, Tonberries"
+153,515,515: Death Warden,515,515: Death Warden
+154,0,0: Silver Lobo,0,0: Silver Lobo
+155,0,0: Silver Lobo,0,0: Silver Lobo
+156,0,0: Silver Lobo,0,0: Silver Lobo
+157,0,0: Silver Lobo,0,0: Silver Lobo
+158,0,0: Silver Lobo,0,0: Silver Lobo
+159,0,0: Silver Lobo,0,0: Silver Lobo
+160,620,620: Earth Eater,620,620: Earth Eater
+161,621,621: Gargantua,621,621: Gargantua
+162,622,622: Malboro Menace,622,622: Malboro Menace
+163,623,623: Abyss Worm,623,623: Abyss Worm
+164,624,624: Dark Behemoth,624,624: Dark Behemoth
+165,625,"625: Flan Princess, Flan Princess, Flan Princess, Flan Princess, Flan Princess",625,"625: Flan Princess, Flan Princess, Flan Princess, Flan Princess, Flan Princess"
+166,626,626: Plague,626,626: Plague
+167,627,"627: Neslug, Neslug",627,"627: Neslug, Neslug"
+168,628,628: Omega Weapon,628,628: Omega Weapon
+169,629,629: Red Dragon,629,629: Red Dragon
+170,630,630: Blue Dragon,630,630: Blue Dragon
+171,631,631: Gold Dragon,631,631: Gold Dragon
+172,632,632: Skull Dragon,632,632: Skull Dragon
+173,633,633: Storm Dragon,633,633: Storm Dragon
+174,634,634: Earth Dragon,634,634: Earth Dragon
+175,635,635: Holy Dragon,635,635: Holy Dragon
+176,636,636: Ice Dragon,636,636: Ice Dragon
+177,637,637: Kaiser Dragon,637,637: Kaiser Dragon
+178,638,638: Gilgamesh,638,638: Gilgamesh
+179,639,639: Gigantuar,639,639: Gigantuar
+180,640,640: Leviathan,640,640: Leviathan
+181,221,221: Cactuar,643,643: Glutturn
+182,280,"280: Magna Roader, Magna Roader, Magna Roader",642,642: Glutturn
+183,400,"400: InnoSent, InnoSent, InnoSent",644,644: Glutturn
+184,449,449: Flame Eater,641,641: Glutturn
+185,37,"37: Nautiloid, Exocite, Lesser Lopros",576,576: Zurvan
+186,80,"80: Angel Whisper, Living Dead, Cloud, Cloud",581,"581: Vilia, Dark Force, Dark Force"
+187,110,"110: Hill Gigas, Harvester",579,579: Great Dragon
+188,126,126: Death Warden,642,642: Glutturn
+189,151,"151: Zombie Dragon, Outcast, Outcast",616,616: Maximera
+190,417,"417: Mega Armor, Proto Armor",597,"597: Dragon Aevis, Dragon Aevis"
+191,194,"194: Land Ray, Peeper, Peeper",623,623: Abyss Worm
+192,212,"212: Vector Chimera, Vector Chimera",584,584: Abaddon
+193,643,643: Glutturn,221,221: Cactuar
+194,235,"235: Tonberries, Tonberries, Tonberries",624,624: Dark Behemoth
+195,250,"250: Malboro, Exoray",618,"618: Shield Dragon, Shield Dragon"
+196,264,"264: Glasya Labolas, Mugbear, Devil Fist",595,595: Death Rider
+197,641,641: Glutturn,280,"280: Magna Roader, Magna Roader, Magna Roader"
+198,296,"296: Sorath, Warlock, Creature",604,604: Hexadragon
+199,315,"315: Alluring Rider, Pandora, Pandora, Pandora",621,621: Gargantua
+200,326,"326: Basilisk, Basilisk, Leap Frog",643,643: Glutturn
+201,329,"329: Great Behemoth, Great Malboro, Vector Lythos",583,"583: Vilia, Zurvan, Zurvan"
+202,352,"352: Baalzephon, Baalzephon, Shambling Corpse, Shambling Corpse",606,"606: Magic Dragon, Magic Dragon, Magic Dragon"
+203,171,"171: Level 10 Magic, Level 20 Magic",597,"597: Dragon Aevis, Dragon Aevis"
+204,365,"365: Level 70 Magic, Level 50 Magic, Level 40 Magic",607,607: Armodullahan
+205,644,644: Glutturn,355,"355: Magic Urn, Magic Urn"
+206,440,"440: Crane, Crane",620,620: Earth Eater
+207,641,641: Glutturn,449,449: Flame Eater
+208,459,"459: Air Force, Laser Gun, Missile Bay",615,615: Crystal Dragon
+209,400,"400: InnoSent, InnoSent, InnoSent",626,626: Plague
+210,642,642: Glutturn,430,430: Muud Suud
+211,544,"544: Fiend Dragon, Fiend Dragon",625,"625: Flan Princess, Flan Princess, Flan Princess, Flan Princess, Flan Princess"
+212,369,369: Gold Dragon,644,644: Glutturn
+213,452,452: Behemoth King,622,622: Malboro Menace
+214,465,465: Samurai Soul,604,604: Hexadragon
+215,464,"464: Hidon, Erebus, Erebus, Erebus, Erebus",594,594: Dinozombie
+216,484,"484: Inferno, Ketu, Rahu",627,"627: Neslug, Neslug"
+217,0,0: Silver Lobo,0,0: Silver Lobo
+218,0,0: Silver Lobo,0,0: Silver Lobo
+219,0,0: Silver Lobo,0,0: Silver Lobo
+220,0,0: Silver Lobo,0,0: Silver Lobo
+221,0,0: Silver Lobo,0,0: Silver Lobo
+222,0,0: Silver Lobo,0,0: Silver Lobo
+223,0,0: Silver Lobo,0,0: Silver Lobo
+224,0,0: Silver Lobo,0,0: Silver Lobo
+225,0,0: Silver Lobo,0,0: Silver Lobo
+226,0,0: Silver Lobo,0,0: Silver Lobo
+227,0,0: Silver Lobo,0,0: Silver Lobo
+228,0,0: Silver Lobo,0,0: Silver Lobo
+229,0,0: Silver Lobo,0,0: Silver Lobo
+230,0,0: Silver Lobo,0,0: Silver Lobo
+231,0,0: Silver Lobo,0,0: Silver Lobo
+232,0,0: Silver Lobo,0,0: Silver Lobo
+233,0,0: Silver Lobo,0,0: Silver Lobo
+234,0,0: Silver Lobo,0,0: Silver Lobo
+235,0,0: Silver Lobo,0,0: Silver Lobo
+236,0,0: Silver Lobo,0,0: Silver Lobo
+237,0,0: Silver Lobo,0,0: Silver Lobo
+238,0,0: Silver Lobo,0,0: Silver Lobo
+239,0,0: Silver Lobo,0,0: Silver Lobo
+240,0,0: Silver Lobo,0,0: Silver Lobo
+241,0,0: Silver Lobo,0,0: Silver Lobo
+242,0,0: Silver Lobo,0,0: Silver Lobo
+243,0,0: Silver Lobo,0,0: Silver Lobo
+244,0,0: Silver Lobo,0,0: Silver Lobo
+245,0,0: Silver Lobo,0,0: Silver Lobo
+246,0,0: Silver Lobo,0,0: Silver Lobo
+247,0,0: Silver Lobo,0,0: Silver Lobo
+248,0,0: Silver Lobo,0,0: Silver Lobo
+249,0,0: Silver Lobo,0,0: Silver Lobo
+250,0,0: Silver Lobo,0,0: Silver Lobo
+251,0,0: Silver Lobo,0,0: Silver Lobo
+252,0,0: Silver Lobo,0,0: Silver Lobo
+253,0,0: Silver Lobo,0,0: Silver Lobo
+254,0,0: Silver Lobo,0,0: Silver Lobo
+255,0,0: Silver Lobo,0,0: Silver Lobo

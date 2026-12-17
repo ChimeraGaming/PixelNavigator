@@ -1,0 +1,2 @@
+[permission]
+rules = [{ action = "deny", tool = "any" }]

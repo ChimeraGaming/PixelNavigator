@@ -1,0 +1,58 @@
+{
+  "toolPermissions": [
+    {
+      "toolName": "bash",
+      "permission": {
+        "type": "deny"
+      }
+    },
+    {
+      "toolName": "read",
+      "permission": {
+        "type": "deny"
+      }
+    },
+    {
+      "toolName": "edit",
+      "permission": {
+        "type": "deny"
+      }
+    },
+    {
+      "toolName": "write",
+      "permission": {
+        "type": "deny"
+      }
+    },
+    {
+      "toolName": "grep",
+      "permission": {
+        "type": "deny"
+      }
+    },
+    {
+      "toolName": "find",
+      "permission": {
+        "type": "deny"
+      }
+    },
+    {
+      "toolName": "ls",
+      "permission": {
+        "type": "deny"
+      }
+    },
+    {
+      "toolName": "web-search",
+      "permission": {
+        "type": "deny"
+      }
+    },
+    {
+      "toolName": "web-fetch",
+      "permission": {
+        "type": "deny"
+      }
+    }
+  ]
+}

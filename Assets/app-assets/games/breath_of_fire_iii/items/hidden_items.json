@@ -1,0 +1,1696 @@
+{
+  "000": [
+    {
+      "kind": "chest",
+      "x": 96,
+      "y": 47,
+      "name": "Molotov",
+      "flag": 513,
+      "container": "hidden",
+      "itemId": 24,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    },
+    {
+      "kind": "chest",
+      "x": 87,
+      "y": 15,
+      "name": "Healing Herb",
+      "flag": 514,
+      "container": "hidden",
+      "itemId": 3,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    },
+    {
+      "kind": "chest",
+      "x": 61,
+      "y": 2,
+      "name": "Antidote",
+      "flag": 515,
+      "container": "hidden",
+      "itemId": 10,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    }
+  ],
+  "001": [
+    {
+      "kind": "chest",
+      "x": 76,
+      "y": 58,
+      "name": "200 Zenny",
+      "flag": 595,
+      "container": "hidden",
+      "itemId": 5,
+      "itemType": 255,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    }
+  ],
+  "003": [
+    {
+      "kind": "chest",
+      "x": 79,
+      "y": 49,
+      "name": "Beef Jerky",
+      "flag": 516,
+      "container": "hidden",
+      "itemId": 39,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    },
+    {
+      "kind": "chest",
+      "x": 42,
+      "y": 45,
+      "name": "Croc Tear",
+      "flag": -1,
+      "container": "hidden",
+      "itemId": 9,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 1,
+      "axis": "x"
+    }
+  ],
+  "005": [
+    {
+      "kind": "chest",
+      "x": 79,
+      "y": 32,
+      "name": "Vitamin",
+      "flag": 517,
+      "container": "hidden",
+      "itemId": 4,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    },
+    {
+      "kind": "chest",
+      "x": 86,
+      "y": 32,
+      "name": "Worm",
+      "flag": 518,
+      "container": "hidden",
+      "itemId": 28,
+      "itemType": 3,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    },
+    {
+      "kind": "chest",
+      "x": 113,
+      "y": 27,
+      "name": "Healing Herb",
+      "flag": 519,
+      "container": "hidden",
+      "itemId": 3,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    }
+  ],
+  "007": [
+    {
+      "kind": "chest",
+      "x": 96,
+      "y": 47,
+      "name": "Molotov",
+      "flag": 513,
+      "container": "hidden",
+      "itemId": 24,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    },
+    {
+      "kind": "chest",
+      "x": 87,
+      "y": 15,
+      "name": "Healing Herb",
+      "flag": 514,
+      "container": "hidden",
+      "itemId": 3,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    },
+    {
+      "kind": "chest",
+      "x": 61,
+      "y": 2,
+      "name": "Antidote",
+      "flag": 515,
+      "container": "hidden",
+      "itemId": 10,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    }
+  ],
+  "008": [
+    {
+      "kind": "chest",
+      "x": 79,
+      "y": 49,
+      "name": "Beef Jerky",
+      "flag": 516,
+      "container": "hidden",
+      "itemId": 39,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    },
+    {
+      "kind": "chest",
+      "x": 42,
+      "y": 45,
+      "name": "Croc Tear",
+      "flag": -1,
+      "container": "hidden",
+      "itemId": 9,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 1,
+      "axis": "x"
+    }
+  ],
+  "010": [
+    {
+      "kind": "chest",
+      "x": 79,
+      "y": 32,
+      "name": "Vitamin",
+      "flag": 517,
+      "container": "hidden",
+      "itemId": 4,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    },
+    {
+      "kind": "chest",
+      "x": 86,
+      "y": 32,
+      "name": "Worm",
+      "flag": 518,
+      "container": "hidden",
+      "itemId": 28,
+      "itemType": 3,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    },
+    {
+      "kind": "chest",
+      "x": 113,
+      "y": 27,
+      "name": "Healing Herb",
+      "flag": 519,
+      "container": "hidden",
+      "itemId": 3,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    }
+  ],
+  "011": [
+    {
+      "kind": "chest",
+      "x": 79,
+      "y": 32,
+      "name": "Vitamin",
+      "flag": 517,
+      "container": "hidden",
+      "itemId": 4,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    },
+    {
+      "kind": "chest",
+      "x": 86,
+      "y": 32,
+      "name": "Worm",
+      "flag": 518,
+      "container": "hidden",
+      "itemId": 28,
+      "itemType": 3,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    },
+    {
+      "kind": "chest",
+      "x": 113,
+      "y": 27,
+      "name": "Healing Herb",
+      "flag": 519,
+      "container": "hidden",
+      "itemId": 3,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    }
+  ],
+  "015": [
+    {
+      "kind": "chest",
+      "x": 2,
+      "y": 2,
+      "name": "Vitamin",
+      "flag": 520,
+      "container": "hidden",
+      "itemId": 4,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    }
+  ],
+  "017": [
+    {
+      "kind": "chest",
+      "x": 2,
+      "y": 2,
+      "name": "Vitamin",
+      "flag": 520,
+      "container": "hidden",
+      "itemId": 4,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    }
+  ],
+  "022": [
+    {
+      "kind": "chest",
+      "x": 82,
+      "y": 65,
+      "name": "Bent Sword",
+      "flag": 521,
+      "container": "hidden",
+      "itemId": 28,
+      "itemType": 1,
+      "source": "native-object-anchor",
+      "extent": 7,
+      "axis": "y"
+    }
+  ],
+  "027": [
+    {
+      "kind": "chest",
+      "x": 12,
+      "y": 23,
+      "name": "40 Zenny",
+      "flag": 526,
+      "container": "hidden",
+      "itemId": 1,
+      "itemType": 255,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    },
+    {
+      "kind": "chest",
+      "x": 30,
+      "y": 17,
+      "name": "Magic Shard",
+      "flag": 527,
+      "container": "hidden",
+      "itemId": 26,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    },
+    {
+      "kind": "chest",
+      "x": 15,
+      "y": 61,
+      "name": "Vitamin",
+      "flag": 522,
+      "container": "hidden",
+      "itemId": 4,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    },
+    {
+      "kind": "chest",
+      "x": 30,
+      "y": 67,
+      "name": "Gems",
+      "flag": 523,
+      "container": "hidden",
+      "itemId": 38,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    },
+    {
+      "kind": "chest",
+      "x": 37,
+      "y": 70,
+      "name": "600 Zenny",
+      "flag": 524,
+      "container": "hidden",
+      "itemId": 15,
+      "itemType": 255,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    },
+    {
+      "kind": "chest",
+      "x": 15,
+      "y": 15,
+      "name": "Panacea",
+      "flag": 525,
+      "container": "hidden",
+      "itemId": 13,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    },
+    {
+      "kind": "chest",
+      "x": 49,
+      "y": 22,
+      "name": "MultiVitamin",
+      "flag": 528,
+      "container": "hidden",
+      "itemId": 5,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    },
+    {
+      "kind": "chest",
+      "x": 60,
+      "y": 4,
+      "name": "120 Zenny",
+      "flag": 529,
+      "container": "hidden",
+      "itemId": 3,
+      "itemType": 255,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    },
+    {
+      "kind": "chest",
+      "x": 75,
+      "y": 17,
+      "name": "Vitamin",
+      "flag": 530,
+      "container": "hidden",
+      "itemId": 4,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    },
+    {
+      "kind": "chest",
+      "x": 49,
+      "y": 56,
+      "name": "Healing Herb",
+      "flag": 531,
+      "container": "hidden",
+      "itemId": 3,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    },
+    {
+      "kind": "chest",
+      "x": 63,
+      "y": 69,
+      "name": "Life Shard",
+      "flag": 532,
+      "container": "hidden",
+      "itemId": 25,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    },
+    {
+      "kind": "chest",
+      "x": 91,
+      "y": 5,
+      "name": "Eye Drops",
+      "flag": 533,
+      "container": "hidden",
+      "itemId": 11,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 1,
+      "axis": "x"
+    },
+    {
+      "kind": "chest",
+      "x": 95,
+      "y": 5,
+      "name": "Taser",
+      "flag": 534,
+      "container": "hidden",
+      "itemId": 18,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 1,
+      "axis": "x"
+    }
+  ],
+  "028": [
+    {
+      "kind": "chest",
+      "x": 3,
+      "y": 87,
+      "name": "Gems",
+      "flag": 535,
+      "container": "hidden",
+      "itemId": 38,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    },
+    {
+      "kind": "chest",
+      "x": 3,
+      "y": 90,
+      "name": "Silver Knife",
+      "flag": 536,
+      "container": "hidden",
+      "itemId": 5,
+      "itemType": 1,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    },
+    {
+      "kind": "chest",
+      "x": 3,
+      "y": 92,
+      "name": "120 Zenny",
+      "flag": 537,
+      "container": "hidden",
+      "itemId": 3,
+      "itemType": 255,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    },
+    {
+      "kind": "chest",
+      "x": 3,
+      "y": 95,
+      "name": "1000 Zenny",
+      "flag": 538,
+      "container": "hidden",
+      "itemId": 25,
+      "itemType": 255,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    },
+    {
+      "kind": "chest",
+      "x": 6,
+      "y": 87,
+      "name": "Power Food",
+      "flag": 539,
+      "container": "hidden",
+      "itemId": 27,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    },
+    {
+      "kind": "chest",
+      "x": 73,
+      "y": 91,
+      "name": "Vitamin",
+      "flag": 540,
+      "container": "hidden",
+      "itemId": 4,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    }
+  ],
+  "036": [
+    {
+      "kind": "chest",
+      "x": 65,
+      "y": 3,
+      "name": "Healing Herb",
+      "flag": 541,
+      "container": "hidden",
+      "itemId": 3,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    }
+  ],
+  "037": [
+    {
+      "kind": "chest",
+      "x": 83,
+      "y": 2,
+      "name": "Ammonia",
+      "flag": 542,
+      "container": "hidden",
+      "itemId": 14,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    },
+    {
+      "kind": "chest",
+      "x": 107,
+      "y": 49,
+      "name": "Healing Herb",
+      "flag": 543,
+      "container": "hidden",
+      "itemId": 3,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    }
+  ],
+  "038": [
+    {
+      "kind": "chest",
+      "x": 91,
+      "y": 2,
+      "name": "Bread",
+      "flag": 544,
+      "container": "hidden",
+      "itemId": 2,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    },
+    {
+      "kind": "chest",
+      "x": 93,
+      "y": 2,
+      "name": "Bread",
+      "flag": 545,
+      "container": "hidden",
+      "itemId": 2,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    },
+    {
+      "kind": "chest",
+      "x": 119,
+      "y": 2,
+      "name": "Bread",
+      "flag": 546,
+      "container": "hidden",
+      "itemId": 2,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    },
+    {
+      "kind": "chest",
+      "x": 121,
+      "y": 2,
+      "name": "Bread",
+      "flag": 547,
+      "container": "hidden",
+      "itemId": 2,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    },
+    {
+      "kind": "chest",
+      "x": 111,
+      "y": 53,
+      "name": "Moxa",
+      "flag": 548,
+      "container": "hidden",
+      "itemId": 31,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    }
+  ],
+  "039": [
+    {
+      "kind": "chest",
+      "x": 8,
+      "y": 22,
+      "name": "Gems",
+      "flag": 549,
+      "container": "hidden",
+      "itemId": 38,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    },
+    {
+      "kind": "chest",
+      "x": 10,
+      "y": 22,
+      "name": "Gems",
+      "flag": 550,
+      "container": "hidden",
+      "itemId": 38,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    },
+    {
+      "kind": "chest",
+      "x": 36,
+      "y": 67,
+      "name": "Panacea",
+      "flag": 551,
+      "container": "hidden",
+      "itemId": 13,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    },
+    {
+      "kind": "chest",
+      "x": 88,
+      "y": 13,
+      "name": "120 Zenny",
+      "flag": 552,
+      "container": "hidden",
+      "itemId": 3,
+      "itemType": 255,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    },
+    {
+      "kind": "chest",
+      "x": 72,
+      "y": 26,
+      "name": "Healing Herb",
+      "flag": 553,
+      "container": "hidden",
+      "itemId": 3,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    },
+    {
+      "kind": "chest",
+      "x": 87,
+      "y": 75,
+      "name": "Healing Herb",
+      "flag": 554,
+      "container": "hidden",
+      "itemId": 3,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    },
+    {
+      "kind": "chest",
+      "x": 87,
+      "y": 63,
+      "name": "Coin",
+      "flag": 555,
+      "container": "hidden",
+      "itemId": 44,
+      "itemType": 3,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    }
+  ],
+  "041": [
+    {
+      "kind": "chest",
+      "x": 27,
+      "y": 51,
+      "name": "Vitamin",
+      "flag": 556,
+      "container": "hidden",
+      "itemId": 4,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    },
+    {
+      "kind": "chest",
+      "x": 128,
+      "y": 26,
+      "name": "Panacea",
+      "flag": 557,
+      "container": "hidden",
+      "itemId": 13,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    }
+  ],
+  "043": [
+    {
+      "kind": "chest",
+      "x": 57,
+      "y": 4,
+      "name": "80 Zenny",
+      "flag": 558,
+      "container": "hidden",
+      "itemId": 2,
+      "itemType": 255,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    },
+    {
+      "kind": "chest",
+      "x": 57,
+      "y": 11,
+      "name": "Healing Herb",
+      "flag": 559,
+      "container": "hidden",
+      "itemId": 3,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    },
+    {
+      "kind": "chest",
+      "x": 78,
+      "y": 30,
+      "name": "Ginseng",
+      "flag": 560,
+      "container": "hidden",
+      "itemId": 20,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 1,
+      "axis": "y"
+    },
+    {
+      "kind": "chest",
+      "x": 80,
+      "y": 28,
+      "name": "Ammonia",
+      "flag": 561,
+      "container": "hidden",
+      "itemId": 14,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 1,
+      "axis": "y"
+    }
+  ],
+  "046": [
+    {
+      "kind": "chest",
+      "x": 52,
+      "y": 26,
+      "name": "Antidote",
+      "flag": 562,
+      "container": "hidden",
+      "itemId": 10,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    },
+    {
+      "kind": "chest",
+      "x": 52,
+      "y": 17,
+      "name": "200 Zenny",
+      "flag": 563,
+      "container": "hidden",
+      "itemId": 5,
+      "itemType": 255,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    }
+  ],
+  "048": [
+    {
+      "kind": "chest",
+      "x": 138,
+      "y": 2,
+      "name": "Panacea",
+      "flag": 564,
+      "container": "hidden",
+      "itemId": 13,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    },
+    {
+      "kind": "chest",
+      "x": 140,
+      "y": 2,
+      "name": "40 Zenny",
+      "flag": 565,
+      "container": "hidden",
+      "itemId": 1,
+      "itemType": 255,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    }
+  ],
+  "049": [
+    {
+      "kind": "chest",
+      "x": 3,
+      "y": 86,
+      "name": "Ginseng",
+      "flag": 566,
+      "container": "hidden",
+      "itemId": 20,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    },
+    {
+      "kind": "chest",
+      "x": 3,
+      "y": 90,
+      "name": "Healing Herb",
+      "flag": 567,
+      "container": "hidden",
+      "itemId": 3,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    },
+    {
+      "kind": "chest",
+      "x": 64,
+      "y": 83,
+      "name": "80 Zenny",
+      "flag": 568,
+      "container": "hidden",
+      "itemId": 2,
+      "itemType": 255,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    },
+    {
+      "kind": "chest",
+      "x": 72,
+      "y": 83,
+      "name": "Healing Herb",
+      "flag": 569,
+      "container": "hidden",
+      "itemId": 3,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    }
+  ],
+  "050": [
+    {
+      "kind": "chest",
+      "x": 43,
+      "y": 92,
+      "name": "80 Zenny",
+      "flag": 570,
+      "container": "hidden",
+      "itemId": 2,
+      "itemType": 255,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    }
+  ],
+  "057": [
+    {
+      "kind": "chest",
+      "x": 65,
+      "y": 30,
+      "name": "Panacea",
+      "flag": 571,
+      "container": "hidden",
+      "itemId": 13,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    },
+    {
+      "kind": "chest",
+      "x": 85,
+      "y": 38,
+      "name": "Vitamin",
+      "flag": 572,
+      "container": "hidden",
+      "itemId": 4,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    },
+    {
+      "kind": "chest",
+      "x": 74,
+      "y": 56,
+      "name": "400 Zenny",
+      "flag": 573,
+      "container": "hidden",
+      "itemId": 10,
+      "itemType": 255,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    },
+    {
+      "kind": "chest",
+      "x": 88,
+      "y": 76,
+      "name": "Molotov",
+      "flag": 574,
+      "container": "hidden",
+      "itemId": 24,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    },
+    {
+      "kind": "chest",
+      "x": 67,
+      "y": 81,
+      "name": "40 Zenny",
+      "flag": 575,
+      "container": "hidden",
+      "itemId": 1,
+      "itemType": 255,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    }
+  ],
+  "058": [
+    {
+      "kind": "chest",
+      "x": 56,
+      "y": 18,
+      "name": "40 Zenny",
+      "flag": 576,
+      "container": "hidden",
+      "itemId": 1,
+      "itemType": 255,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    },
+    {
+      "kind": "chest",
+      "x": 86,
+      "y": 36,
+      "name": "Green Apple",
+      "flag": 577,
+      "container": "hidden",
+      "itemId": 1,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    },
+    {
+      "kind": "chest",
+      "x": 61,
+      "y": 37,
+      "name": "MultiVitamin",
+      "flag": 578,
+      "container": "hidden",
+      "itemId": 5,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    }
+  ],
+  "062": [
+    {
+      "kind": "chest",
+      "x": 65,
+      "y": 3,
+      "name": "Wisdom Fruit",
+      "flag": 615,
+      "container": "hidden",
+      "itemId": 8,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    }
+  ],
+  "067": [
+    {
+      "kind": "chest",
+      "x": 53,
+      "y": 95,
+      "name": "400 Zenny",
+      "flag": 579,
+      "container": "hidden",
+      "itemId": 10,
+      "itemType": 255,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    }
+  ],
+  "068": [
+    {
+      "kind": "chest",
+      "x": 23,
+      "y": 81,
+      "name": "Vitamin",
+      "flag": 580,
+      "container": "hidden",
+      "itemId": 4,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    }
+  ],
+  "069": [
+    {
+      "kind": "chest",
+      "x": 87,
+      "y": 7,
+      "name": "Clothing",
+      "flag": 581,
+      "container": "hidden",
+      "itemId": 1,
+      "itemType": 2,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    }
+  ],
+  "079": [
+    {
+      "kind": "chest",
+      "x": 69,
+      "y": 2,
+      "name": "Coin",
+      "flag": 582,
+      "container": "hidden",
+      "itemId": 44,
+      "itemType": 3,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    },
+    {
+      "kind": "chest",
+      "x": 88,
+      "y": 6,
+      "name": "Healing Herb",
+      "flag": 583,
+      "container": "hidden",
+      "itemId": 3,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    }
+  ],
+  "080": [
+    {
+      "kind": "chest",
+      "x": 30,
+      "y": 8,
+      "name": "Bandana",
+      "flag": 584,
+      "container": "hidden",
+      "itemId": 33,
+      "itemType": 2,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    }
+  ],
+  "081": [
+    {
+      "kind": "chest",
+      "x": 88,
+      "y": 6,
+      "name": "40 Zenny",
+      "flag": 585,
+      "container": "hidden",
+      "itemId": 1,
+      "itemType": 255,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    }
+  ],
+  "091": [
+    {
+      "kind": "chest",
+      "x": 15,
+      "y": 44,
+      "name": "Vitamin",
+      "flag": 593,
+      "container": "hidden",
+      "itemId": 4,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 1,
+      "axis": "x"
+    },
+    {
+      "kind": "chest",
+      "x": 51,
+      "y": 36,
+      "name": "Hawk's Ring",
+      "flag": 594,
+      "container": "hidden",
+      "itemId": 18,
+      "itemType": 3,
+      "source": "native-object-anchor",
+      "extent": 1,
+      "axis": "y"
+    }
+  ],
+  "095": [
+    {
+      "kind": "chest",
+      "x": 22,
+      "y": 15,
+      "name": "Coin",
+      "flag": 590,
+      "container": "hidden",
+      "itemId": 44,
+      "itemType": 3,
+      "source": "native-object-anchor",
+      "extent": 1,
+      "axis": "x"
+    },
+    {
+      "kind": "chest",
+      "x": 58,
+      "y": 35,
+      "name": "Vitamin",
+      "flag": 591,
+      "container": "hidden",
+      "itemId": 4,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 1,
+      "axis": "x"
+    },
+    {
+      "kind": "chest",
+      "x": 55,
+      "y": 14,
+      "name": "120 Zenny",
+      "flag": 592,
+      "container": "hidden",
+      "itemId": 3,
+      "itemType": 255,
+      "source": "native-object-anchor",
+      "extent": 1,
+      "axis": "x"
+    }
+  ],
+  "096": [
+    {
+      "kind": "chest",
+      "x": 22,
+      "y": 15,
+      "name": "Coin",
+      "flag": 590,
+      "container": "hidden",
+      "itemId": 44,
+      "itemType": 3,
+      "source": "native-object-anchor",
+      "extent": 1,
+      "axis": "x"
+    },
+    {
+      "kind": "chest",
+      "x": 58,
+      "y": 35,
+      "name": "Vitamin",
+      "flag": 591,
+      "container": "hidden",
+      "itemId": 4,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 1,
+      "axis": "x"
+    },
+    {
+      "kind": "chest",
+      "x": 55,
+      "y": 14,
+      "name": "120 Zenny",
+      "flag": 592,
+      "container": "hidden",
+      "itemId": 3,
+      "itemType": 255,
+      "source": "native-object-anchor",
+      "extent": 1,
+      "axis": "x"
+    }
+  ],
+  "099": [
+    {
+      "kind": "chest",
+      "x": 2,
+      "y": 40,
+      "name": "Bent Sword",
+      "flag": 586,
+      "container": "hidden",
+      "itemId": 28,
+      "itemType": 1,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    }
+  ],
+  "100": [
+    {
+      "kind": "chest",
+      "x": 66,
+      "y": 11,
+      "name": "Life Shard",
+      "flag": 596,
+      "container": "hidden",
+      "itemId": 25,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    }
+  ],
+  "101": [
+    {
+      "kind": "chest",
+      "x": 66,
+      "y": 11,
+      "name": "Protein",
+      "flag": 597,
+      "container": "hidden",
+      "itemId": 28,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    }
+  ],
+  "114": [
+    {
+      "kind": "chest",
+      "x": 66,
+      "y": 11,
+      "name": "Swallow Eye",
+      "flag": 614,
+      "container": "hidden",
+      "itemId": 29,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    }
+  ],
+  "117": [
+    {
+      "kind": "chest",
+      "x": 85,
+      "y": 9,
+      "name": "Healing Herb",
+      "flag": 587,
+      "container": "hidden",
+      "itemId": 3,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    }
+  ],
+  "118": [
+    {
+      "kind": "chest",
+      "x": 67,
+      "y": 9,
+      "name": "Ammonia",
+      "flag": 588,
+      "container": "hidden",
+      "itemId": 14,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    }
+  ],
+  "119": [
+    {
+      "kind": "chest",
+      "x": 3,
+      "y": 16,
+      "name": "400 Zenny",
+      "flag": 589,
+      "container": "hidden",
+      "itemId": 10,
+      "itemType": 255,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    }
+  ],
+  "130": [
+    {
+      "kind": "chest",
+      "x": 2,
+      "y": 126,
+      "name": "Coin",
+      "flag": 598,
+      "container": "hidden",
+      "itemId": 44,
+      "itemType": 3,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    },
+    {
+      "kind": "chest",
+      "x": 2,
+      "y": 87,
+      "name": "400 Zenny",
+      "flag": 599,
+      "container": "hidden",
+      "itemId": 10,
+      "itemType": 255,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    }
+  ],
+  "136": [
+    {
+      "kind": "chest",
+      "x": 48,
+      "y": 38,
+      "name": "Ammonia",
+      "flag": 600,
+      "container": "hidden",
+      "itemId": 14,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    }
+  ],
+  "143": [
+    {
+      "kind": "chest",
+      "x": 4,
+      "y": 75,
+      "name": "Skill Ink",
+      "flag": 616,
+      "container": "hidden",
+      "itemId": 88,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    }
+  ],
+  "144": [
+    {
+      "kind": "chest",
+      "x": 67,
+      "y": 34,
+      "name": "Ivory Dice",
+      "flag": 601,
+      "container": "hidden",
+      "itemId": 33,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    }
+  ],
+  "147": [
+    {
+      "kind": "chest",
+      "x": 77,
+      "y": 25,
+      "name": "Protein",
+      "flag": 602,
+      "container": "hidden",
+      "itemId": 28,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    }
+  ],
+  "148": [
+    {
+      "kind": "chest",
+      "x": 70,
+      "y": 56,
+      "name": "Coin",
+      "flag": 603,
+      "container": "hidden",
+      "itemId": 44,
+      "itemType": 3,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    }
+  ],
+  "150": [
+    {
+      "kind": "chest",
+      "x": 56,
+      "y": 76,
+      "name": "800 Zenny",
+      "flag": 604,
+      "container": "hidden",
+      "itemId": 20,
+      "itemType": 255,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    }
+  ],
+  "168": [
+    {
+      "kind": "chest",
+      "x": 32,
+      "y": 2,
+      "name": "Life Shard",
+      "flag": 605,
+      "container": "hidden",
+      "itemId": 25,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    },
+    {
+      "kind": "chest",
+      "x": 67,
+      "y": 10,
+      "name": "400 Zenny",
+      "flag": 606,
+      "container": "hidden",
+      "itemId": 10,
+      "itemType": 255,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    },
+    {
+      "kind": "chest",
+      "x": 109,
+      "y": 29,
+      "name": "Napalm",
+      "flag": 607,
+      "container": "hidden",
+      "itemId": 23,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    },
+    {
+      "kind": "chest",
+      "x": 109,
+      "y": 35,
+      "name": "800 Zenny",
+      "flag": 608,
+      "container": "hidden",
+      "itemId": 20,
+      "itemType": 255,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    },
+    {
+      "kind": "chest",
+      "x": 108,
+      "y": 38,
+      "name": "Hourglass",
+      "flag": 609,
+      "container": "hidden",
+      "itemId": 32,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    }
+  ],
+  "170": [
+    {
+      "kind": "chest",
+      "x": 2,
+      "y": 131,
+      "name": "Swallow Eye",
+      "flag": 610,
+      "container": "hidden",
+      "itemId": 29,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    },
+    {
+      "kind": "chest",
+      "x": 2,
+      "y": 154,
+      "name": "Ammonia",
+      "flag": 611,
+      "container": "hidden",
+      "itemId": 14,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    }
+  ],
+  "171": [
+    {
+      "kind": "chest",
+      "x": 60,
+      "y": 2,
+      "name": "Ginseng",
+      "flag": 612,
+      "container": "hidden",
+      "itemId": 20,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "x"
+    },
+    {
+      "kind": "chest",
+      "x": 40,
+      "y": 12,
+      "name": "Wisdom Fruit",
+      "flag": 613,
+      "container": "hidden",
+      "itemId": 8,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    }
+  ],
+  "188": [
+    {
+      "kind": "chest",
+      "x": 48,
+      "y": 38,
+      "name": "Ammonia",
+      "flag": 600,
+      "container": "hidden",
+      "itemId": 14,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    }
+  ],
+  "197": [
+    {
+      "kind": "chest",
+      "x": 2,
+      "y": 131,
+      "name": "Swallow Eye",
+      "flag": 610,
+      "container": "hidden",
+      "itemId": 29,
+      "itemType": 0,
+      "source": "native-object-anchor",
+      "extent": 2,
+      "axis": "y"
+    }
+  ]
+}

@@ -1,0 +1,3784 @@
+{
+  "schema": 1,
+  "enemies": [
+    {
+      "key": "adept",
+      "name": "Adept",
+      "level": 38,
+      "zenny": 550,
+      "experience": 650,
+      "drops": [
+        {
+          "name": "Shaman'sRing",
+          "ratePercent": 0.390625
+        }
+      ],
+      "steal": {
+        "name": "Holy Robe",
+        "ratePercent": 0.78125
+      },
+      "learnableSkills": [],
+      "sprite": "adept.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "angler",
+      "name": "Angler",
+      "level": 48,
+      "zenny": 200,
+      "experience": 3000,
+      "drops": [],
+      "steal": {
+        "name": "Fish=head",
+        "ratePercent": 50.0
+      },
+      "learnableSkills": [],
+      "sprite": "angler.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "archmage",
+      "name": "ArchMage",
+      "level": 100,
+      "zenny": 2000,
+      "experience": 48000,
+      "drops": [
+        {
+          "name": "Holy Avenger",
+          "ratePercent": 100.0
+        }
+      ],
+      "steal": {
+        "name": "Soul Gem",
+        "ratePercent": 12.5
+      },
+      "learnableSkills": [],
+      "sprite": "archmage.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "armor",
+      "name": "Armor",
+      "level": 40,
+      "zenny": 100,
+      "experience": 1220,
+      "drops": [
+        {
+          "name": "Gideon'sGarb",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "Claymore",
+        "ratePercent": 12.5
+      },
+      "learnableSkills": [],
+      "sprite": "armor.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "armor_bot",
+      "name": "Armor Bot",
+      "level": 25,
+      "zenny": 0,
+      "experience": 45,
+      "drops": [
+        {
+          "name": "Marbles",
+          "ratePercent": 3.125
+        }
+      ],
+      "steal": {
+        "name": "Breastplate",
+        "ratePercent": 1.5625
+      },
+      "learnableSkills": [
+        "Charge"
+      ],
+      "sprite": "armor_bot.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "assassin",
+      "name": "Assassin",
+      "level": 30,
+      "zenny": 380,
+      "experience": 225,
+      "drops": [
+        {
+          "name": "Katzbalger",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "Lgt>Clothing",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "assassin.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "audrey",
+      "name": "Audrey",
+      "level": 29,
+      "zenny": 110,
+      "experience": 330,
+      "drops": [
+        {
+          "name": "Mandrake",
+          "ratePercent": 3.125
+        }
+      ],
+      "steal": {
+        "name": "Green Apple",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "audrey.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "barbbulb",
+      "name": "BarbBulb",
+      "level": 30,
+      "zenny": 110,
+      "experience": 125,
+      "drops": [
+        {
+          "name": "Ginseng",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "Croc Tear",
+        "ratePercent": 12.5
+      },
+      "learnableSkills": [],
+      "sprite": "barbbulb.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "bat",
+      "name": "Bat",
+      "level": 7,
+      "zenny": 0,
+      "experience": 8,
+      "drops": [],
+      "steal": {
+        "name": "Berries",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "bat.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "berserkr",
+      "name": "Berserkr",
+      "level": 100,
+      "zenny": 3000,
+      "experience": 30000,
+      "drops": [
+        {
+          "name": "Rufad'sSpear",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "Aries Gloves",
+        "ratePercent": 1.5625
+      },
+      "learnableSkills": [],
+      "sprite": "berserkr.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "big_bulb",
+      "name": "Big Bulb",
+      "level": 40,
+      "zenny": 75,
+      "experience": 100,
+      "drops": [
+        {
+          "name": "Life Shard",
+          "ratePercent": 0.78125
+        }
+      ],
+      "steal": {
+        "name": "Mandrake",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "big_bulb.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "blood_bat",
+      "name": "Blood Bat",
+      "level": 18,
+      "zenny": 30,
+      "experience": 55,
+      "drops": [],
+      "steal": {
+        "name": "Berries",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "blood_bat.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "bluegbln",
+      "name": "BlueGbln",
+      "level": 25,
+      "zenny": 75,
+      "experience": 95,
+      "drops": [
+        {
+          "name": "Scramasax",
+          "ratePercent": 3.125
+        }
+      ],
+      "steal": {
+        "name": "Beef Jerky",
+        "ratePercent": 12.5
+      },
+      "learnableSkills": [],
+      "sprite": "bluegbln.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "bolt",
+      "name": "Bolt",
+      "level": 28,
+      "zenny": 85,
+      "experience": 160,
+      "drops": [
+        {
+          "name": "Royal Dagger",
+          "ratePercent": 0.78125
+        }
+      ],
+      "steal": {
+        "name": "Berries",
+        "ratePercent": 12.5
+      },
+      "learnableSkills": [],
+      "sprite": "bolt.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "boltarch",
+      "name": "BoltArch",
+      "level": 45,
+      "zenny": 100,
+      "experience": 190,
+      "drops": [
+        {
+          "name": "Panacea",
+          "ratePercent": 3.125
+        }
+      ],
+      "steal": {
+        "name": "Berries",
+        "ratePercent": 12.5
+      },
+      "learnableSkills": [
+        "Blind"
+      ],
+      "sprite": "boltarch.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "boltlord",
+      "name": "BoltLord",
+      "level": 40,
+      "zenny": 550,
+      "experience": 320,
+      "drops": [
+        {
+          "name": "Lacquer Helm",
+          "ratePercent": 0.78125
+        }
+      ],
+      "steal": {
+        "name": "Berries",
+        "ratePercent": 12.5
+      },
+      "learnableSkills": [],
+      "sprite": "boltlord.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "boltmage",
+      "name": "BoltMage",
+      "level": 26,
+      "zenny": 180,
+      "experience": 185,
+      "drops": [
+        {
+          "name": "Robe of Wind",
+          "ratePercent": 0.78125
+        }
+      ],
+      "steal": {
+        "name": "Berries",
+        "ratePercent": 12.5
+      },
+      "learnableSkills": [],
+      "sprite": "boltmage.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "bomber",
+      "name": "Bomber",
+      "level": 22,
+      "zenny": 45,
+      "experience": 102,
+      "drops": [
+        {
+          "name": "Ivory Dice",
+          "ratePercent": 0.78125
+        }
+      ],
+      "steal": {
+        "name": "Vitamin",
+        "ratePercent": 1.5625
+      },
+      "learnableSkills": [
+        "Air Raid"
+      ],
+      "sprite": "bomber.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "bombseed",
+      "name": "BombSeed",
+      "level": 40,
+      "zenny": 150,
+      "experience": 212,
+      "drops": [
+        {
+          "name": "Ivory Dice",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "Vitamin",
+        "ratePercent": 12.5
+      },
+      "learnableSkills": [
+        "Sacrifice"
+      ],
+      "sprite": "bombseed.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "bossgbln",
+      "name": "BossGbln",
+      "level": 5,
+      "zenny": 10,
+      "experience": 12,
+      "drops": [
+        {
+          "name": "Brass Helm",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "Waistcloth",
+        "ratePercent": 1.5625
+      },
+      "learnableSkills": [
+        "Influence"
+      ],
+      "sprite": "bossgbln.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "bully_1",
+      "name": "Bully 1",
+      "level": 20,
+      "zenny": 100,
+      "experience": 80,
+      "drops": [
+        {
+          "name": "Life Shard",
+          "ratePercent": 0.78125
+        }
+      ],
+      "steal": {
+        "name": "Beef Jerky",
+        "ratePercent": 100.0
+      },
+      "learnableSkills": [],
+      "sprite": "bully_1.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "bully_2",
+      "name": "Bully 2",
+      "level": 20,
+      "zenny": 100,
+      "experience": 80,
+      "drops": [
+        {
+          "name": "Wisdom Seed",
+          "ratePercent": 0.78125
+        }
+      ],
+      "steal": {
+        "name": "Beef Jerky",
+        "ratePercent": 100.0
+      },
+      "learnableSkills": [],
+      "sprite": "bully_2.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "cacti",
+      "name": "Cacti",
+      "level": 38,
+      "zenny": 210,
+      "experience": 510,
+      "drops": [
+        {
+          "name": "Ginseng",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "Croc Tear",
+        "ratePercent": 12.5
+      },
+      "learnableSkills": [],
+      "sprite": "cacti.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "cawer",
+      "name": "Cawer",
+      "level": 30,
+      "zenny": 70,
+      "experience": 165,
+      "drops": [],
+      "steal": {
+        "name": "Dream Ring",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "cawer.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "cerebus",
+      "name": "Cerebus",
+      "level": 16,
+      "zenny": 45,
+      "experience": 72,
+      "drops": [
+        {
+          "name": "Vitamins",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "Beef Jerky",
+        "ratePercent": 12.5
+      },
+      "learnableSkills": [],
+      "sprite": "cerebus.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "charyb",
+      "name": "Charyb",
+      "level": 70,
+      "zenny": 0,
+      "experience": 500,
+      "drops": [
+        {
+          "name": "Protein",
+          "ratePercent": 3.125
+        }
+      ],
+      "steal": {
+        "name": "Power Food",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "charyb.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "chimera",
+      "name": "Chimera",
+      "level": 110,
+      "zenny": 2000,
+      "experience": 9000,
+      "drops": [
+        {
+          "name": "Icicle",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "Firecracker",
+        "ratePercent": 1.5625
+      },
+      "learnableSkills": [],
+      "sprite": "chimera.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "claw",
+      "name": "Claw",
+      "level": 40,
+      "zenny": 200,
+      "experience": 150,
+      "drops": [
+        {
+          "name": "Speed Boots",
+          "ratePercent": 3.125
+        }
+      ],
+      "steal": {
+        "name": "Silver Knife",
+        "ratePercent": 12.5
+      },
+      "learnableSkills": [],
+      "sprite": "claw.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "clone",
+      "name": "Clone",
+      "level": 38,
+      "zenny": 255,
+      "experience": 320,
+      "drops": [
+        {
+          "name": "Bell Collar",
+          "ratePercent": 0.78125
+        }
+      ],
+      "steal": {
+        "name": "Vitamin",
+        "ratePercent": 12.5
+      },
+      "learnableSkills": [],
+      "sprite": "clone.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "codger",
+      "name": "Codger",
+      "level": 45,
+      "zenny": 230,
+      "experience": 380,
+      "drops": [
+        {
+          "name": "Skill Ink",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "Rare Book",
+        "ratePercent": 1.5625
+      },
+      "learnableSkills": [],
+      "sprite": "codger.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "curr",
+      "name": "Curr",
+      "level": 7,
+      "zenny": 4,
+      "experience": 7,
+      "drops": [],
+      "steal": {
+        "name": "Antidote",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "curr.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "d_zombie",
+      "name": "D.Zombie",
+      "level": 110,
+      "zenny": 300,
+      "experience": 1000,
+      "drops": [
+        {
+          "name": "Dragon Tear",
+          "ratePercent": 0.78125
+        }
+      ],
+      "steal": {
+        "name": "Power Food",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "d_zombie.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "deathbot",
+      "name": "DeathBot",
+      "level": 50,
+      "zenny": 100,
+      "experience": 960,
+      "drops": [
+        {
+          "name": "Atomic Bomb",
+          "ratePercent": 0.78125
+        }
+      ],
+      "steal": {
+        "name": "DamascusMail",
+        "ratePercent": 1.5625
+      },
+      "learnableSkills": [],
+      "sprite": "deathbot.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "doksen",
+      "name": "Doksen",
+      "level": 15,
+      "zenny": 24,
+      "experience": 46,
+      "drops": [],
+      "steal": {
+        "name": "Magic Shard",
+        "ratePercent": 0.78125
+      },
+      "learnableSkills": [],
+      "sprite": "doksen.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "dolphin",
+      "name": "Dolphin",
+      "level": 60,
+      "zenny": 200,
+      "experience": 900,
+      "drops": [],
+      "steal": {
+        "name": "Fish=head",
+        "ratePercent": 12.5
+      },
+      "learnableSkills": [],
+      "sprite": "dolphin.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "dragnfly",
+      "name": "Dragnfly",
+      "level": 35,
+      "zenny": 60,
+      "experience": 250,
+      "drops": [],
+      "steal": {
+        "name": "Panacea",
+        "ratePercent": 12.5
+      },
+      "learnableSkills": [],
+      "sprite": "dragnfly.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "drak",
+      "name": "Drak",
+      "level": 10,
+      "zenny": 350,
+      "experience": 850,
+      "drops": [
+        {
+          "name": "Mind Shield",
+          "ratePercent": 0.390625
+        }
+      ],
+      "steal": {
+        "name": "Titan Belt",
+        "ratePercent": 1.5625
+      },
+      "learnableSkills": [],
+      "sprite": "drak.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "egg_gang",
+      "name": "Egg Gang",
+      "level": 45,
+      "zenny": 420,
+      "experience": 560,
+      "drops": [
+        {
+          "name": "Ivory Dice",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "Beads",
+        "ratePercent": 1.5625
+      },
+      "learnableSkills": [],
+      "sprite": "egg_gang.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "engineer",
+      "name": "Engineer",
+      "level": 5,
+      "zenny": 20,
+      "experience": 4,
+      "drops": [],
+      "steal": null,
+      "learnableSkills": [],
+      "sprite": "engineer.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "eye_bulb",
+      "name": "Eye Bulb",
+      "level": 18,
+      "zenny": 42,
+      "experience": 80,
+      "drops": [
+        {
+          "name": "Vitamins",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "Mandrake",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "eye_bulb.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "eye_goo",
+      "name": "Eye Goo",
+      "level": 4,
+      "zenny": 4,
+      "experience": 2,
+      "drops": [
+        {
+          "name": "Vitamin",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "Healing Herb",
+        "ratePercent": 12.5
+      },
+      "learnableSkills": [
+        "Snooze"
+      ],
+      "sprite": "eye_goo.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "fireslug",
+      "name": "FireSlug",
+      "level": 18,
+      "zenny": 50,
+      "experience": 94,
+      "drops": [
+        {
+          "name": "Moxa",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "Panacea",
+        "ratePercent": 1.5625
+      },
+      "learnableSkills": [],
+      "sprite": "fireslug.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "fly_man",
+      "name": "Fly Man",
+      "level": 25,
+      "zenny": 140,
+      "experience": 160,
+      "drops": [
+        {
+          "name": "Flame Spear",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "Scale Mail",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "fly_man.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "foreman",
+      "name": "Foreman",
+      "level": 5,
+      "zenny": 33,
+      "experience": 8,
+      "drops": [],
+      "steal": null,
+      "learnableSkills": [],
+      "sprite": "foreman.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "foulweed",
+      "name": "FoulWeed",
+      "level": 42,
+      "zenny": 250,
+      "experience": 1700,
+      "drops": [
+        {
+          "name": "Protein",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "Power Food",
+        "ratePercent": 1.5625
+      },
+      "learnableSkills": [],
+      "sprite": "foulweed.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "galtel",
+      "name": "Galtel",
+      "level": 14,
+      "zenny": 4,
+      "experience": 35,
+      "drops": [],
+      "steal": {
+        "name": "Magic Shard",
+        "ratePercent": 0.78125
+      },
+      "learnableSkills": [],
+      "sprite": "galtel.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "gary",
+      "name": "Gary",
+      "level": 5,
+      "zenny": 0,
+      "experience": 0,
+      "drops": [],
+      "steal": null,
+      "learnableSkills": [],
+      "sprite": "gary.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "gazer",
+      "name": "Gazer",
+      "level": 60,
+      "zenny": 1000,
+      "experience": 1500,
+      "drops": [],
+      "steal": {
+        "name": "Wisdom Fruit",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "gazer.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "ghost",
+      "name": "Ghost",
+      "level": 32,
+      "zenny": 80,
+      "experience": 90,
+      "drops": [
+        {
+          "name": "Buckler",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "Wisdom Seed",
+        "ratePercent": 0.78125
+      },
+      "learnableSkills": [],
+      "sprite": "ghost.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "ghoul",
+      "name": "Ghoul",
+      "level": 20,
+      "zenny": 20,
+      "experience": 22,
+      "drops": [
+        {
+          "name": "High Boots",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "LeatherArmor",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "ghoul.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "gntcrab",
+      "name": "GntCrab",
+      "level": 40,
+      "zenny": 150,
+      "experience": 230,
+      "drops": [
+        {
+          "name": "BlizzardMail",
+          "ratePercent": 0.78125
+        }
+      ],
+      "steal": {
+        "name": "Belladonna",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "gntcrab.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "gntorc",
+      "name": "GntOrc",
+      "level": 50,
+      "zenny": 260,
+      "experience": 480,
+      "drops": [
+        {
+          "name": "Tiger's Cap",
+          "ratePercent": 0.78125
+        }
+      ],
+      "steal": {
+        "name": "Titan Belt",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "gntorc.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "gntroach",
+      "name": "GntRoach",
+      "level": 23,
+      "zenny": 0,
+      "experience": 85,
+      "drops": [
+        {
+          "name": "Vitamin",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "Healing Herb",
+        "ratePercent": 12.5
+      },
+      "learnableSkills": [],
+      "sprite": "gntroach.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "goblin",
+      "name": "Goblin",
+      "level": 4,
+      "zenny": 5,
+      "experience": 2,
+      "drops": [
+        {
+          "name": "Old Popper",
+          "ratePercent": 3.125
+        }
+      ],
+      "steal": {
+        "name": "Bent Sword",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [
+        "Unmotivate"
+      ],
+      "sprite": "goblin.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "gold_egg",
+      "name": "Gold Egg",
+      "level": 80,
+      "zenny": 20000,
+      "experience": 100,
+      "drops": [
+        {
+          "name": "Divine Helm",
+          "ratePercent": 0.390625
+        }
+      ],
+      "steal": {
+        "name": "Diamond Ring",
+        "ratePercent": 1.5625
+      },
+      "learnableSkills": [],
+      "sprite": "gold_egg.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "gonger",
+      "name": "Gonger",
+      "level": 16,
+      "zenny": 27,
+      "experience": 30,
+      "drops": [
+        {
+          "name": "Life Shard",
+          "ratePercent": 0.78125
+        }
+      ],
+      "steal": {
+        "name": "MultiVitamin",
+        "ratePercent": 1.5625
+      },
+      "learnableSkills": [],
+      "sprite": "gonger.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "gonghead",
+      "name": "Gonghead",
+      "level": 10,
+      "zenny": 10,
+      "experience": 8,
+      "drops": [
+        {
+          "name": "Life Shard",
+          "ratePercent": 0.390625
+        }
+      ],
+      "steal": {
+        "name": "Vitamin",
+        "ratePercent": 1.5625
+      },
+      "learnableSkills": [],
+      "sprite": "gonghead.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "goo_king",
+      "name": "Goo King",
+      "level": 50,
+      "zenny": 1000,
+      "experience": 15000,
+      "drops": [
+        {
+          "name": "GooKingSword",
+          "ratePercent": 0.390625
+        }
+      ],
+      "steal": {
+        "name": "Green Apple",
+        "ratePercent": 100.0
+      },
+      "learnableSkills": [],
+      "sprite": "goo_king.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "gooey",
+      "name": "Gooey",
+      "level": 45,
+      "zenny": 4,
+      "experience": 9,
+      "drops": [],
+      "steal": {
+        "name": "Marbles",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "gooey.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "gootitan",
+      "name": "GooTitan",
+      "level": 40,
+      "zenny": 200,
+      "experience": 660,
+      "drops": [
+        {
+          "name": "Protectors",
+          "ratePercent": 0.78125
+        }
+      ],
+      "steal": {
+        "name": "Life Shard",
+        "ratePercent": 1.5625
+      },
+      "learnableSkills": [],
+      "sprite": "gootitan.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "guard",
+      "name": "Guard",
+      "level": 15,
+      "zenny": 24,
+      "experience": 12,
+      "drops": [
+        {
+          "name": "Iron Helm",
+          "ratePercent": 0.78125
+        }
+      ],
+      "steal": {
+        "name": "Healing Herb",
+        "ratePercent": 12.5
+      },
+      "learnableSkills": [],
+      "sprite": "guard.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "hobgobln",
+      "name": "Hobgobln",
+      "level": 46,
+      "zenny": 300,
+      "experience": 800,
+      "drops": [],
+      "steal": {
+        "name": "Power Food",
+        "ratePercent": 1.5625
+      },
+      "learnableSkills": [],
+      "sprite": "hobgobln.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "hopper",
+      "name": "Hopper",
+      "level": 38,
+      "zenny": 120,
+      "experience": 380,
+      "drops": [
+        {
+          "name": "Balance Ring",
+          "ratePercent": 0.78125
+        }
+      ],
+      "steal": {
+        "name": "Fat Frog",
+        "ratePercent": 0.78125
+      },
+      "learnableSkills": [],
+      "sprite": "hopper.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "hugeslug",
+      "name": "HugeSlug",
+      "level": 90,
+      "zenny": 300,
+      "experience": 2100,
+      "drops": [],
+      "steal": {
+        "name": "Vitamins",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "hugeslug.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "hyperbot",
+      "name": "HyperBot",
+      "level": 13,
+      "zenny": 0,
+      "experience": 120,
+      "drops": [
+        {
+          "name": "Ginseng",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "Cuirass",
+        "ratePercent": 1.5625
+      },
+      "learnableSkills": [],
+      "sprite": "hyperbot.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "ice_toad",
+      "name": "Ice Toad",
+      "level": 15,
+      "zenny": 45,
+      "experience": 63,
+      "drops": [
+        {
+          "name": "Soul Gem",
+          "ratePercent": 0.78125
+        }
+      ],
+      "steal": {
+        "name": "Life Shard",
+        "ratePercent": 0.78125
+      },
+      "learnableSkills": [],
+      "sprite": "ice_toad.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "icedrake",
+      "name": "IceDrake",
+      "level": 45,
+      "zenny": 250,
+      "experience": 2050,
+      "drops": [
+        {
+          "name": "Dragonfang",
+          "ratePercent": 0.390625
+        }
+      ],
+      "steal": {
+        "name": "Ring of Ice",
+        "ratePercent": 0.78125
+      },
+      "learnableSkills": [],
+      "sprite": "icedrake.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "insector",
+      "name": "Insector",
+      "level": 32,
+      "zenny": 220,
+      "experience": 520,
+      "drops": [
+        {
+          "name": "Gale Javelin",
+          "ratePercent": 0.78125
+        }
+      ],
+      "steal": {
+        "name": "Beef Jerky",
+        "ratePercent": 12.5
+      },
+      "learnableSkills": [],
+      "sprite": "insector.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "kingtoad",
+      "name": "KingToad",
+      "level": 30,
+      "zenny": 150,
+      "experience": 280,
+      "drops": [
+        {
+          "name": "Life Shard",
+          "ratePercent": 0.78125
+        }
+      ],
+      "steal": {
+        "name": "Healing Herb",
+        "ratePercent": 12.5
+      },
+      "learnableSkills": [],
+      "sprite": "kingtoad.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "lava_man",
+      "name": "Lava Man",
+      "level": 20,
+      "zenny": 75,
+      "experience": 90,
+      "drops": [
+        {
+          "name": "Firecracker",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "Vitamin",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "lava_man.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "lizard",
+      "name": "Lizard",
+      "level": 20,
+      "zenny": 25,
+      "experience": 28,
+      "drops": [],
+      "steal": {
+        "name": "Panacea",
+        "ratePercent": 1.5625
+      },
+      "learnableSkills": [
+        "Blind"
+      ],
+      "sprite": "lizard.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "lizardman",
+      "name": "LizardMan",
+      "level": 30,
+      "zenny": 102,
+      "experience": 160,
+      "drops": [
+        {
+          "name": "Flame Shield",
+          "ratePercent": 0.391
+        }
+      ],
+      "steal": {
+        "name": "Broad Sword",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "lizardman.png"
+    },
+    {
+      "key": "mad_gong",
+      "name": "Mad Gong",
+      "level": 40,
+      "zenny": 0,
+      "experience": 850,
+      "drops": [],
+      "steal": {
+        "name": "Ginseng",
+        "ratePercent": 12.5
+      },
+      "learnableSkills": [
+        "Charge"
+      ],
+      "sprite": "mad_gong.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "mage_goo",
+      "name": "Mage Goo",
+      "level": 6,
+      "zenny": 20,
+      "experience": 6,
+      "drops": [
+        {
+          "name": "Wisdom Seed",
+          "ratePercent": 0.390625
+        }
+      ],
+      "steal": {
+        "name": "Healing Herb",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [
+        "Burn"
+      ],
+      "sprite": "mage_goo.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "magmaite",
+      "name": "Magmaite",
+      "level": 50,
+      "zenny": 300,
+      "experience": 1300,
+      "drops": [
+        {
+          "name": "Royal Armor",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "Napalm",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "magmaite.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "man_trap",
+      "name": "Man Trap",
+      "level": 10,
+      "zenny": 40,
+      "experience": 24,
+      "drops": [
+        {
+          "name": "Panacea",
+          "ratePercent": 0.78125
+        }
+      ],
+      "steal": {
+        "name": "PointedStick",
+        "ratePercent": 50.0
+      },
+      "learnableSkills": [],
+      "sprite": "man_trap.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "miner",
+      "name": "Miner",
+      "level": 5,
+      "zenny": 20,
+      "experience": 5,
+      "drops": [],
+      "steal": null,
+      "learnableSkills": [],
+      "sprite": "miner.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "mist_man",
+      "name": "Mist Man",
+      "level": 50,
+      "zenny": 400,
+      "experience": 5200,
+      "drops": [
+        {
+          "name": "Mist Armor",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "SeekingSword",
+        "ratePercent": 1.5625
+      },
+      "learnableSkills": [],
+      "sprite": "mist_man.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "mogu",
+      "name": "Mogu",
+      "level": 5,
+      "zenny": 0,
+      "experience": 0,
+      "drops": [],
+      "steal": null,
+      "learnableSkills": [],
+      "sprite": "mogu.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "multibot",
+      "name": "MultiBot",
+      "level": 30,
+      "zenny": 0,
+      "experience": 300,
+      "drops": [
+        {
+          "name": "Barrier Ring",
+          "ratePercent": 0.78125
+        }
+      ],
+      "steal": {
+        "name": "Silver Mail",
+        "ratePercent": 1.5625
+      },
+      "learnableSkills": [],
+      "sprite": "multibot.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "mutant",
+      "name": "Mutant",
+      "level": 30,
+      "zenny": 300,
+      "experience": 600,
+      "drops": [],
+      "steal": null,
+      "learnableSkills": [],
+      "sprite": "mutant.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "myria",
+      "name": "Myria",
+      "level": 120,
+      "zenny": 0,
+      "experience": 0,
+      "drops": [],
+      "steal": {
+        "name": "Napalm",
+        "ratePercent": 0.390625
+      },
+      "learnableSkills": [],
+      "sprite": "myria.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "newt",
+      "name": "Newt",
+      "level": 45,
+      "zenny": 350,
+      "experience": 1550,
+      "drops": [
+        {
+          "name": "Mind Shield",
+          "ratePercent": 0.390625
+        }
+      ],
+      "steal": {
+        "name": "Heat Shotel",
+        "ratePercent": 0.78125
+      },
+      "learnableSkills": [],
+      "sprite": "newt.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "nightbat",
+      "name": "NightBat",
+      "level": 35,
+      "zenny": 58,
+      "experience": 350,
+      "drops": [
+        {
+          "name": "Protein",
+          "ratePercent": 0.78125
+        }
+      ],
+      "steal": {
+        "name": "Power Food",
+        "ratePercent": 0.78125
+      },
+      "learnableSkills": [],
+      "sprite": "nightbat.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "nitemare",
+      "name": "Nitemare",
+      "level": 45,
+      "zenny": 220,
+      "experience": 850,
+      "drops": [
+        {
+          "name": "Burglar Garb",
+          "ratePercent": 0.78125
+        }
+      ],
+      "steal": {
+        "name": "Hawk's Ring",
+        "ratePercent": 0.78125
+      },
+      "learnableSkills": [],
+      "sprite": "nitemare.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "nut_mage",
+      "name": "Nut Mage",
+      "level": 10,
+      "zenny": 18,
+      "experience": 17,
+      "drops": [
+        {
+          "name": "Berries",
+          "ratePercent": 12.5
+        }
+      ],
+      "steal": {
+        "name": "Molotov",
+        "ratePercent": 100.0
+      },
+      "learnableSkills": [],
+      "sprite": "nut_mage.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "nutarchr",
+      "name": "NutArchr",
+      "level": 18,
+      "zenny": 14,
+      "experience": 25,
+      "drops": [
+        {
+          "name": "Panacea",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "Berries",
+        "ratePercent": 12.5
+      },
+      "learnableSkills": [
+        "Target"
+      ],
+      "sprite": "nutarchr.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "nuttroop",
+      "name": "NutTroop",
+      "level": 15,
+      "zenny": 16,
+      "experience": 15,
+      "drops": [
+        {
+          "name": "Broad Sword",
+          "ratePercent": 0.78125
+        }
+      ],
+      "steal": {
+        "name": "Berries",
+        "ratePercent": 12.5
+      },
+      "learnableSkills": [
+        "Double Blow"
+      ],
+      "sprite": "nuttroop.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "operator",
+      "name": "Operator",
+      "level": 5,
+      "zenny": 0,
+      "experience": 0,
+      "drops": [],
+      "steal": null,
+      "learnableSkills": [],
+      "sprite": "operator.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "orc",
+      "name": "Orc",
+      "level": 18,
+      "zenny": 62,
+      "experience": 58,
+      "drops": [
+        {
+          "name": "Titan Belt",
+          "ratePercent": 0.78125
+        }
+      ],
+      "steal": {
+        "name": "BronzeShield",
+        "ratePercent": 1.5625
+      },
+      "learnableSkills": [
+        "Last Resort"
+      ],
+      "sprite": "orc.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "painweed",
+      "name": "PainWeed",
+      "level": 20,
+      "zenny": 40,
+      "experience": 57,
+      "drops": [],
+      "steal": {
+        "name": "Bat Amulet",
+        "ratePercent": 0.78125
+      },
+      "learnableSkills": [],
+      "sprite": "painweed.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "patrio",
+      "name": "Patrio",
+      "level": 30,
+      "zenny": 120,
+      "experience": 200,
+      "drops": [
+        {
+          "name": "Claymore",
+          "ratePercent": 12.5
+        }
+      ],
+      "steal": {
+        "name": "Scale Mail",
+        "ratePercent": 12.5
+      },
+      "learnableSkills": [],
+      "sprite": "patrio.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "phantom",
+      "name": "Phantom",
+      "level": 35,
+      "zenny": 200,
+      "experience": 115,
+      "drops": [
+        {
+          "name": "Crepe Cape",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "Belladonna",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "phantom.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "pipebomb",
+      "name": "PipeBomb",
+      "level": 36,
+      "zenny": 180,
+      "experience": 495,
+      "drops": [
+        {
+          "name": "Ivory Dice",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "Vitamin",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "pipebomb.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "plant42",
+      "name": "Plant42",
+      "level": 38,
+      "zenny": 0,
+      "experience": 1200,
+      "drops": [
+        {
+          "name": "Vitamins",
+          "ratePercent": 0.78125
+        }
+      ],
+      "steal": {
+        "name": "Mandrake",
+        "ratePercent": 12.5
+      },
+      "learnableSkills": [],
+      "sprite": "plant42.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "pooch",
+      "name": "Pooch",
+      "level": 15,
+      "zenny": 10,
+      "experience": 55,
+      "drops": [],
+      "steal": {
+        "name": "Vitamin",
+        "ratePercent": 12.5
+      },
+      "learnableSkills": [],
+      "sprite": "pooch.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "protobot",
+      "name": "ProtoBot",
+      "level": 12,
+      "zenny": 0,
+      "experience": 30,
+      "drops": [
+        {
+          "name": "Cuirass",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "Marbles",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "protobot.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "puff_goo",
+      "name": "Puff Goo",
+      "level": 9,
+      "zenny": 7,
+      "experience": 15,
+      "drops": [
+        {
+          "name": "Vitamin",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "Healing Herb",
+        "ratePercent": 12.5
+      },
+      "learnableSkills": [],
+      "sprite": "puff_goo.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "rankweed",
+      "name": "RankWeed",
+      "level": 20,
+      "zenny": 40,
+      "experience": 57,
+      "drops": [],
+      "steal": {
+        "name": "Bat Amulet",
+        "ratePercent": 0.78125
+      },
+      "learnableSkills": [],
+      "sprite": "rankweed.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "reaper",
+      "name": "Reaper",
+      "level": 60,
+      "zenny": 270,
+      "experience": 420,
+      "drops": [
+        {
+          "name": "PhantomDress",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "Magic Shard",
+        "ratePercent": 1.5625
+      },
+      "learnableSkills": [],
+      "sprite": "reaper.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "reddrake",
+      "name": "RedDrake",
+      "level": 45,
+      "zenny": 250,
+      "experience": 2050,
+      "drops": [
+        {
+          "name": "Dragonfang",
+          "ratePercent": 0.390625
+        }
+      ],
+      "steal": {
+        "name": "Ring of Fire",
+        "ratePercent": 0.78125
+      },
+      "learnableSkills": [],
+      "sprite": "reddrake.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "revenant",
+      "name": "Revenant",
+      "level": 45,
+      "zenny": 500,
+      "experience": 1500,
+      "drops": [
+        {
+          "name": "Diana'sDress",
+          "ratePercent": 0.390625
+        }
+      ],
+      "steal": {
+        "name": "Belladonna",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "revenant.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "ripper",
+      "name": "Ripper",
+      "level": 10,
+      "zenny": 5,
+      "experience": 7,
+      "drops": [
+        {
+          "name": "Swallow Eye",
+          "ratePercent": 0.390625
+        }
+      ],
+      "steal": {
+        "name": "Berries",
+        "ratePercent": 12.5
+      },
+      "learnableSkills": [
+        "Blind"
+      ],
+      "sprite": "ripper.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "roach",
+      "name": "Roach",
+      "level": 8,
+      "zenny": 0,
+      "experience": 10,
+      "drops": [
+        {
+          "name": "Vitamin",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "Healing Herb",
+        "ratePercent": 12.5
+      },
+      "learnableSkills": [
+        "Jump"
+      ],
+      "sprite": "roach.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "rocky",
+      "name": "Rocky",
+      "level": 18,
+      "zenny": 0,
+      "experience": 85,
+      "drops": [],
+      "steal": {
+        "name": "Life Shard",
+        "ratePercent": 1.5625
+      },
+      "learnableSkills": [],
+      "sprite": "rocky.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "sample_1",
+      "name": "Sample 1",
+      "level": 20,
+      "zenny": 50,
+      "experience": 95,
+      "drops": [],
+      "steal": {
+        "name": "Power Food",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "sample_1.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "sample_2",
+      "name": "Sample 2",
+      "level": 80,
+      "zenny": 300,
+      "experience": 2100,
+      "drops": [],
+      "steal": {
+        "name": "Vitamins",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "sample_2.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "sample_3",
+      "name": "Sample 3",
+      "level": 80,
+      "zenny": 1500,
+      "experience": 2000,
+      "drops": [],
+      "steal": {
+        "name": "Silver Mail",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "sample_3.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "sample_4",
+      "name": "Sample 4",
+      "level": 80,
+      "zenny": 500,
+      "experience": 6000,
+      "drops": [
+        {
+          "name": "Dragonfang",
+          "ratePercent": 0.390625
+        }
+      ],
+      "steal": {
+        "name": "Ring of Fire",
+        "ratePercent": 0.78125
+      },
+      "learnableSkills": [],
+      "sprite": "sample_4.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "sample_5",
+      "name": "Sample 5",
+      "level": 48,
+      "zenny": 200,
+      "experience": 3000,
+      "drops": [],
+      "steal": null,
+      "learnableSkills": [],
+      "sprite": "sample_5.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "sample_6",
+      "name": "Sample 6",
+      "level": 60,
+      "zenny": 500,
+      "experience": 3000,
+      "drops": [],
+      "steal": null,
+      "learnableSkills": [],
+      "sprite": "sample_6.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "sample_7",
+      "name": "Sample 7",
+      "level": 70,
+      "zenny": 1000,
+      "experience": 6000,
+      "drops": [],
+      "steal": null,
+      "learnableSkills": [],
+      "sprite": "sample_7.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "sample_8",
+      "name": "Sample 8",
+      "level": 16,
+      "zenny": 0,
+      "experience": 85,
+      "drops": [],
+      "steal": {
+        "name": "Life Shard",
+        "ratePercent": 50.0
+      },
+      "learnableSkills": [],
+      "sprite": "sample_8.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "sample_9",
+      "name": "Sample 9",
+      "level": 80,
+      "zenny": 500,
+      "experience": 2000,
+      "drops": [],
+      "steal": null,
+      "learnableSkills": [],
+      "sprite": "sample_9.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "sample10",
+      "name": "Sample10",
+      "level": 90,
+      "zenny": 800,
+      "experience": 5000,
+      "drops": [
+        {
+          "name": "Ring of Ice",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "Life Shard",
+        "ratePercent": 12.5
+      },
+      "learnableSkills": [],
+      "sprite": "sample10.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "sample11",
+      "name": "Sample11",
+      "level": 90,
+      "zenny": 800,
+      "experience": 5000,
+      "drops": [
+        {
+          "name": "Ring of Fire",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "Life Shard",
+        "ratePercent": 12.5
+      },
+      "learnableSkills": [],
+      "sprite": "sample11.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "sample12",
+      "name": "Sample12",
+      "level": 90,
+      "zenny": 800,
+      "experience": 5000,
+      "drops": [
+        {
+          "name": "Thunder Ring",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "Life Shard",
+        "ratePercent": 12.5
+      },
+      "learnableSkills": [],
+      "sprite": "sample12.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "scorpion",
+      "name": "Scorpion",
+      "level": 40,
+      "zenny": 320,
+      "experience": 620,
+      "drops": [
+        {
+          "name": "Protein",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "Antidote",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "scorpion.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "scylla",
+      "name": "Scylla",
+      "level": 70,
+      "zenny": 0,
+      "experience": 500,
+      "drops": [
+        {
+          "name": "Protein",
+          "ratePercent": 3.125
+        }
+      ],
+      "steal": {
+        "name": "Power Food",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "scylla.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "shroom",
+      "name": "Shroom",
+      "level": 110,
+      "zenny": 300,
+      "experience": 3900,
+      "drops": [
+        {
+          "name": "Wisdom Ring",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "Wisdom Fruit",
+        "ratePercent": 0.78125
+      },
+      "learnableSkills": [],
+      "sprite": "shroom.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "slasher",
+      "name": "Slasher",
+      "level": 80,
+      "zenny": 70,
+      "experience": 95,
+      "drops": [
+        {
+          "name": "Swallow Eye",
+          "ratePercent": 0.78125
+        }
+      ],
+      "steal": {
+        "name": "Berries",
+        "ratePercent": 12.5
+      },
+      "learnableSkills": [],
+      "sprite": "slasher.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "sleepy",
+      "name": "Sleepy",
+      "level": 23,
+      "zenny": 66,
+      "experience": 95,
+      "drops": [
+        {
+          "name": "Fat Frog",
+          "ratePercent": 0.390625
+        }
+      ],
+      "steal": {
+        "name": "Baby Frog",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "sleepy.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "slug",
+      "name": "Slug",
+      "level": 15,
+      "zenny": 20,
+      "experience": 35,
+      "drops": [],
+      "steal": null,
+      "learnableSkills": [],
+      "sprite": "slug.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "spectre",
+      "name": "Spectre",
+      "level": 22,
+      "zenny": 75,
+      "experience": 150,
+      "drops": [
+        {
+          "name": "Barrier Ring",
+          "ratePercent": 0.78125
+        }
+      ],
+      "steal": {
+        "name": "Wisdom Seed",
+        "ratePercent": 0.78125
+      },
+      "learnableSkills": [],
+      "sprite": "spectre.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "spiker",
+      "name": "Spiker",
+      "level": 45,
+      "zenny": 125,
+      "experience": 240,
+      "drops": [
+        {
+          "name": "Soul Gem",
+          "ratePercent": 0.390625
+        }
+      ],
+      "steal": {
+        "name": "Antidote",
+        "ratePercent": 12.5
+      },
+      "learnableSkills": [],
+      "sprite": "spiker.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "tankbot",
+      "name": "TankBot",
+      "level": 50,
+      "zenny": 0,
+      "experience": 500,
+      "drops": [
+        {
+          "name": "Wisdom Fruit",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "Wisdom Seed",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "tankbot.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "tar_man",
+      "name": "Tar Man",
+      "level": 14,
+      "zenny": 15,
+      "experience": 70,
+      "drops": [
+        {
+          "name": "MultiVitamin",
+          "ratePercent": 0.78125
+        }
+      ],
+      "steal": {
+        "name": "Clay Vase",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "tar_man.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "thanotos",
+      "name": "Thanotos",
+      "level": 40,
+      "zenny": 0,
+      "experience": 755,
+      "drops": [
+        {
+          "name": "Panacea",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "Clothing",
+        "ratePercent": 1.5625
+      },
+      "learnableSkills": [],
+      "sprite": "thanotos.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "thrasher",
+      "name": "Thrasher",
+      "level": 29,
+      "zenny": 110,
+      "experience": 185,
+      "drops": [],
+      "steal": {
+        "name": "Wisdom Seed",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "thrasher.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "thunder",
+      "name": "Thunder",
+      "level": 12,
+      "zenny": 18,
+      "experience": 16,
+      "drops": [],
+      "steal": {
+        "name": "Taser",
+        "ratePercent": 1.5625
+      },
+      "learnableSkills": [],
+      "sprite": "thunder.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "torast",
+      "name": "Torast",
+      "level": 10,
+      "zenny": 8,
+      "experience": 32,
+      "drops": [],
+      "steal": {
+        "name": "Magic Shard",
+        "ratePercent": 0.78125
+      },
+      "learnableSkills": [],
+      "sprite": "torast.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "torch",
+      "name": "Torch",
+      "level": 8,
+      "zenny": 0,
+      "experience": 0,
+      "drops": [],
+      "steal": null,
+      "learnableSkills": [],
+      "sprite": "torch.png",
+      "source": "original-USA-enemy-record",
+      "spriteVerified": true,
+      "spriteSource": "original-USA-AREA120-flame"
+    },
+    {
+      "key": "toxicfly",
+      "name": "ToxicFly",
+      "level": 25,
+      "zenny": 20,
+      "experience": 70,
+      "drops": [],
+      "steal": {
+        "name": "Antidote",
+        "ratePercent": 1.5625
+      },
+      "learnableSkills": [],
+      "sprite": "toxicfly.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "tricker",
+      "name": "Tricker",
+      "level": 23,
+      "zenny": 120,
+      "experience": 70,
+      "drops": [
+        {
+          "name": "ThievesKnife",
+          "ratePercent": 0.78125
+        }
+      ],
+      "steal": {
+        "name": "Gems",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "tricker.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "vagabond",
+      "name": "Vagabond",
+      "level": 22,
+      "zenny": 80,
+      "experience": 88,
+      "drops": [
+        {
+          "name": "MithrilArmor",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "Moon Sword",
+        "ratePercent": 1.5625
+      },
+      "learnableSkills": [],
+      "sprite": "vagabond.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "vampire",
+      "name": "Vampire",
+      "level": 70,
+      "zenny": 1000,
+      "experience": 12000,
+      "drops": [
+        {
+          "name": "Lifestealer",
+          "ratePercent": 0.78125
+        }
+      ],
+      "steal": {
+        "name": "Burglar Garb",
+        "ratePercent": 0.78125
+      },
+      "learnableSkills": [],
+      "sprite": "vampire.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "vileweed",
+      "name": "VileWeed",
+      "level": 35,
+      "zenny": 0,
+      "experience": 750,
+      "drops": [],
+      "steal": {
+        "name": "Rice Ball",
+        "ratePercent": 100.0
+      },
+      "learnableSkills": [],
+      "sprite": "vileweed.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "volt",
+      "name": "Volt",
+      "level": 6,
+      "zenny": 6,
+      "experience": 28,
+      "drops": [],
+      "steal": {
+        "name": "Taser",
+        "ratePercent": 0.78125
+      },
+      "learnableSkills": [],
+      "sprite": "volt.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "vulcan",
+      "name": "Vulcan",
+      "level": 25,
+      "zenny": 300,
+      "experience": 180,
+      "drops": [
+        {
+          "name": "Magma Armor",
+          "ratePercent": 3.125
+        }
+      ],
+      "steal": {
+        "name": "Protein",
+        "ratePercent": 1.5625
+      },
+      "learnableSkills": [],
+      "sprite": "vulcan.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "weretiger",
+      "name": "Weretiger",
+      "level": 60,
+      "zenny": 600,
+      "experience": 450,
+      "drops": [
+        {
+          "name": "|droprate =",
+          "ratePercent": 0.0
+        }
+      ],
+      "steal": {
+        "name": "|stealrate =",
+        "ratePercent": 0.0
+      },
+      "learnableSkills": [],
+      "sprite": "weretiger.png"
+    },
+    {
+      "key": "worker",
+      "name": "Worker",
+      "level": 5,
+      "zenny": 20,
+      "experience": 65,
+      "drops": [],
+      "steal": null,
+      "learnableSkills": [],
+      "sprite": "worker.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "wraith",
+      "name": "Wraith",
+      "level": 44,
+      "zenny": 275,
+      "experience": 1250,
+      "drops": [
+        {
+          "name": "Divine Helm",
+          "ratePercent": 0.78125
+        }
+      ],
+      "steal": {
+        "name": "Soul Gem",
+        "ratePercent": 0.78125
+      },
+      "learnableSkills": [],
+      "sprite": "wraith.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "zig",
+      "name": "Zig",
+      "level": 45,
+      "zenny": 0,
+      "experience": 0,
+      "drops": [],
+      "steal": null,
+      "learnableSkills": [],
+      "sprite": "zig.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "zombie",
+      "name": "Zombie",
+      "level": 6,
+      "zenny": 8,
+      "experience": 8,
+      "drops": [
+        {
+          "name": "Bracers",
+          "ratePercent": 3.125
+        }
+      ],
+      "steal": {
+        "name": "Clothing",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "zombie.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "zombiedr",
+      "name": "ZombieDr",
+      "level": 30,
+      "zenny": 215,
+      "experience": 80,
+      "drops": [
+        {
+          "name": "Vitamins",
+          "ratePercent": 0.78125
+        }
+      ],
+      "steal": {
+        "name": "MultiVitamin",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "zombiedr.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "armorbot",
+      "name": "Armor Bot",
+      "level": 25,
+      "zenny": 0,
+      "experience": 45,
+      "drops": [
+        {
+          "name": "Marbles",
+          "ratePercent": 3.125
+        }
+      ],
+      "steal": {
+        "name": "Breastplate",
+        "ratePercent": 1.5625
+      },
+      "learnableSkills": [
+        "Charge"
+      ],
+      "sprite": "armor_bot.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "bigbulb",
+      "name": "Big Bulb",
+      "level": 40,
+      "zenny": 75,
+      "experience": 100,
+      "drops": [
+        {
+          "name": "Life Shard",
+          "ratePercent": 0.78125
+        }
+      ],
+      "steal": {
+        "name": "Mandrake",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "big_bulb.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "bloodbat",
+      "name": "Blood Bat",
+      "level": 18,
+      "zenny": 30,
+      "experience": 55,
+      "drops": [],
+      "steal": {
+        "name": "Berries",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "blood_bat.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "bully1",
+      "name": "Bully 1",
+      "level": 20,
+      "zenny": 100,
+      "experience": 80,
+      "drops": [
+        {
+          "name": "Life Shard",
+          "ratePercent": 0.78125
+        }
+      ],
+      "steal": {
+        "name": "Beef Jerky",
+        "ratePercent": 100.0
+      },
+      "learnableSkills": [],
+      "sprite": "bully_1.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "bully2",
+      "name": "Bully 2",
+      "level": 20,
+      "zenny": 100,
+      "experience": 80,
+      "drops": [
+        {
+          "name": "Wisdom Seed",
+          "ratePercent": 0.78125
+        }
+      ],
+      "steal": {
+        "name": "Beef Jerky",
+        "ratePercent": 100.0
+      },
+      "learnableSkills": [],
+      "sprite": "bully_2.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "dzombie",
+      "name": "D.Zombie",
+      "level": 110,
+      "zenny": 300,
+      "experience": 1000,
+      "drops": [
+        {
+          "name": "Dragon Tear",
+          "ratePercent": 0.78125
+        }
+      ],
+      "steal": {
+        "name": "Power Food",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "d_zombie.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "egggang",
+      "name": "Egg Gang",
+      "level": 45,
+      "zenny": 420,
+      "experience": 560,
+      "drops": [
+        {
+          "name": "Ivory Dice",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "Beads",
+        "ratePercent": 1.5625
+      },
+      "learnableSkills": [],
+      "sprite": "egg_gang.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "eyebulb",
+      "name": "Eye Bulb",
+      "level": 18,
+      "zenny": 42,
+      "experience": 80,
+      "drops": [
+        {
+          "name": "Vitamins",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "Mandrake",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "eye_bulb.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "eyegoo",
+      "name": "Eye Goo",
+      "level": 4,
+      "zenny": 4,
+      "experience": 2,
+      "drops": [
+        {
+          "name": "Vitamin",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "Healing Herb",
+        "ratePercent": 12.5
+      },
+      "learnableSkills": [
+        "Snooze"
+      ],
+      "sprite": "eye_goo.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "flyman",
+      "name": "Fly Man",
+      "level": 25,
+      "zenny": 140,
+      "experience": 160,
+      "drops": [
+        {
+          "name": "Flame Spear",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "Scale Mail",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "fly_man.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "goldegg",
+      "name": "Gold Egg",
+      "level": 80,
+      "zenny": 20000,
+      "experience": 100,
+      "drops": [
+        {
+          "name": "Divine Helm",
+          "ratePercent": 0.390625
+        }
+      ],
+      "steal": {
+        "name": "Diamond Ring",
+        "ratePercent": 1.5625
+      },
+      "learnableSkills": [],
+      "sprite": "gold_egg.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "gooking",
+      "name": "Goo King",
+      "level": 50,
+      "zenny": 1000,
+      "experience": 15000,
+      "drops": [
+        {
+          "name": "GooKingSword",
+          "ratePercent": 0.390625
+        }
+      ],
+      "steal": {
+        "name": "Green Apple",
+        "ratePercent": 100.0
+      },
+      "learnableSkills": [],
+      "sprite": "goo_king.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "icetoad",
+      "name": "Ice Toad",
+      "level": 15,
+      "zenny": 45,
+      "experience": 63,
+      "drops": [
+        {
+          "name": "Soul Gem",
+          "ratePercent": 0.78125
+        }
+      ],
+      "steal": {
+        "name": "Life Shard",
+        "ratePercent": 0.78125
+      },
+      "learnableSkills": [],
+      "sprite": "ice_toad.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "lavaman",
+      "name": "Lava Man",
+      "level": 20,
+      "zenny": 75,
+      "experience": 90,
+      "drops": [
+        {
+          "name": "Firecracker",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "Vitamin",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "lava_man.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "madgong",
+      "name": "Mad Gong",
+      "level": 40,
+      "zenny": 0,
+      "experience": 850,
+      "drops": [],
+      "steal": {
+        "name": "Ginseng",
+        "ratePercent": 12.5
+      },
+      "learnableSkills": [
+        "Charge"
+      ],
+      "sprite": "mad_gong.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "magegoo",
+      "name": "Mage Goo",
+      "level": 6,
+      "zenny": 20,
+      "experience": 6,
+      "drops": [
+        {
+          "name": "Wisdom Seed",
+          "ratePercent": 0.390625
+        }
+      ],
+      "steal": {
+        "name": "Healing Herb",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [
+        "Burn"
+      ],
+      "sprite": "mage_goo.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "mantrap",
+      "name": "Man Trap",
+      "level": 10,
+      "zenny": 40,
+      "experience": 24,
+      "drops": [
+        {
+          "name": "Panacea",
+          "ratePercent": 0.78125
+        }
+      ],
+      "steal": {
+        "name": "PointedStick",
+        "ratePercent": 50.0
+      },
+      "learnableSkills": [],
+      "sprite": "man_trap.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "mistman",
+      "name": "Mist Man",
+      "level": 50,
+      "zenny": 400,
+      "experience": 5200,
+      "drops": [
+        {
+          "name": "Mist Armor",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "SeekingSword",
+        "ratePercent": 1.5625
+      },
+      "learnableSkills": [],
+      "sprite": "mist_man.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "nutmage",
+      "name": "Nut Mage",
+      "level": 10,
+      "zenny": 18,
+      "experience": 17,
+      "drops": [
+        {
+          "name": "Berries",
+          "ratePercent": 12.5
+        }
+      ],
+      "steal": {
+        "name": "Molotov",
+        "ratePercent": 100.0
+      },
+      "learnableSkills": [],
+      "sprite": "nut_mage.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "puffgoo",
+      "name": "Puff Goo",
+      "level": 9,
+      "zenny": 7,
+      "experience": 15,
+      "drops": [
+        {
+          "name": "Vitamin",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "Healing Herb",
+        "ratePercent": 12.5
+      },
+      "learnableSkills": [],
+      "sprite": "puff_goo.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "sample1",
+      "name": "Sample 1",
+      "level": 20,
+      "zenny": 50,
+      "experience": 95,
+      "drops": [],
+      "steal": {
+        "name": "Power Food",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "sample_1.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "sample2",
+      "name": "Sample 2",
+      "level": 80,
+      "zenny": 300,
+      "experience": 2100,
+      "drops": [],
+      "steal": {
+        "name": "Vitamins",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "sample_2.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "sample3",
+      "name": "Sample 3",
+      "level": 80,
+      "zenny": 1500,
+      "experience": 2000,
+      "drops": [],
+      "steal": {
+        "name": "Silver Mail",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "sample_3.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "sample4",
+      "name": "Sample 4",
+      "level": 80,
+      "zenny": 500,
+      "experience": 6000,
+      "drops": [
+        {
+          "name": "Dragonfang",
+          "ratePercent": 0.390625
+        }
+      ],
+      "steal": {
+        "name": "Ring of Fire",
+        "ratePercent": 0.78125
+      },
+      "learnableSkills": [],
+      "sprite": "sample_4.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "sample5",
+      "name": "Sample 5",
+      "level": 48,
+      "zenny": 200,
+      "experience": 3000,
+      "drops": [],
+      "steal": null,
+      "learnableSkills": [],
+      "sprite": "sample_5.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "sample6",
+      "name": "Sample 6",
+      "level": 60,
+      "zenny": 500,
+      "experience": 3000,
+      "drops": [],
+      "steal": null,
+      "learnableSkills": [],
+      "sprite": "sample_6.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "sample7",
+      "name": "Sample 7",
+      "level": 70,
+      "zenny": 1000,
+      "experience": 6000,
+      "drops": [],
+      "steal": null,
+      "learnableSkills": [],
+      "sprite": "sample_7.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "sample8",
+      "name": "Sample 8",
+      "level": 16,
+      "zenny": 0,
+      "experience": 85,
+      "drops": [],
+      "steal": {
+        "name": "Life Shard",
+        "ratePercent": 50.0
+      },
+      "learnableSkills": [],
+      "sprite": "sample_8.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "sample9",
+      "name": "Sample 9",
+      "level": 80,
+      "zenny": 500,
+      "experience": 2000,
+      "drops": [],
+      "steal": null,
+      "learnableSkills": [],
+      "sprite": "sample_9.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "tarman",
+      "name": "Tar Man",
+      "level": 14,
+      "zenny": 15,
+      "experience": 70,
+      "drops": [
+        {
+          "name": "MultiVitamin",
+          "ratePercent": 0.78125
+        }
+      ],
+      "steal": {
+        "name": "Clay Vase",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "tar_man.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "lizardmn",
+      "name": "LizardMan",
+      "level": 30,
+      "zenny": 102,
+      "experience": 160,
+      "drops": [
+        {
+          "name": "Flame Shield",
+          "ratePercent": 0.390625
+        }
+      ],
+      "steal": {
+        "name": "Broad Sword",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [],
+      "sprite": "lizardman.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "weretigr",
+      "name": "Weretiger",
+      "level": 60,
+      "zenny": 450,
+      "experience": 600,
+      "drops": [],
+      "steal": null,
+      "learnableSkills": [],
+      "sprite": "weretiger.png",
+      "source": "original-USA-enemy-record"
+    },
+    {
+      "key": "balio",
+      "name": "Balio",
+      "level": 28,
+      "zenny": 180,
+      "experience": 85,
+      "drops": [
+        {
+          "name": "AsbestosArmr",
+          "ratePercent": 100.0
+        }
+      ],
+      "steal": {
+        "name": "Protein",
+        "ratePercent": 0.390625
+      },
+      "learnableSkills": [
+        "Not mapped"
+      ],
+      "sprite": "balio.png",
+      "source": "original-USA-enemy-record",
+      "spriteVerified": true,
+      "spriteSource": "https://www.spriters-resource.com/playstation/breathoffire3/asset/40491/"
+    },
+    {
+      "key": "sunder",
+      "name": "Sunder",
+      "level": 25,
+      "zenny": 4,
+      "experience": 25,
+      "drops": [
+        {
+          "name": "Broad Sword",
+          "ratePercent": 100.0
+        }
+      ],
+      "steal": {
+        "name": "Life Shard",
+        "ratePercent": 0.390625
+      },
+      "learnableSkills": [
+        "Not mapped"
+      ],
+      "sprite": "sunder.png",
+      "source": "original-USA-enemy-record",
+      "spriteVerified": true,
+      "spriteSource": "https://www.spriters-resource.com/playstation/breathoffire3/asset/40522/"
+    },
+    {
+      "key": "nue",
+      "name": "Nue",
+      "level": 20,
+      "zenny": 50,
+      "experience": 95,
+      "drops": [],
+      "steal": {
+        "name": "Power Food",
+        "ratePercent": 1.5625
+      },
+      "learnableSkills": [
+        "Not mapped"
+      ],
+      "sprite": "nue.png",
+      "source": "original-USA-enemy-record",
+      "spriteVerified": true,
+      "spriteSource": "https://www.spriters-resource.com/playstation/breathoffire3/asset/40516/"
+    },
+    {
+      "key": "kassen",
+      "name": "Kassen",
+      "level": 14,
+      "zenny": 20,
+      "experience": 37,
+      "drops": [],
+      "steal": {
+        "name": "Magic Shard",
+        "ratePercent": 0.78125
+      },
+      "learnableSkills": [
+        "Not mapped"
+      ],
+      "sprite": "kassen.png",
+      "source": "original-USA-enemy-record",
+      "spriteVerified": true,
+      "spriteSource": "https://www.spriters-resource.com/playstation/breathoffire3/asset/40509/"
+    },
+    {
+      "key": "amalgam",
+      "name": "Amalgam",
+      "level": 20,
+      "zenny": 200,
+      "experience": 210,
+      "drops": [],
+      "steal": {
+        "name": "Magic Shard",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [
+        "Not mapped"
+      ],
+      "sprite": "amalgam.png",
+      "source": "original-USA-enemy-record",
+      "spriteVerified": true,
+      "spriteSource": "https://www.spriters-resource.com/playstation/breathoffire3/asset/40487/"
+    },
+    {
+      "key": "nina",
+      "name": "Nina",
+      "level": 8,
+      "zenny": 20,
+      "experience": 55,
+      "drops": [],
+      "steal": null,
+      "learnableSkills": [
+        "Not mapped"
+      ],
+      "sprite": "nina.png",
+      "source": "original-USA-enemy-record",
+      "spriteVerified": true
+    },
+    {
+      "key": "mikba",
+      "name": "Mikba",
+      "level": 80,
+      "zenny": 1500,
+      "experience": 3000,
+      "drops": [],
+      "steal": {
+        "name": "Silver Mail",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [
+        "Not mapped"
+      ],
+      "sprite": "mikba.png",
+      "source": "original-USA-enemy-record",
+      "spriteVerified": true,
+      "spriteSource": "https://www.spriters-resource.com/playstation/breathoffire3/asset/40513/"
+    },
+    {
+      "key": "stallion",
+      "name": "Stallion",
+      "level": 50,
+      "zenny": 500,
+      "experience": 800,
+      "drops": [
+        {
+          "name": "Holy Mantle",
+          "ratePercent": 1.5625
+        }
+      ],
+      "steal": {
+        "name": "Life Shard",
+        "ratePercent": 12.5
+      },
+      "learnableSkills": [
+        "Not mapped"
+      ],
+      "sprite": "stallion.png",
+      "source": "original-USA-enemy-record",
+      "spriteVerified": true,
+      "spriteSource": "https://www.spriters-resource.com/playstation/breathoffire3/asset/40521/"
+    },
+    {
+      "key": "bully3",
+      "name": "Bully 3",
+      "level": 20,
+      "zenny": 150,
+      "experience": 80,
+      "drops": [
+        {
+          "name": "BallockKnife",
+          "ratePercent": 3.125
+        }
+      ],
+      "steal": {
+        "name": "Beef Jerky",
+        "ratePercent": 100.0
+      },
+      "learnableSkills": [
+        "Not mapped"
+      ],
+      "sprite": "bully3.png",
+      "source": "original-USA-enemy-record",
+      "spriteVerified": true,
+      "spriteSource": "https://www.spriters-resource.com/playstation/breathoffire3/asset/40473/"
+    },
+    {
+      "key": "dodai1",
+      "name": "Dodai 1",
+      "level": 1,
+      "zenny": 0,
+      "experience": 3000,
+      "drops": [],
+      "steal": null,
+      "learnableSkills": [
+        "Not mapped"
+      ],
+      "sprite": "dodai1.png",
+      "source": "original-USA-enemy-record",
+      "spriteVerified": true,
+      "spriteSource": "https://www.spriters-resource.com/playstation/breathoffire3/asset/40495/"
+    },
+    {
+      "key": "dodai2",
+      "name": "Dodai 2",
+      "level": 1,
+      "zenny": 0,
+      "experience": 500,
+      "drops": [],
+      "steal": null,
+      "learnableSkills": [
+        "Not mapped"
+      ],
+      "sprite": "dodai2.png",
+      "source": "original-USA-enemy-record",
+      "spriteVerified": true,
+      "spriteSource": "https://www.spriters-resource.com/playstation/breathoffire3/asset/40495/"
+    },
+    {
+      "key": "garr",
+      "name": "Garr",
+      "level": 50,
+      "zenny": 500,
+      "experience": 500,
+      "drops": [
+        {
+          "name": "Green Apple",
+          "ratePercent": 3.125
+        }
+      ],
+      "steal": {
+        "name": "Scale Mail",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [
+        "Not mapped"
+      ],
+      "sprite": "garr.png",
+      "source": "original-USA-enemy-record",
+      "spriteVerified": true
+    },
+    {
+      "key": "emitai",
+      "name": "Emitai",
+      "level": 17,
+      "zenny": 300,
+      "experience": 400,
+      "drops": [
+        {
+          "name": "Magician Rod",
+          "ratePercent": 50.0
+        }
+      ],
+      "steal": {
+        "name": "Mage's Robes",
+        "ratePercent": 50.0
+      },
+      "learnableSkills": [
+        "Not mapped"
+      ],
+      "sprite": "emitai.png",
+      "source": "original-USA-enemy-record",
+      "spriteVerified": true,
+      "spriteSource": "https://www.spriters-resource.com/playstation/breathoffire3/asset/40351/"
+    },
+    {
+      "key": "golem",
+      "name": "Golem",
+      "level": 40,
+      "zenny": 20,
+      "experience": 100,
+      "drops": [],
+      "steal": {
+        "name": "Life Shard",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [
+        "Not mapped"
+      ],
+      "sprite": "golem.png",
+      "source": "original-USA-enemy-record",
+      "spriteVerified": true,
+      "spriteSource": "https://www.spriters-resource.com/playstation/breathoffire3/asset/40505/"
+    },
+    {
+      "key": "beyd",
+      "name": "Beyd",
+      "level": 8,
+      "zenny": 0,
+      "experience": 0,
+      "drops": [],
+      "steal": null,
+      "learnableSkills": [
+        "Not mapped"
+      ],
+      "sprite": "beyd.png",
+      "source": "original-USA-enemy-record",
+      "spriteVerified": true,
+      "spriteSource": "https://www.spriters-resource.com/playstation/breathoffire3/asset/40342/"
+    },
+    {
+      "key": "gisshan",
+      "name": "Gisshan",
+      "level": 40,
+      "zenny": 1000,
+      "experience": 500,
+      "drops": [
+        {
+          "name": "Waistcloth",
+          "ratePercent": 12.5
+        }
+      ],
+      "steal": {
+        "name": "Magician Rod",
+        "ratePercent": 12.5
+      },
+      "learnableSkills": [
+        "Not mapped"
+      ],
+      "sprite": "gisshan.png",
+      "source": "original-USA-enemy-record",
+      "spriteVerified": true,
+      "spriteSource": "https://www.spriters-resource.com/playstation/breathoffire3/asset/40504/"
+    },
+    {
+      "key": "gaist",
+      "name": "Gaist",
+      "level": 110,
+      "zenny": 500,
+      "experience": 1000,
+      "drops": [],
+      "steal": null,
+      "learnableSkills": [
+        "Not mapped"
+      ],
+      "sprite": "gaist.png",
+      "source": "original-USA-enemy-record",
+      "spriteVerified": true,
+      "spriteSource": "https://www.spriters-resource.com/playstation/breathoffire3/asset/40500/"
+    },
+    {
+      "key": "ammonite",
+      "name": "Ammonite",
+      "level": 75,
+      "zenny": 500,
+      "experience": 4500,
+      "drops": [],
+      "steal": {
+        "name": "Moon Tears",
+        "ratePercent": 0.78125
+      },
+      "learnableSkills": [
+        "Not mapped"
+      ],
+      "sprite": "ammonite.png",
+      "source": "original-USA-enemy-record",
+      "spriteVerified": true,
+      "spriteSource": "https://www.spriters-resource.com/playstation/breathoffire3/asset/40488/"
+    },
+    {
+      "key": "arwan",
+      "name": "Arwan",
+      "level": 140,
+      "zenny": 0,
+      "experience": 5000,
+      "drops": [],
+      "steal": null,
+      "learnableSkills": [
+        "Not mapped"
+      ],
+      "sprite": "arwan.png",
+      "source": "original-USA-enemy-record",
+      "spriteVerified": true,
+      "spriteSource": "https://www.spriters-resource.com/playstation/breathoffire3/asset/40490/"
+    },
+    {
+      "key": "elder",
+      "name": "Elder",
+      "level": 100,
+      "zenny": 0,
+      "experience": 6000,
+      "drops": [],
+      "steal": {
+        "name": "Dynamite",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [
+        "Not mapped"
+      ],
+      "sprite": "elder.png",
+      "source": "original-USA-enemy-record",
+      "spriteVerified": true,
+      "spriteSource": "https://www.spriters-resource.com/playstation/breathoffire3/asset/40498/"
+    },
+    {
+      "key": "toxicman",
+      "name": "ToxicMan",
+      "level": 30,
+      "zenny": 25,
+      "experience": 325,
+      "drops": [],
+      "steal": {
+        "name": "Clay Vase",
+        "ratePercent": 3.125
+      },
+      "learnableSkills": [
+        "Not mapped"
+      ],
+      "sprite": "toxicman.png",
+      "source": "original-USA-enemy-record",
+      "spriteVerified": true
+    },
+    {
+      "key": "dlord",
+      "name": "D>Lord",
+      "level": 120,
+      "zenny": 3000,
+      "experience": 15000,
+      "drops": [
+        {
+          "name": "Dragon Armor",
+          "ratePercent": 100.0
+        }
+      ],
+      "steal": {
+        "name": "Dragon Blade",
+        "ratePercent": 100.0
+      },
+      "learnableSkills": [
+        "Not mapped"
+      ],
+      "sprite": "dlord.png",
+      "source": "original-USA-enemy-record",
+      "spriteVerified": true,
+      "spriteSource": "https://www.spriters-resource.com/playstation/breathoffire3/asset/40497/"
+    },
+    {
+      "key": "manmo",
+      "name": "Manmo",
+      "level": 100,
+      "zenny": 1000,
+      "experience": 6000,
+      "drops": [
+        {
+          "name": "Aries Gloves",
+          "ratePercent": 0.390625
+        }
+      ],
+      "steal": {
+        "name": "Power Food",
+        "ratePercent": 100.0
+      },
+      "learnableSkills": [
+        "Not mapped"
+      ],
+      "sprite": "manmo.png",
+      "source": "original-USA-enemy-record",
+      "spriteVerified": true,
+      "spriteSource": "https://www.spriters-resource.com/playstation/breathoffire3/asset/40507/"
+    },
+    {
+      "key": "bully_3",
+      "name": "Bully 3",
+      "level": 20,
+      "zenny": 150,
+      "experience": 80,
+      "drops": [
+        {
+          "name": "BallockKnife",
+          "ratePercent": 3.125
+        }
+      ],
+      "steal": {
+        "name": "Beef Jerky",
+        "ratePercent": 100.0
+      },
+      "learnableSkills": [
+        "Not mapped"
+      ],
+      "sprite": "bully3.png",
+      "source": "original-USA-enemy-record",
+      "spriteVerified": true,
+      "spriteSource": "https://www.spriters-resource.com/playstation/breathoffire3/asset/40473/"
+    },
+    {
+      "key": "dodai_1",
+      "name": "Dodai 1",
+      "level": 1,
+      "zenny": 0,
+      "experience": 3000,
+      "drops": [],
+      "steal": null,
+      "learnableSkills": [
+        "Not mapped"
+      ],
+      "sprite": "dodai1.png",
+      "source": "original-USA-enemy-record",
+      "spriteVerified": true,
+      "spriteSource": "https://www.spriters-resource.com/playstation/breathoffire3/asset/40495/"
+    },
+    {
+      "key": "dodai_2",
+      "name": "Dodai 2",
+      "level": 1,
+      "zenny": 0,
+      "experience": 500,
+      "drops": [],
+      "steal": null,
+      "learnableSkills": [
+        "Not mapped"
+      ],
+      "sprite": "dodai2.png",
+      "source": "original-USA-enemy-record",
+      "spriteVerified": true,
+      "spriteSource": "https://www.spriters-resource.com/playstation/breathoffire3/asset/40495/"
+    },
+    {
+      "key": "d_lord",
+      "name": "D>Lord",
+      "level": 120,
+      "zenny": 3000,
+      "experience": 15000,
+      "drops": [
+        {
+          "name": "Dragon Armor",
+          "ratePercent": 100.0
+        }
+      ],
+      "steal": {
+        "name": "Dragon Blade",
+        "ratePercent": 100.0
+      },
+      "learnableSkills": [
+        "Not mapped"
+      ],
+      "sprite": "dlord.png",
+      "source": "original-USA-enemy-record",
+      "spriteVerified": true,
+      "spriteSource": "https://www.spriters-resource.com/playstation/breathoffire3/asset/40497/"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "$schema": "https://ampcode.com/cli-settings.schema.json",
+  "amp.tools.disable": [
+    "*"
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "license": "Third-party components retain their upstream licenses. This inventory does not grant rights to game assets.",
+  "versions": {
+    "androidx.activity_activity.version": {
+      "version": "1.7.0",
+      "evidence": "Android/unknown/META-INF/androidx.activity_activity.version"
+    },
+    "androidx.annotation_annotation-experimental.version": {
+      "version": "1.4.1",
+      "evidence": "Android/unknown/META-INF/androidx.annotation_annotation-experimental.version"
+    },
+    "androidx.appcompat_appcompat-resources.version": {
+      "version": "1.7.0",
+      "evidence": "Android/unknown/META-INF/androidx.appcompat_appcompat-resources.version"
+    },
+    "androidx.appcompat_appcompat.version": {
+      "version": "1.7.0",
+      "evidence": "Android/unknown/META-INF/androidx.appcompat_appcompat.version"
+    },
+    "androidx.arch.core_core-runtime.version": {
+      "version": null,
+      "evidence": "Android/unknown/META-INF/androidx.arch.core_core-runtime.version"
+    },
+    "androidx.core_core-ktx.version": {
+      "version": "1.15.0",
+      "evidence": "Android/unknown/META-INF/androidx.core_core-ktx.version"
+    },
+    "androidx.core_core.version": {
+      "version": "1.15.0",
+      "evidence": "Android/unknown/META-INF/androidx.core_core.version"
+    },
+    "androidx.cursoradapter_cursoradapter.version": {
+      "version": "1.0.0",
+      "evidence": "Android/unknown/META-INF/androidx.cursoradapter_cursoradapter.version"
+    },
+    "androidx.customview_customview.version": {
+      "version": "1.0.0",
+      "evidence": "Android/unknown/META-INF/androidx.customview_customview.version"
+    },
+    "androidx.drawerlayout_drawerlayout.version": {
+      "version": "1.0.0",
+      "evidence": "Android/unknown/META-INF/androidx.drawerlayout_drawerlayout.version"
+    },
+    "androidx.emoji2_emoji2-views-helper.version": {
+      "version": "1.3.0",
+      "evidence": "Android/unknown/META-INF/androidx.emoji2_emoji2-views-helper.version"
+    },
+    "androidx.emoji2_emoji2.version": {
+      "version": "1.3.0",
+      "evidence": "Android/unknown/META-INF/androidx.emoji2_emoji2.version"
+    },
+    "androidx.fragment_fragment.version": {
+      "version": "1.5.4",
+      "evidence": "Android/unknown/META-INF/androidx.fragment_fragment.version"
+    },
+    "androidx.interpolator_interpolator.version": {
+      "version": "1.0.0",
+      "evidence": "Android/unknown/META-INF/androidx.interpolator_interpolator.version"
+    },
+    "androidx.lifecycle_lifecycle-livedata-core.version": {
+      "version": null,
+      "evidence": "Android/unknown/META-INF/androidx.lifecycle_lifecycle-livedata-core.version"
+    },
+    "androidx.lifecycle_lifecycle-livedata.version": {
+      "version": null,
+      "evidence": "Android/unknown/META-INF/androidx.lifecycle_lifecycle-livedata.version"
+    },
+    "androidx.lifecycle_lifecycle-process.version": {
+      "version": null,
+      "evidence": "Android/unknown/META-INF/androidx.lifecycle_lifecycle-process.version"
+    },
+    "androidx.lifecycle_lifecycle-runtime.version": {
+      "version": null,
+      "evidence": "Android/unknown/META-INF/androidx.lifecycle_lifecycle-runtime.version"
+    },
+    "androidx.lifecycle_lifecycle-viewmodel-savedstate.version": {
+      "version": null,
+      "evidence": "Android/unknown/META-INF/androidx.lifecycle_lifecycle-viewmodel-savedstate.version"
+    },
+    "androidx.lifecycle_lifecycle-viewmodel.version": {
+      "version": null,
+      "evidence": "Android/unknown/META-INF/androidx.lifecycle_lifecycle-viewmodel.version"
+    },
+    "androidx.loader_loader.version": {
+      "version": "1.0.0",
+      "evidence": "Android/unknown/META-INF/androidx.loader_loader.version"
+    },
+    "androidx.profileinstaller_profileinstaller.version": {
+      "version": "1.3.1",
+      "evidence": "Android/unknown/META-INF/androidx.profileinstaller_profileinstaller.version"
+    },
+    "androidx.savedstate_savedstate.version": {
+      "version": "1.2.1",
+      "evidence": "Android/unknown/META-INF/androidx.savedstate_savedstate.version"
+    },
+    "androidx.startup_startup-runtime.version": {
+      "version": "1.1.1",
+      "evidence": "Android/unknown/META-INF/androidx.startup_startup-runtime.version"
+    },
+    "androidx.tracing_tracing.version": {
+      "version": "1.2.0",
+      "evidence": "Android/unknown/META-INF/androidx.tracing_tracing.version"
+    },
+    "androidx.vectordrawable_vectordrawable-animated.version": {
+      "version": "1.1.0",
+      "evidence": "Android/unknown/META-INF/androidx.vectordrawable_vectordrawable-animated.version"
+    },
+    "androidx.vectordrawable_vectordrawable.version": {
+      "version": "1.1.0",
+      "evidence": "Android/unknown/META-INF/androidx.vectordrawable_vectordrawable.version"
+    },
+    "androidx.versionedparcelable_versionedparcelable.version": {
+      "version": "1.1.1",
+      "evidence": "Android/unknown/META-INF/androidx.versionedparcelable_versionedparcelable.version"
+    },
+    "androidx.viewpager_viewpager.version": {
+      "version": "1.0.0",
+      "evidence": "Android/unknown/META-INF/androidx.viewpager_viewpager.version"
+    },
+    "kotlinx_coroutines_android.version": {
+      "version": "1.6.4",
+      "evidence": "Android/unknown/META-INF/kotlinx_coroutines_android.version"
+    },
+    "kotlinx_coroutines_core.version": {
+      "version": "1.6.4",
+      "evidence": "Android/unknown/META-INF/kotlinx_coroutines_core.version"
+    }
+  },
+  "smali_file_counts_by_upstream_family": {
+    "Guava ListenableFuture": 1,
+    "JetBrains annotations": 32,
+    "android/support": 21,
+    "androidx": 2640,
+    "kotlin": 1000,
+    "kotlinx/coroutines": 858
+  },
+  "license_files": [
+    {
+      "path": "ThirdParty/Licenses/AndroidX-Apache-2.0.txt",
+      "source": "https://raw.githubusercontent.com/androidx/androidx/androidx-main/LICENSE.txt",
+      "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+    },
+    {
+      "path": "ThirdParty/Licenses/Kotlin-Apache-2.0.txt",
+      "source": "https://raw.githubusercontent.com/JetBrains/kotlin/v2.0.21/license/LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "ThirdParty/Licenses/Kotlinx-Coroutines-Apache-2.0.txt",
+      "source": "https://raw.githubusercontent.com/Kotlin/kotlinx.coroutines/1.6.4/LICENSE.txt",
+      "sha256": "b1febe6399dffb10d19d35e7663ab16300c93cb0476a94115df1cc0097a8ffd8"
+    },
+    {
+      "path": "ThirdParty/Licenses/JetBrains-Annotations-Apache-2.0.txt",
+      "source": "https://raw.githubusercontent.com/JetBrains/java-annotations/24.1.0/LICENSE.txt",
+      "sha256": "8c1e966c7855fb54027bcaf6ebe7a43abe4785791e8cf9148c363761d493d097"
+    },
+    {
+      "path": "ThirdParty/Licenses/Guava-Apache-2.0.txt",
+      "source": "https://raw.githubusercontent.com/google/guava/v33.3.1/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    }
+  ],
+  "unresolved": [
+    "Several lifecycle and arch-core version metadata files contain Gradle task descriptions rather than version numbers. Upstream artifact comparisons now provide qualified implementation evidence separately in ThirdParty/provenance.json.",
+    "Annotations match all 32 classes from org.jetbrains:annotations:13.0; the standalone ListenableFuture matches com.google.guava:listenablefuture:1.0. These matches do not recover an original dependency lockfile.",
+    "Three lifecycle 2.6.2 component artifacts match every normalized class. Other lifecycle/arch candidates have partial matches and are not pinned as exact original versions.",
+    "The complete recovered third-party implementation has not been matched to a full set of original upstream releases."
+  ],
+  "optional_development_imports": {
+    "PIL": {
+      "version": null,
+      "script_count": 148,
+      "example_scripts": [
+        "Scripts/Audit-Bof3-Rendering.py",
+        "Scripts/Audit-MegaMan-BN1-Objects.py",
+        "Scripts/Build-Dq4-Assets.py"
+      ]
+    },
+    "capstone": {
+      "version": null,
+      "script_count": 1,
+      "example_scripts": [
+        "Scripts/Inspect-Monomyth-Rom.py"
+      ]
+    },
+    "compress": {
+      "version": null,
+      "script_count": 1,
+      "example_scripts": [
+        "Scripts/Extract-Zero-Mission.py"
+      ]
+    },
+    "cryptography": {
+      "version": null,
+      "script_count": 5,
+      "example_scripts": [
+        "Scripts/Inspect-Monomyth-Download.py",
+        "Scripts/Prepare-Crawler-Pair.py",
+        "Scripts/Prepare-Queued-Nes.py"
+      ]
+    },
+    "numpy": {
+      "version": null,
+      "script_count": 60,
+      "example_scripts": [
+        "Scripts/Audit-Bof4-Maps.py",
+        "Scripts/Audit-Bof4-Textures.py",
+        "Scripts/Build-Dq4-Assets.py"
+      ]
+    },
+    "py65": {
+      "version": null,
+      "script_count": 38,
+      "example_scripts": [
+        "Scripts/Dragon-Wars-Native.py",
+        "Scripts/Extract-Bards-Tale-Battle-Art.py",
+        "Scripts/Extract-Bards-Tale-Maps.py"
+      ]
+    },
+    "pyboy": {
+      "version": null,
+      "script_count": 1,
+      "example_scripts": [
+        "Scripts/Extract-Super-Mario-Deluxe-Maps.py"
+      ]
+    },
+    "render_jak_atlas": {
+      "version": null,
+      "script_count": 1,
+      "example_scripts": [
+        "Scripts/Prepare-PrecursorWorldSurface.py"
+      ]
+    },
+    "unicorn": {
+      "version": null,
+      "script_count": 16,
+      "example_scripts": [
+        "Scripts/Extract-GoldenSun-Battle.py",
+        "Scripts/Extract-GoldenSun.py",
+        "Scripts/Extract-Monomyth-PartyMenu.py"
+      ]
+    }
+  },
+  "matched_upstream_artifact_evidence": "ThirdParty/provenance.json",
+  "maintainer_asset_confirmation": "ChimeraGaming confirmed on 2026-12-06 that existing third-party approvals and attributions are handled. Separate rights and licenses remain in effect."
+}

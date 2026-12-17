@@ -1,0 +1,640 @@
+formationId,names,stat_or_monster_ids
+0,Goblin,224
+1,Killer Bee; Killer Bee,225; 225
+2,Goblin; Goblin; Goblin,224; 224; 224
+3,Killer Bee; Killer Bee; Goblin,225; 225; 224
+4,Nutkin; Nutkin; Nutkin,226; 226; 226
+5,Stray Cat; Stray Cat; Stray Cat; Stray Cat,227; 227; 227; 227
+6,Stray Cat; Killer Bee; Nutkin,227; 225; 226
+7,Steel Bat; Steel Bat,228; 228
+8,Steel Bat; Steel Bat; Devil Crab,228; 228; 229
+9,Devil Crab; Devil Crab,229; 229
+10,Steel Bat; Steel Bat; Steel Bat,228; 228; 228
+11,Stroper; Stroper,230; 230
+12,Stroper; Stroper; Steel Bat,230; 230; 228
+13,Black Goblin; Black Goblin,231; 231
+14,White Serpent,232
+15,White Serpent; Black Goblin,232; 231
+16,Moldwynd; Black Goblin; White Serpent,233; 231; 232
+17,Moldwynd; Moldwynd; Moldwynd,233; 233; 233
+18,Mani Wizard; Moldwynd; Black Goblin,234; 233; 231
+19,Mani Wizard; White Serpent,234; 232
+20,Mani Wizard; Mani Wizard; Mani Wizard,234; 234; 234
+21,Octokraken; Octokraken,237; 237
+22,Sucker; Sucker,236; 236
+23,Sucker; Sucker; Octokraken,236; 236; 237
+24,Octokraken; Octokraken; Sucker,237; 237; 236
+25,Gatling,238
+26,Gatling; Gatling; Big Horn,238; 238; 239
+27,Tatou; Tatou,240; 240
+28,Big Horn; Gatling; Tatou,239; 238; 240
+29,Tatou; Tatou; Gatling,240; 240; 238
+30,Big Horn; Big Horn,239; 239
+31,Bandersnatch,241
+32,Bandersnatch; Big Horn,241; 239
+33,Bandersnatch; Bandersnatch; Bandersnatch,241; 241; 241
+34,Garula,242
+35,Skeleton,243
+36,Skeleton; Skeleton; Skeleton,243; 243; 243
+37,Calcruthl; Calcruthl; Skeleton; Skeleton,244; 244; 243; 243
+38,Undead Husk,245
+39,Undead Husk; Skeleton; Calcruthl,245; 243; 244
+40,Undead Husk; Mindflusher,245; 246
+41,Skeleton; Skeleton; Skeleton; Mindflusher,243; 243; 243; 246
+42,Mindflusher; Mindflusher; Undead Husk,246; 246; 245
+43,Mindflusher; Calcruthl; Skeleton,246; 244; 243
+44,Undead Husk; Undead Husk,245; 245
+45,Rock Slug; Rock Slug,247; 247
+46,Gaelicat,248
+47,Rock Slug; Rock Slug; Gaelicat,247; 247; 248
+48,Gaelicat; Gaelicat; Gaelicat,248; 248; 248
+49,Cockatrice,249
+50,Cockatrice; Rock Slug; Rock Slug,249; 247; 247
+51,Cockatrice; Cockatrice,249; 249
+52,Headstone; Headstone; Headstone; Headstone; Headstone,250; 250; 250; 250; 250
+53,Headstone; Headstone; Rock Slug; Rock Slug,250; 250; 247; 247
+54,Elf Toad; Elf Toad; Elf Toad,251; 251; 251
+55,Ice Soldier; Ice Soldier,252; 252
+56,Elf Toad; Elf Toad; Ice Soldier,251; 251; 252
+57,Ricard Mage; Ice Soldier; Ice Soldier,253; 252; 252
+58,Ricard Mage; Ricard Mage; Ricard Mage,253; 253; 253
+59,Wyvern,254
+60,Wyvern; Pas de Seul ,254; 255
+61,Pas de Seul ,255
+62,Pas de Seul ; Ricard Mage; Ice Soldier,255; 253; 252
+63,Pas de Seul ; Pas de Seul ,255; 255
+64,Wyvern; Wyvern,254; 254
+65,Aegir; Aegir; Aegir,257; 257; 257
+66,Zu,258
+67,Zu; Aegir; Aegir,258; 257; 257
+68,Wild Nakk; Wild Nakk; Wild Nakk; Wild Nakk; Wild Nakk,259; 259; 259; 259; 259
+69,Grass Tortoise; Grass Tortoise,260; 260
+70,Aegir; Aegir; Grass Tortoise,257; 257; 260
+71,Zu; Grass Tortoise; Aegir,258; 260; 257
+72,Silent Bee; Silent Bee; Silent Bee; Silent Bee,261; 261; 261; 261
+73,Mythril Dragon; Silent Bee; Grass Tortoise,262; 261; 260
+74,Mythril Dragon,262
+75,Mythril Dragon; Mythril Dragon; Mythril Dragon,262; 262; 262
+76,Ramuh,263
+77,Crew Dust; Crew Dust,264; 264
+78,Crew Dust; Crew Dust; Crew Dust; Crew Dust,264; 264; 264; 264
+79,Crew Dust; Crew Dust; Defeater,264; 264; 267
+80,Poltergeist; Defeater,265; 267
+81,Crew Dust; Crew Dust; Poltergeist,264; 264; 265
+82,Poltergeist; Poltergeist,265; 265
+83,Crew Dust; Crew Dust; Defeater; Defeater,264; 264; 267; 267
+84,Defeater,267
+85,Crew Dust; Defeater; Defeater; Defeater,264; 267; 267; 267
+86,Sergeant; Cur Nakk; Cur Nakk; Cur Nakk,269; 271; 271; 271
+87,Sorcerer; Sorcerer,270; 270
+88,Sorcerer; Cur Nakk; Cur Nakk,270; 271; 271
+89,Cur Nakk,271
+90,Gigas,272
+91,Gigas; Sorcerer; Cur Nakk,272; 270; 271
+92,Page 32,273
+93,Page 64,274
+94,Page 64,274
+95,Page 32,273
+96,Page 64,274
+97,Page 32,273
+98,Page 64,274
+99,Page 128,275
+100,Page 128,275
+101,Page 32,273
+102,Bomb; Bomb,278; 278
+103,Bomb; Bomb; Doublizard,278; 278; 279
+104,Doublizard; Doublizard; Doublizard,279; 279; 279
+105,Bomb; Bomb; Bomb; Bomb,278; 278; 278; 278
+106,Bio Soldier; Bio Soldier,280; 280
+107,Bio Soldier; Doublizard; Harvester,280; 279; 281
+108,Harvester; Harvester; Doublizard,281; 281; 279
+109,Harvester; Harvester; Black Flame; Black Flame,281; 281; 282; 282
+110,Black Flame; Black Flame; Black Flame; Black Flame; Black Flame,282; 282; 282; 282; 282
+111,Stone Golem; Black Flame; Black Flame,283; 282; 282
+112,Mini Dragon; Mini Dragon; Mini Dragon; Mini Dragon; Mini Dragon,284; 284; 284; 284; 284
+113,Prototype,285
+114,Dhorme Chimera,286
+115,Sandboil; Sandboil; Sandboil,287; 287; 287
+116,Sandboil; Sandboil; Sandboil; Sandboil; Sandboil,287; 287; 287; 287; 287
+117,Desert Killer; Desert Killer,288; 288
+118,Desert Killer; Sandboil; Sandboil,288; 287; 287
+119,Sand Bear,289
+120,Sand Bear; Desert Killer; Sandboil,289; 288; 287
+121,Ra Mage; Ronkan Knight,290; 291
+122,Ronkan Knight; Ronkan Knight; Ronkan Knight,291; 291; 291
+123,Ra Mage; Ra Mage; Stone Mask; Stone Mask; Stone Mask,290; 290; 292; 292; 292
+124,Ronkan Knight; Ronkan Knight; Stone Mask; Stone Mask,291; 291; 292; 292
+125,Enchanted Fan,293
+126,Enchanted Fan; Enchanted Fan,293; 293
+127,Enchanted Fan; Ronkan Knight; Ronkan Knight,293; 291; 291
+128,Lamia,294
+129,Lamia; Stone Mask; Stone Mask; Stone Mask,294; 292; 292; 292
+130,Archeotoad; Archeotoad; Archeotoad,295; 295; 295
+131,Archeotoad; Enchanted Fan; Lamia,295; 293; 294
+132,Hydra,296
+133,Hydra; Ra Mage; Ronkan Knight,296; 290; 291
+134,Ghidra,297
+135,Devilfish; Devilfish; Devilfish,298; 298; 298
+136,Treant; Treant; Treant,299; 299; 299
+137,Strapparer; Strapparer; Strapparer,300; 300; 300
+138,Strapparer; Treant; Devilfish,300; 299; 298
+139,Strapparer; Strapparer; Treant; Treant,300; 300; 299; 299
+140,Tarantula; Tarantula,301; 301
+141,Tarantula; Tarantula; Tarantula; Tarantula,301; 301; 301; 301
+142,Shell Bear,302
+143,Shell Bear; Tarantula; Tarantula,302; 301; 301
+144,Tunneller; Tunneller,303; 303
+145,Tunneller; Birostris; Birostris,303; 304; 304
+146,Birostris; Birostris; Birostris; Birostris; Birostris,304; 304; 304; 304; 304
+147,Fairy Orc; Fairy Orc; Fairy Orc,305; 305; 305
+148,Fairy Orc; Tunneller; Birostris,305; 303; 304
+149,Devourer; Fairy Orc; Fairy Orc,306; 305; 305
+150,Mandrake; Devourer; Devourer,307; 306; 306
+151,Mandrake; Tunneller; Birostris,307; 303; 304
+152,Devourer; Tunneller; Tunneller,306; 303; 303
+153,Kuza Beast,308
+154,Cactus; Cactus; Cactus,309; 309; 309
+155,Sandcrawler,310
+156,Sandcrawler; Cactus; Cactus,310; 309; 309
+157,Shield Dragon,311
+158,Blood Slime; Blood Slime; Blood Slime,312; 312; 312
+159,Blood Slime; Blood Slime; Blood Slime; Blood Slime; Blood Slime; Blood Slime,312; 312; 312; 312; 312; 312
+160,Acrophies; Acrophies; Acrophies; Acrophies,313; 313; 313; 313
+161,Moogle Eater; Moogle Eater,314; 314
+162,Moogle Eater; Acrophies; Blood Slime,314; 313; 312
+163,Lesser Lopros,315
+164,Lesser Lopros; Lesser Lopros,315; 315
+165,Catoblepas,338
+166,Skull Eater,316
+167,Pao,362
+168,Aquathorn,317
+169,Weresnake; Weresnake,318; 318
+170,Kornago; Kornago; Kornago,319; 319; 319
+171,Kornago; Weresnake; Aquathorn,319; 318; 317
+172,Cursed Being; Aquathorn,320; 317
+173,Cursed Being; Kornago; Kornago,320; 319; 319
+174,Cursed Being; Cursed Being; Weresnake; Kornago,320; 320; 318; 319
+175,Undergrounder,321
+176,Undergrounder; Undergrounder; Undergrounder; Undergrounder,321; 321; 321; 321
+177,Drippy; Drippy,322; 322
+178,Lycaon,323
+179,Lycaon; Lycaon; Lycaon; Lycaon; Lycaon,323; 323; 323; 323; 323
+180,Bone Dragon; Drippy; Drippy,324; 322; 322
+181,Poison Eagle; Poison Eagle,325; 325
+182,Poison Eagle; Drippy,325; 322
+183,Bone Dragon; Poison Eagle; Lycaon; Lycaon,324; 325; 323; 323
+184,Bone Dragon; Bone Dragon,324; 324
+185,Zombie Dragon,326
+186,Zombie Dragon; Poison Eagle; Drippy,326; 325; 322
+187,Golem; Bone Dragon; Zombie Dragon,327; 385; 390
+188,Neon,328
+189,Neon; Neon; Neon,328; 328; 328
+190,Traveler; Neon; Neon,331; 328; 328
+191,Magnetite; Magnetite; Reflect Knight; Reflect Knight,329; 329; 330; 330
+192,Reflect Knight,330
+193,Traveler; Gravitator,331; 333
+194,Traveler; Reflect Knight; Magnetite,331; 330; 329
+195,Level Tricker; Level Tricker; Level Tricker,332; 332; 332
+196,Level Tricker; Level Tricker; Traveler,332; 332; 331
+197,Gravitator; Reflect Knight; Magnetite,333; 330; 329
+198,Gravitator; Reflect Knight; Level Tricker,333; 330; 332
+199,Ziggurat Gigas,334
+200,Ziggurat Gigas; Magnetite; Magnetite,334; 329; 329
+201,Ziggurat Gigas; Ziggurat Gigas; Magnetite,334; 334; 329
+202,Cure Beast; Cure Beast; Cure Beast; Cure Beast,335; 335; 335; 335
+203,Land Turtle,336
+204,Cure Beast; Land Turtle; Land Turtle,335; 336; 336
+205,Land Turtle; Land Turtle; Land Turtle,336; 336; 336
+206,Dechirer; Dechirer; Cure Beast; Cure Beast,337; 337; 335; 335
+207,Dechirer; Dechirer; Dechirer; Dechirer; Dechirer,337; 337; 337; 337; 337
+208,Dechirer; Land Turtle; Cure Beast; Cure Beast,337; 336; 335; 335
+209,Mini Magician; Mini Magician; Mini Magician; Mini Magician; Mini Magician; Mini Magician,339; 339; 339; 339; 339; 339
+210,Galajelly; Galajelly; Galajelly,340; 340; 340
+211,Galajelly; Galajelly; Mini Magician; Mini Magician,340; 340; 339; 339
+212,Mammon; Mammon; Mammon; Mini Magician; Mini Magician,341; 341; 341; 339; 339
+213,Mammon; Mammon; Galajelly; Galajelly; Mini Magician,341; 341; 340; 340; 339
+214,Imp; Imp,342; 342
+215,Imp; Mammon; Mammon; Galajelly,342; 341; 341; 340
+216,Imp; Imp; Galajelly; Mini Magician,342; 342; 340; 339
+217,Wyrm,343
+218,Wyrm; Mini Magician; Mini Magician,343; 339; 339
+219,Twin Lizard; Twin Lizard,344; 344
+220,Blind Wolf; Blind Wolf; Blind Wolf; Blind Wolf; Blind Wolf,345; 345; 345; 345; 345
+221,Twin Lizard; Twin Lizard; Blind Wolf; Hellraiser,344; 344; 345; 346
+222,Reflect Mage; Blind Wolf; Blind Wolf; Twin Lizard,347; 345; 345; 344
+223,Reflect Mage; Reflect Mage; Reflect Mage,347; 347; 347
+224,Magic Dragon,348
+225,Magic Dragon; Twin Lizard; Reflect Mage,348; 344; 347
+226,Magic Dragon; Magic Dragon; Magic Dragon; Hellraiser; Blind Wolf,348; 348; 348; 346; 345
+227,Black Warlock; Black Warlock,349; 349
+228,Black Warlock; Black Warlock; Reflect Mage,349; 349; 347
+229,Adamantite Golem; Hellraiser; Hellraiser; Hellraiser,350; 346; 346; 346
+230,Adamantite Golem; Adamantite Golem,350; 350
+231,Adamantite Golem; Black Warlock; Reflect Mage,350; 349; 347
+232,Bandercoeurl; Bandercoeurl; Black Warlock,351; 351; 349
+233,Bandercoeurl; Blind Wolf; Blind Wolf,351; 345; 345
+234,Iron Fist; Iron Fist,352; 352
+235,Iron Fist; Iron Fist; Black Warlock,352; 352; 349
+236,Red Dragon,354
+237,Yellow Dragon,355
+238,Blue Dragon; Blue Dragon; Blue Dragon,353; 353; 353
+239,Red Dragon; Blue Dragon,354; 353
+240,Yellow Dragon; Yellow Dragon,355; 355
+241,Sleepy; Sleepy; Sleepy; Sleepy,356; 356; 356; 356
+242,Triffid; Triffid; Triffid,357; 357; 357
+243,Triffid; Sleepy; Shadow,357; 356; 360
+244,Hedgehog; Shadow; Shadow; Shadow,358; 360; 360; 360
+245,Hedgehog; Sleepy; Triffid; Triffid,358; 356; 357; 357
+246,Python; Hedgehog; Triffid,359; 358; 357
+247,Python; Python; Triffid; Triffid,359; 359; 357; 357
+248,Shadow; Shadow; Triffid,360; 360; 357
+249,Shadow; Shadow; Python; Hedgehog,360; 360; 359; 358
+250,Elm Gigas,361
+251,Elm Gigas; Shadow; Python,361; 360; 359
+252,Elm Gigas; Hedgehog; Sleepy,361; 358; 356
+253,Pao,362
+254,Dark Aspic; Dark Aspic,363; 363
+255,Dark Aspic; Dark Aspic; Dark Aspic; Dark Aspic,363; 363; 363; 363
+256,Metamorph,364
+257,Metamorph,364
+258,Metamorph,364
+259,Metamorph,364
+260,Desertpede; Desertpede; Desertpede; Desertpede,366; 366; 366; 366
+261,Bulette; Desertpede; Desertpede,367; 366; 366
+262,Bulette,367
+263,Bulette; Bulette,367; 367
+264,Sekhmet,368
+265,Lamia Queen,369
+266,Lamia Queen; Lamia Queen,369; 369
+267,Lamia Queen; Rajiformes,369; 370
+268,Rajiformes; Ushabti; Lamia Queen,370; 371; 369
+269,Ushabti; Ushabti; Ushabti,371; 371; 371
+270,Ushabti; Ushabti; Ushabti; Ushabti; Ushabti; Ushabti,371; 371; 371; 371; 371; 371
+271,Ushabti; Ushabti; Ushabti; Lamia Queen,371; 371; 371; 369
+272,Archeosaur,372
+273,Archeosaur; Ushabti; Ushabti,372; 371; 371
+274,Lamia Queen; Lamia Queen; Ushabti; Ushabti,369; 369; 371; 371
+275,Zephyrus,373
+276,Zephyrus,373
+277,Zephyrus,373
+278,Exdeath's Soul,374
+279,Slug; Slug; Slug; Slug,375; 375; 375; 375
+280,Slug; Slug; Gloom Widow; Gloom Widow,375; 375; 376; 376
+281,Gloom Widow; Gloom Widow; Gloom Widow,376; 376; 376
+282,Mykale; Mykale,377; 377
+283,Mykale; Gloom Widow; Slug,377; 376; 375
+284,Mykale; Slug; Slug; Slug,377; 375; 375; 375
+285,Executor,378
+286,Executor; Executor; Executor,378; 378; 378
+287,Oiseaurare; Oiseaurare,379; 379
+288,Oiseaurare; Oiseaurare; Oiseaurare; Oiseaurare; Oiseaurare,379; 379; 379; 379; 379
+289,Executor; Executor; Executor; Oiseaurare,378; 378; 378; 379
+290,Shadow Dancer,380
+291,Shadow Dancer; Executor; Oiseaurare,380; 378; 379
+292,The Damned; Oiseaurare,381; 379
+293,The Damned; The Damned; The Damned; The Damned,381; 381; 381; 381
+294,The Damned; Executor; Shadow Dancer,381; 378; 380
+295,Numb Blade,382
+296,Numb Blade; Numb Blade,382; 382
+297,Tiny Mage; Tiny Mage,383; 383
+298,Tiny Mage; Tiny Mage; Tiny Mage; Tiny Mage,383; 383; 383; 383
+299,Chrono Controller,384
+300,Chrono Controller; Chrono Controller; Tiny Mage,384; 384; 383
+301,Flaremancer,386
+302,Flaremancer; Flaremancer,386; 386
+303,Flaremancer; Chrono Controller; Tiny Mage,386; 384; 383
+304,Dueling Knight,387
+305,Dueling Knight; Dueling Knight,387; 387
+306,Iron Muscles,388
+307,Iron Muscles; Dueling Knight,388; 387
+308,Berserker,389
+309,Berserker; Iron Muscles; Dueling Knight,389; 388; 387
+310,Berserker; Berserker; Berserker,389; 389; 389
+311,Druid; Druid; Druid,391; 391; 391
+312,Druid; Ironback,391; 392
+313,Ironback; Ironback; Ironback,392; 392; 392
+314,Objet d'Art; Objet d'Art,393; 393
+315,Objet d'Art; Objet d'Art; Objet d'Art; Objet d'Art; Objet d'Art,393; 393; 393; 393; 393
+316,Frost Bull,394
+317,Frost Bull; Frost Bull,394; 394
+318,Istory Lythos,395
+319,Istory Lythos; Istory Lythos; Istory Lythos; Istory Lythos; Istory Lythos,395; 395; 395; 395; 395
+320,Spizzner; Spizzner,396; 396
+321,Spizzner; Spizzner; Spizzner,396; 396; 396
+322,Spizzner; Frost Bull; Frost Bull,396; 394; 394
+323,Unknown; Unknown; Unknown,365; 365; 365
+324,Unknown; Unknown; Unknown,399; 399; 399
+325,Unknown; Unknown,397; 397
+326,Unknown; Unknown; Unknown,397; 398; 398
+327,Unknown; Unknown; Unknown; Unknown,398; 398; 398; 398
+328,Unknown; Unknown; Unknown,397; 397; 399
+329,Unknown; Unknown; Unknown; Unknown,399; 399; 398; 397
+330,Unknown; Unknown; Unknown; Unknown,397; 398; 400; 400
+331,Unknown; Unknown; Unknown,399; 397; 400
+332,Unknown; Unknown; Unknown,400; 400; 400
+333,Mercury Bat; Mercury Bat; Mercury Bat,401; 401; 401
+334,Mercury Bat; Mercury Bat; Mercury Bat; Mercury Bat; Mercury Bat,401; 401; 401; 401; 401
+335,Coral; Mercury Bat; Mercury Bat,402; 401; 401
+336,Coral; Coral; Coral; Coral,402; 402; 402; 402
+337,Tonberry,403
+338,Aquagel,404
+339,Aquagel; Aquagel; Aquagel,404; 404; 404
+340,Aquagel; Aquagel; Coral; Coral,404; 404; 402; 402
+341,Steel Fist,405
+342,Steel Fist; Mercury Bat; Mercury Bat; Mercury Bat,405; 401; 401; 401
+343,Steel Fist; Steel Fist; Steel Fist,405; 405; 405
+344,Alchymia; Red Dragon ,406; 407
+345,Alchymia; Ghidra,406; 408
+346,Alchymia; Bone Dragon,406; 409
+347,Level Checker; Prototype,432; 285
+348,Dhorme Chimera; Drippy; Treant,286; 322; 299
+349,Elf Toad; Mini Magician; Crew Dust,251; 339; 264
+350,Traveler; Jackanapes; Moldwynd,331; 268; 233
+351,Enchanted Fan; Goblin; Black Flame,293; 224; 282
+352,Birostris; Magic Dragon; Blood Slime,304; 348; 312
+353,Bomb; Wild Nakk; Lamia Queen,278; 259; 369
+354,Ankheg; Ammonite; Ammonite; Ammonite,414; 415; 415; 415
+355,Ammonite; Ammonite; Ammonite; Ammonite; Ammonite,415; 415; 415; 415; 415
+356,Ankheg; Ankheg; Ankheg,414; 414; 414
+357,Landcrawler,416
+358,Lemure; Parthenope,417; 418
+359,Parthenope; Cherie,418; 419
+360,Cherie; Lemure,419; 417
+361,Lemure; Lemure; Lemure,417; 417; 417
+362,Parthenope; Parthenope; Parthenope,418; 418; 418
+363,Cherie; Cherie; Cherie,419; 419; 419
+364,Lemure; Parthenope; Cherie,417; 418; 419
+365,Grenade; Grenade; Death Dealer,410; 410; 413
+366,Level Checker; Level Checker; Level Checker; Level Checker,432; 432; 432; 432
+367,Level Checker; Level Checker; Grenade,432; 432; 410
+368,Baldanders,412
+369,Baldanders; Level Checker,412; 432
+370,Baldanders; Baldanders; Grenade,412; 412; 410
+371,Death Dealer; Death Dealer; Level Checker; Baldanders,413; 413; 432; 412
+372,Death Dealer; Death Dealer; Death Dealer; Death Dealer,413; 413; 413; 413
+373,White Flame; White Flame; Moss Fungus; Farfarello,420; 420; 421; 426
+374,Moss Fungus; Moss Fungus; Moss Fungus,421; 421; 421
+375,Moss Fungus; White Flame; White Flame; White Flame; White Flame,421; 420; 420; 420; 420
+376,Farfarello; Farfarello; Farfarello; Farfarello; Farfarello,426; 426; 426; 426; 426
+377,Orukat; Orukat; Orukat; Orukat,422; 422; 422; 422
+378,Orukat; Orukat; Achelon,422; 422; 438
+379,Great Dragon,429
+380,Achelon; Achelon; Achelon,438; 438; 438
+381,Great Dragon; Achelon; Orukat,429; 438; 422
+382,Dragon Aevis,430
+383,Dragon Aevis; Dragon Aevis,430; 430
+384,Dragon Aevis; Ninja,430; 428
+385,Ninja; Ninja,428; 428
+386,Iron Giant,423
+387,Iron Giant; Death Claw; Death Claw; Death Claw,423; 424; 424; 424
+388,Death Claw; Death Claw; Sword Dancer; Sword Dancer,424; 424; 411; 411
+389,Sword Dancer; Fury; Fury,411; 434; 434
+390,Iron Giant; Iron Giant,423; 423
+391,Sword Dancer; Sword Dancer,411; 411
+392,Fury; Fury; Death Claw,434; 434; 424
+393,Yojimbo; Ninja,439; 428
+394,Yojimbo; Yojimbo,439; 439
+395,Death Claw; Fury; Sword Dancer,424; 434; 411
+396,King Behemoth,425
+397,King Behemoth; King Behemoth,425; 425
+398,Necromancer; Gorgimera,427; 431
+399,Gorgimera; Gorgimera,431; 431
+400,Mindflayer; Crystelle; Crystelle,433; 435; 435
+401,Mindflayer; Mindflayer; Mindflayer; Mindflayer,433; 433; 433; 433
+402,Crystelle; Necromancer; Mindflayer,435; 427; 433
+403,Gorgimera; King Behemoth,431; 425
+404,Crystal Dragon,437
+405,Gilgamesh,440
+406,Sahagin; Sahagin; Sahagin,441; 441; 441
+407,Thunder Anemone; Thunder Anemone; Sahagin,442; 442; 441
+408,Sea Ibis; Sahagin; Sahagin,443; 441; 441
+409,Sea Ibis; Sea Ibis; Sea Ibis,443; 443; 443
+410,Sea Ibis; Thunder Anemone; Thunder Anemone,443; 442; 442
+411,Sahagin; Thunder Anemone; Corbett,441; 442; 444
+412,Corbett; Corbett,444; 444
+413,Nix; Nix,445; 445
+414,Nix; Water Scorpion; Water Scorpion; Water Scorpion,445; 446; 446; 446
+415,Water Scorpion; Water Scorpion,446; 446
+416,Vilia,447
+417,Gel Fish; Gel Fish; Gel Fish; Gel Fish,448; 448; 448; 448
+418,Rukh,449
+419,Rukh; Sea Devil; Sea Devil,449; 450; 450
+420,Sea Devil; Sea Devil; Sea Devil,450; 450; 450
+421,Stingray,451
+422,Tot Aevis,470
+423,Imp,472
+424,Oiseaurare,473
+425,Jackanapes,474
+426,Abductor,99
+427,Pantera,104
+428,Covert,98
+429,Gil Turtle,476
+430,Belphegor; Belphegor,471; 471
+431,Belphegor; Crystelle; Crystelle; Mindflayer,471; 435; 435; 433
+432,Mover; Mover; Mover,436; 436; 436
+433,Exdeath,55
+434,Byblos,256
+435,Gilgamesh,35
+436,Melusine,60
+437,Shinryu,105
+438,Goblin; Goblin,80; 80
+439,Wing Raptor,0
+440,Karlabos,2
+441,Siren,4
+442,Magissa,7
+443,Garula,8
+444,Liquid Flame,9
+445,Sergeant; Cur Nakk; Cur Nakk; Cur Nakk,82; 83; 83; 83
+446,Byblos,256
+447,Hole; Hole; Hole; ,14; 14; 14; 15
+448,Adamantoise,16
+449,Flame Thrower; Flame Thrower,17; 17
+450,Rocket Launcher; Rocket Launcher,18; 18
+451,Soul Cannon; Launcher; Launcher,20; 91; 92
+452,Archeoaevis,21
+453,Manticore,26
+454,Titan,27
+455,Purobolos; Purobolos; Purobolos; Purobolos; Purobolos; Purobolos,28; 28; 28; 28; 28; 28
+456,Abductor,29
+457,Gilgamesh,30
+458,Merrow; Merrow; Merrow,31; 31; 31
+459,Little Chariot; Little Chariot; Little Chariot,33; 33; 33
+460,Neo Garula,34
+461,Flying Killer; Flying Killer; Flying Killer,32; 32; 32
+462,Little Chariot; Little Chariot; Flying Killer; Flying Killer,33; 33; 32; 32
+463,Neo Garula; Merrow; Merrow,34; 31; 31
+464,Gilgamesh,35
+465,Tyrannosaur,36
+466,Abductor,38
+467,Dragon Pod,39
+468,Gilgamesh,45
+469,Atomos,47
+470,Crystal; Crystal; Crystal; Crystal,48; 49; 50; 51
+471,Carbuncle,52
+472,Gilgamesh,93
+473,Exdeath,55
+474,Antlion,56
+475,Mummy; Mummy; Mummy,57; 57; 57
+476,Grand Mummy,95
+477,Aspis,58
+478,Halicarnassus,76
+479,Mecha Head,59
+480,Melusine,60
+481,Odin,64
+482,Gargoyle; Gargoyle,65; 65
+483,Triton; Nereid; Phobos,66; 67; 68
+484,Omniscient,69
+485,Minotaur,70
+486,Leviathan,71
+487,Stalker; Stalker; Stalker; Stalker,72; 72; 72; 72
+488,Famed Mimic Gogo,73
+489,Bahamut,74
+490,Bandercoeurl,100
+491,Liquid Flame,101
+492,Kuza Beast,102
+493,Soul Cannon,103
+494,Ifrit,277
+495,Exdeath,19
+496,Jackanapes,268
+497,Shiva; Ice Commander; Ice Commander; Ice Commander,37; 12; 12; 12
+498,Calofisteri,86
+499,Azulmagia,87
+500,Catastrophe,88
+501,Necrophobe; Barrier; Barrier; Barrier; Barrier,89; 106; 106; 106; 106
+502,Twintania,90
+503,Exdeath,77
+504,Apanda,96
+505,???,452
+506,Cray Claw,84
+507,Alte Roite,97
+508,Gobbledygook,475
+509,Omega,477
+510,Big Boss,478
+511,Magic Pot,235
+512,Sword Dancer; Fury; Death Claw,411; 434; 424
+513,Sword Dancer; Sword Dancer; Fury,411; 411; 434
+514,Great Dragon; Dragon Aevis,429; 430
+515,Dragon Aevis; Dragon Aevis,430; 430
+516,Grenade; Grenade; Grenade; Grenade; Grenade,410; 410; 410; 410; 410
+517,Executor; Chrono Controller; Fury,378; 384; 434
+518,Mecha Head; Level Checker; Level Checker,504; 432; 432
+519,Mecha Head; Mecha Head; Level Checker,504; 504; 432
+520,Rukh,449
+521,Sea Devil; Rukh,450; 449
+522,Vilia,447
+523,Stingray,451
+524,Red Dragon; Blue Dragon,354; 353
+525,Red Dragon; Yellow Dragon,354; 355
+526,Red Dragon; Yellow Dragon; Blue Dragon,354; 355; 353
+527,Blue Dragon; Yellow Dragon,353; 355
+528,Belphegor; Crystelle; Crystelle,471; 435; 435
+529,Belphegor; Belphegor; Crystelle,471; 471; 435
+530,Moss Fungus; Moss Fungus; Moss Fungus,421; 421; 421
+531,Moss Fungus; Moss Fungus; Mindflayer,421; 421; 433
+532,Mindflayer; Mindflayer; Achelon,433; 433; 438
+533,Mindflayer; Mindflayer; Mindflayer,433; 433; 433
+534,Iron Giant; Gorgimera,423; 431
+535,Iron Giant; Yojimbo,423; 439
+536,Iron Giant; Iron Giant,423; 423
+537,Yojimbo; Yojimbo,439; 439
+538,Gorgimera; Gorgimera,431; 431
+539,Necromancer; Archeosaur,427; 372
+540,Shield Dragon; Shield Dragon,311; 311
+541,Crystal Dragon,437
+542,Crystal Dragon; Dragon Aevis,437; 430
+543,Crystal Dragon; Crystal Dragon,437; 437
+544,Mover; Mover; Mover,436; 436; 436
+545,Mini Satana,490
+546,Mini Satana; Flaremancer; Flaremancer,490; 386; 386
+547,Mini Satana; Fury; Fury,490; 434; 434
+548,Mini Satana; Mini Satana,490; 490
+549,Mini Satana; Mini Satana; Chrono Controller,490; 490; 384
+550,Assassin,492
+551,Assassin,491
+552,Assassin; Yojimbo,491; 439
+553,Assassin; Ninja,491; 428
+554,Assassin; Dinozombie,491; 500
+555,Soul Eater,480
+556,Soul Eater; Skull Eater; Nutkin,480; 316; 226
+557,Soul Eater; Skull Eater; Skull Eater,480; 316; 316
+558,Soul Eater; Soul Eater; Soul Eater,480; 480; 480
+559,Nutkin,503
+560,Dark Elemental; Dark Elemental; Dark Elemental,486; 487; 488
+561,Dark Elemental; Dark Elemental; Dark Elemental,487; 488; 486
+562,Dark Elemental; Dark Elemental; Dark Elemental,488; 486; 487
+563,Exoray; Exoray; Exoray; Exoray; Exoray,481; 482; 483; 484; 485
+564,Duelist,493
+565,Medusa; Lamia Queen; Lamia Queen,489; 369; 369
+566,Medusa; Mini Satana,489; 490
+567,Medusa; Necromancer; Necromancer,489; 427; 427
+568,Medusa; Medusa,489; 489
+569,Medusa; Medusa; Medusa,489; 489; 489
+570,Dinozombie,500
+571,Dinozombie; Mecha Head,500; 504
+572,Dinozombie; Necromancer,500; 427
+573,Dinozombie; Medusa,500; 489
+574,Dinozombie; Dinozombie,500; 500
+575,Behemoth,501
+576,Behemoth; Yojimbo,501; 439
+577,King Behemoth; Behemoth,425; 501
+578,Claret Dragon,499
+579,Claret Dragon; Great Dragon,499; 429
+580,Ironclad,498
+581,Hades,502
+582,Goblin,224
+583,Goblin,224
+584,Goblin,224
+585,Goblin,224
+586,Goblin,224
+587,Goblin,224
+588,Goblin,224
+589,Goblin,224
+590,Goblin,224
+591,Goblin,224
+592,Gil Turtle,151
+593,Tonberry,153
+594,Grand Aevis; Dark Elemental; Dark Elemental,128; 129; 129
+595,Omega Mk.II,130
+596,Neo Shinryu; Neo Shinryu,150; 133
+597,Vegnagun; Launcher; Launcher; Wave Cannon,135; 136; 137; 138
+598,Archeodemon,139
+599,Enuo; Crystal; Enuo,141; 142; 140
+600,Omega,152
+601,Goblin,224
+602,Goblin,224
+603,Goblin,224
+604,Goblin,224
+605,Goblin,224
+606,Goblin,224
+607,Goblin,224
+608,Wing Raptor,160
+609,Garula,162
+610,Siren,163
+611,Forza; Magissa,166; 165
+612,Gil Turtle,167
+613,Liquid Flame,168
+614,Soul Cannon; Launcher; Launcher,171; 172; 173
+615,Purobolos; Purobolos; Purobolos; Purobolos; Purobolos; Purobolos,174; 174; 174; 174; 174; 174
+616,Minotaur,175
+617,Triton; Nereid; Phobos,176; 177; 178
+618,Byblos,179
+619,Tyrannosaur,180
+620,Dragon Pod,181
+621,Apanda,187
+622,Manticore,188
+623,Adamantoise,189
+624,Jackanapes,190
+625,Calofisteri,191
+626,Twintania,192
+627,Omniscient,194
+628,Stalker; Stalker; Stalker; Stalker,195; 195; 195; 195
+629,Hole; Hole; Hole; ,197; 197; 197; 198
+630,Atomos,199
+631,Halicarnassus,200
+632,Crystal; Crystal; Crystal; Crystal,201; 202; 203; 204
+633,Melusine,205
+634,Catastrophe,209
+635,Azulmagia,210
+636,Necrophobe; Barrier; Barrier; Barrier; Barrier,211; 212; 212; 212; 212
+637,Archeodemon,213
+638,Mindflayer,433

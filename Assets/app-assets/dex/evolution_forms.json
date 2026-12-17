@@ -1,0 +1,3421 @@
+{
+  "schema": 1,
+  "games": {
+    "pokemon_unbound": [
+      {
+        "speciesId": 869,
+        "nationalDex": 3,
+        "name": "Venusaur Mega",
+        "baseSpeciesId": 3,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 870,
+        "nationalDex": 6,
+        "name": "Charizard Mega X",
+        "baseSpeciesId": 6,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 871,
+        "nationalDex": 6,
+        "name": "Charizard Mega Y",
+        "baseSpeciesId": 6,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 872,
+        "nationalDex": 9,
+        "name": "Blastoise Mega",
+        "baseSpeciesId": 9,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 873,
+        "nationalDex": 15,
+        "name": "Beedrill Mega",
+        "baseSpeciesId": 15,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 874,
+        "nationalDex": 18,
+        "name": "Pidgeot Mega",
+        "baseSpeciesId": 18,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 875,
+        "nationalDex": 65,
+        "name": "Alakazam Mega",
+        "baseSpeciesId": 65,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 876,
+        "nationalDex": 80,
+        "name": "Slowbro Mega",
+        "baseSpeciesId": 80,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 877,
+        "nationalDex": 94,
+        "name": "Gengar Mega",
+        "baseSpeciesId": 94,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 878,
+        "nationalDex": 115,
+        "name": "Kangaskhan Mega",
+        "baseSpeciesId": 115,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 879,
+        "nationalDex": 127,
+        "name": "Pinsir Mega",
+        "baseSpeciesId": 127,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 880,
+        "nationalDex": 130,
+        "name": "Gyarados Mega",
+        "baseSpeciesId": 130,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 881,
+        "nationalDex": 142,
+        "name": "Aerodactyl Mega",
+        "baseSpeciesId": 142,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 882,
+        "nationalDex": 150,
+        "name": "Mewtwo Mega X",
+        "baseSpeciesId": 150,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 883,
+        "nationalDex": 150,
+        "name": "Mewtwo Mega Y",
+        "baseSpeciesId": 150,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 884,
+        "nationalDex": 181,
+        "name": "Ampharos Mega",
+        "baseSpeciesId": 181,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 885,
+        "nationalDex": 208,
+        "name": "Steelix Mega",
+        "baseSpeciesId": 208,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 886,
+        "nationalDex": 212,
+        "name": "Scizor Mega",
+        "baseSpeciesId": 212,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 887,
+        "nationalDex": 214,
+        "name": "Heracross Mega",
+        "baseSpeciesId": 214,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 888,
+        "nationalDex": 229,
+        "name": "Houndoom Mega",
+        "baseSpeciesId": 229,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 889,
+        "nationalDex": 248,
+        "name": "Tyranitar Mega",
+        "baseSpeciesId": 248,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 890,
+        "nationalDex": 254,
+        "name": "Sceptile Mega",
+        "baseSpeciesId": 279,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 891,
+        "nationalDex": 257,
+        "name": "Blaziken Mega",
+        "baseSpeciesId": 282,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 892,
+        "nationalDex": 260,
+        "name": "Swampert Mega",
+        "baseSpeciesId": 285,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 893,
+        "nationalDex": 282,
+        "name": "Gardevoir Mega",
+        "baseSpeciesId": 394,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 894,
+        "nationalDex": 302,
+        "name": "Sableye Mega",
+        "baseSpeciesId": 322,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 895,
+        "nationalDex": 303,
+        "name": "Mawile Mega",
+        "baseSpeciesId": 355,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 896,
+        "nationalDex": 306,
+        "name": "Aggron Mega",
+        "baseSpeciesId": 384,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 897,
+        "nationalDex": 308,
+        "name": "Medicham Mega",
+        "baseSpeciesId": 357,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 898,
+        "nationalDex": 310,
+        "name": "Manectric Mega",
+        "baseSpeciesId": 338,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 899,
+        "nationalDex": 319,
+        "name": "Sharpedo Mega",
+        "baseSpeciesId": 331,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 900,
+        "nationalDex": 323,
+        "name": "Camerupt Mega",
+        "baseSpeciesId": 340,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 901,
+        "nationalDex": 334,
+        "name": "Altaria Mega",
+        "baseSpeciesId": 359,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 902,
+        "nationalDex": 354,
+        "name": "Banette Mega",
+        "baseSpeciesId": 378,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 903,
+        "nationalDex": 359,
+        "name": "Absol Mega",
+        "baseSpeciesId": 376,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 904,
+        "nationalDex": 362,
+        "name": "Glalie Mega",
+        "baseSpeciesId": 347,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 905,
+        "nationalDex": 373,
+        "name": "Salamence Mega",
+        "baseSpeciesId": 397,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 906,
+        "nationalDex": 376,
+        "name": "Metagross Mega",
+        "baseSpeciesId": 400,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 907,
+        "nationalDex": 380,
+        "name": "Latias Mega",
+        "baseSpeciesId": 407,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 908,
+        "nationalDex": 381,
+        "name": "Latios Mega",
+        "baseSpeciesId": 408,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 909,
+        "nationalDex": 383,
+        "name": "Groudon Primal",
+        "baseSpeciesId": 405,
+        "method": "Primal Reversion"
+      },
+      {
+        "speciesId": 910,
+        "nationalDex": 382,
+        "name": "Kyogre Primal",
+        "baseSpeciesId": 404,
+        "method": "Primal Reversion"
+      },
+      {
+        "speciesId": 911,
+        "nationalDex": 384,
+        "name": "Rayquaza Mega",
+        "baseSpeciesId": 406,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 912,
+        "nationalDex": 428,
+        "name": "Lopunny Mega",
+        "baseSpeciesId": 481,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 913,
+        "nationalDex": 445,
+        "name": "Garchomp Mega",
+        "baseSpeciesId": 498,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 914,
+        "nationalDex": 448,
+        "name": "Lucario Mega",
+        "baseSpeciesId": 501,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 915,
+        "nationalDex": 460,
+        "name": "Abomasnow Mega",
+        "baseSpeciesId": 513,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 916,
+        "nationalDex": 475,
+        "name": "Gallade Mega",
+        "baseSpeciesId": 528,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 917,
+        "nationalDex": 531,
+        "name": "Audino Mega",
+        "baseSpeciesId": 584,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 918,
+        "nationalDex": 719,
+        "name": "Diancie Mega",
+        "baseSpeciesId": 827,
+        "method": "Mega Evolution"
+      }
+    ],
+    "pokemon_radical_red": [
+      {
+        "speciesId": 869,
+        "nationalDex": 3,
+        "name": "Venusaur Mega",
+        "baseSpeciesId": 3,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 870,
+        "nationalDex": 6,
+        "name": "Charizard Mega X",
+        "baseSpeciesId": 6,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 871,
+        "nationalDex": 6,
+        "name": "Charizard Mega Y",
+        "baseSpeciesId": 6,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 872,
+        "nationalDex": 9,
+        "name": "Blastoise Mega",
+        "baseSpeciesId": 9,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 873,
+        "nationalDex": 15,
+        "name": "Beedrill Mega",
+        "baseSpeciesId": 15,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 874,
+        "nationalDex": 18,
+        "name": "Pidgeot Mega",
+        "baseSpeciesId": 18,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 875,
+        "nationalDex": 65,
+        "name": "Alakazam Mega",
+        "baseSpeciesId": 65,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 876,
+        "nationalDex": 80,
+        "name": "Slowbro Mega",
+        "baseSpeciesId": 80,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 877,
+        "nationalDex": 94,
+        "name": "Gengar Mega",
+        "baseSpeciesId": 94,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 878,
+        "nationalDex": 115,
+        "name": "Kangaskhan Mega",
+        "baseSpeciesId": 115,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 879,
+        "nationalDex": 127,
+        "name": "Pinsir Mega",
+        "baseSpeciesId": 127,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 880,
+        "nationalDex": 130,
+        "name": "Gyarados Mega",
+        "baseSpeciesId": 130,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 881,
+        "nationalDex": 142,
+        "name": "Aerodactyl Mega",
+        "baseSpeciesId": 142,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 882,
+        "nationalDex": 150,
+        "name": "Mewtwo Mega X",
+        "baseSpeciesId": 150,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 883,
+        "nationalDex": 150,
+        "name": "Mewtwo Mega Y",
+        "baseSpeciesId": 150,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 884,
+        "nationalDex": 181,
+        "name": "Ampharos Mega",
+        "baseSpeciesId": 181,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 885,
+        "nationalDex": 208,
+        "name": "Steelix Mega",
+        "baseSpeciesId": 208,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 886,
+        "nationalDex": 212,
+        "name": "Scizor Mega",
+        "baseSpeciesId": 212,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 887,
+        "nationalDex": 214,
+        "name": "Heracross Mega",
+        "baseSpeciesId": 214,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 888,
+        "nationalDex": 229,
+        "name": "Houndoom Mega",
+        "baseSpeciesId": 229,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 889,
+        "nationalDex": 248,
+        "name": "Tyranitar Mega",
+        "baseSpeciesId": 248,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 890,
+        "nationalDex": 254,
+        "name": "Sceptile Mega",
+        "baseSpeciesId": 279,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 891,
+        "nationalDex": 257,
+        "name": "Blaziken Mega",
+        "baseSpeciesId": 282,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 892,
+        "nationalDex": 260,
+        "name": "Swampert Mega",
+        "baseSpeciesId": 285,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 893,
+        "nationalDex": 282,
+        "name": "Gardevoir Mega",
+        "baseSpeciesId": 394,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 894,
+        "nationalDex": 302,
+        "name": "Sableye Mega",
+        "baseSpeciesId": 322,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 895,
+        "nationalDex": 303,
+        "name": "Mawile Mega",
+        "baseSpeciesId": 355,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 896,
+        "nationalDex": 306,
+        "name": "Aggron Mega",
+        "baseSpeciesId": 384,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 897,
+        "nationalDex": 308,
+        "name": "Medicham Mega",
+        "baseSpeciesId": 357,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 898,
+        "nationalDex": 310,
+        "name": "Manectric Mega",
+        "baseSpeciesId": 338,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 899,
+        "nationalDex": 319,
+        "name": "Sharpedo Mega",
+        "baseSpeciesId": 331,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 900,
+        "nationalDex": 323,
+        "name": "Camerupt Mega",
+        "baseSpeciesId": 340,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 901,
+        "nationalDex": 334,
+        "name": "Altaria Mega",
+        "baseSpeciesId": 359,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 902,
+        "nationalDex": 354,
+        "name": "Banette Mega",
+        "baseSpeciesId": 378,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 903,
+        "nationalDex": 359,
+        "name": "Absol Mega",
+        "baseSpeciesId": 376,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 904,
+        "nationalDex": 362,
+        "name": "Glalie Mega",
+        "baseSpeciesId": 347,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 905,
+        "nationalDex": 373,
+        "name": "Salamence Mega",
+        "baseSpeciesId": 397,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 906,
+        "nationalDex": 376,
+        "name": "Metagross Mega",
+        "baseSpeciesId": 400,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 907,
+        "nationalDex": 380,
+        "name": "Latias Mega",
+        "baseSpeciesId": 407,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 908,
+        "nationalDex": 381,
+        "name": "Latios Mega",
+        "baseSpeciesId": 408,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 909,
+        "nationalDex": 383,
+        "name": "Groudon Primal",
+        "baseSpeciesId": 405,
+        "method": "Primal Reversion"
+      },
+      {
+        "speciesId": 910,
+        "nationalDex": 382,
+        "name": "Kyogre Primal",
+        "baseSpeciesId": 404,
+        "method": "Primal Reversion"
+      },
+      {
+        "speciesId": 911,
+        "nationalDex": 384,
+        "name": "Rayquaza Mega",
+        "baseSpeciesId": 406,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 912,
+        "nationalDex": 428,
+        "name": "Lopunny Mega",
+        "baseSpeciesId": 481,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 913,
+        "nationalDex": 445,
+        "name": "Garchomp Mega",
+        "baseSpeciesId": 498,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 914,
+        "nationalDex": 448,
+        "name": "Lucario Mega",
+        "baseSpeciesId": 501,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 915,
+        "nationalDex": 460,
+        "name": "Abomasnow Mega",
+        "baseSpeciesId": 513,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 916,
+        "nationalDex": 475,
+        "name": "Gallade Mega",
+        "baseSpeciesId": 528,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 917,
+        "nationalDex": 531,
+        "name": "Audino Mega",
+        "baseSpeciesId": 584,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 918,
+        "nationalDex": 719,
+        "name": "Diancie Mega",
+        "baseSpeciesId": 827,
+        "method": "Mega Evolution"
+      }
+    ],
+    "pokemon_odyssey_ii_demo": [
+      {
+        "speciesId": 869,
+        "nationalDex": 3,
+        "name": "Venusaur Mega",
+        "baseSpeciesId": 3,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 870,
+        "nationalDex": 6,
+        "name": "Charizard Mega X",
+        "baseSpeciesId": 6,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 871,
+        "nationalDex": 6,
+        "name": "Charizard Mega Y",
+        "baseSpeciesId": 6,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 872,
+        "nationalDex": 9,
+        "name": "Blastoise Mega",
+        "baseSpeciesId": 9,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 874,
+        "nationalDex": 18,
+        "name": "Pidgeot Mega",
+        "baseSpeciesId": 18,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 876,
+        "nationalDex": 80,
+        "name": "Slowbro Mega",
+        "baseSpeciesId": 80,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 877,
+        "nationalDex": 94,
+        "name": "Gengar Mega",
+        "baseSpeciesId": 94,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 878,
+        "nationalDex": 115,
+        "name": "Kangaskhan Mega",
+        "baseSpeciesId": 115,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 879,
+        "nationalDex": 127,
+        "name": "Pinsir Mega",
+        "baseSpeciesId": 127,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 880,
+        "nationalDex": 130,
+        "name": "Gyarados Mega",
+        "baseSpeciesId": 130,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 881,
+        "nationalDex": 142,
+        "name": "Aerodactyl Mega",
+        "baseSpeciesId": 142,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 882,
+        "nationalDex": 150,
+        "name": "Mewtwo Mega X",
+        "baseSpeciesId": 150,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 883,
+        "nationalDex": 150,
+        "name": "Mewtwo Mega Y",
+        "baseSpeciesId": 150,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 884,
+        "nationalDex": 181,
+        "name": "Ampharos Mega",
+        "baseSpeciesId": 181,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 885,
+        "nationalDex": 208,
+        "name": "Steelix Mega",
+        "baseSpeciesId": 208,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 886,
+        "nationalDex": 212,
+        "name": "Scizor Mega",
+        "baseSpeciesId": 212,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 887,
+        "nationalDex": 214,
+        "name": "Heracross Mega",
+        "baseSpeciesId": 214,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 888,
+        "nationalDex": 229,
+        "name": "Houndoom Mega",
+        "baseSpeciesId": 229,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 889,
+        "nationalDex": 248,
+        "name": "Tyranitar Mega",
+        "baseSpeciesId": 248,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 890,
+        "nationalDex": 254,
+        "name": "Sceptile Mega",
+        "baseSpeciesId": 279,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 891,
+        "nationalDex": 257,
+        "name": "Blaziken Mega",
+        "baseSpeciesId": 282,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 892,
+        "nationalDex": 260,
+        "name": "Swampert Mega",
+        "baseSpeciesId": 285,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 893,
+        "nationalDex": 282,
+        "name": "Gardevoir Mega",
+        "baseSpeciesId": 394,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 894,
+        "nationalDex": 302,
+        "name": "Sableye Mega",
+        "baseSpeciesId": 322,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 895,
+        "nationalDex": 303,
+        "name": "Mawile Mega",
+        "baseSpeciesId": 355,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 896,
+        "nationalDex": 306,
+        "name": "Aggron Mega",
+        "baseSpeciesId": 384,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 897,
+        "nationalDex": 308,
+        "name": "Medicham Mega",
+        "baseSpeciesId": 357,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 898,
+        "nationalDex": 310,
+        "name": "Manectric Mega",
+        "baseSpeciesId": 338,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 899,
+        "nationalDex": 319,
+        "name": "Sharpedo Mega",
+        "baseSpeciesId": 331,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 900,
+        "nationalDex": 323,
+        "name": "Camerupt Mega",
+        "baseSpeciesId": 340,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 901,
+        "nationalDex": 334,
+        "name": "Altaria Mega",
+        "baseSpeciesId": 359,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 902,
+        "nationalDex": 354,
+        "name": "Banette Mega",
+        "baseSpeciesId": 378,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 903,
+        "nationalDex": 359,
+        "name": "Absol Mega",
+        "baseSpeciesId": 376,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 904,
+        "nationalDex": 362,
+        "name": "Glalie Mega",
+        "baseSpeciesId": 347,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 905,
+        "nationalDex": 373,
+        "name": "Salamence Mega",
+        "baseSpeciesId": 397,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 906,
+        "nationalDex": 376,
+        "name": "Metagross Mega",
+        "baseSpeciesId": 400,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 907,
+        "nationalDex": 380,
+        "name": "Latias Mega",
+        "baseSpeciesId": 407,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 908,
+        "nationalDex": 381,
+        "name": "Latios Mega",
+        "baseSpeciesId": 408,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 909,
+        "nationalDex": 383,
+        "name": "Groudon Primal",
+        "baseSpeciesId": 405,
+        "method": "Primal Reversion"
+      },
+      {
+        "speciesId": 910,
+        "nationalDex": 382,
+        "name": "Kyogre Primal",
+        "baseSpeciesId": 404,
+        "method": "Primal Reversion"
+      },
+      {
+        "speciesId": 911,
+        "nationalDex": 384,
+        "name": "Rayquaza Mega",
+        "baseSpeciesId": 406,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 912,
+        "nationalDex": 428,
+        "name": "Lopunny Mega",
+        "baseSpeciesId": 481,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 913,
+        "nationalDex": 445,
+        "name": "Garchomp Mega",
+        "baseSpeciesId": 498,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 914,
+        "nationalDex": 448,
+        "name": "Lucario Mega",
+        "baseSpeciesId": 501,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 915,
+        "nationalDex": 460,
+        "name": "Abomasnow Mega",
+        "baseSpeciesId": 513,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 916,
+        "nationalDex": 475,
+        "name": "Gallade Mega",
+        "baseSpeciesId": 528,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 917,
+        "nationalDex": 531,
+        "name": "Audino Mega",
+        "baseSpeciesId": 584,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 918,
+        "nationalDex": 719,
+        "name": "Diancie Mega",
+        "baseSpeciesId": 827,
+        "method": "Mega Evolution"
+      }
+    ],
+    "pokemon_gaia": [
+      {
+        "speciesId": 856,
+        "nationalDex": 3,
+        "name": "Venusaur Mega",
+        "baseSpeciesId": 3,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 857,
+        "nationalDex": 6,
+        "name": "Charizard Mega X",
+        "baseSpeciesId": 6,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 858,
+        "nationalDex": 6,
+        "name": "Charizard Mega Y",
+        "baseSpeciesId": 6,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 859,
+        "nationalDex": 9,
+        "name": "Blastoise Mega",
+        "baseSpeciesId": 9,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 860,
+        "nationalDex": 65,
+        "name": "Alakazam Mega",
+        "baseSpeciesId": 65,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 861,
+        "nationalDex": 94,
+        "name": "Gengar Mega",
+        "baseSpeciesId": 94,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 862,
+        "nationalDex": 115,
+        "name": "Kangaskhan Mega",
+        "baseSpeciesId": 115,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 863,
+        "nationalDex": 127,
+        "name": "Pinsir Mega",
+        "baseSpeciesId": 127,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 864,
+        "nationalDex": 130,
+        "name": "Gyarados Mega",
+        "baseSpeciesId": 130,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 865,
+        "nationalDex": 142,
+        "name": "Aerodactyl Mega",
+        "baseSpeciesId": 142,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 866,
+        "nationalDex": 150,
+        "name": "Mewtwo Mega X",
+        "baseSpeciesId": 150,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 867,
+        "nationalDex": 150,
+        "name": "Mewtwo Mega Y",
+        "baseSpeciesId": 150,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 868,
+        "nationalDex": 181,
+        "name": "Ampharos Mega",
+        "baseSpeciesId": 181,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 869,
+        "nationalDex": 212,
+        "name": "Scizor Mega",
+        "baseSpeciesId": 212,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 870,
+        "nationalDex": 214,
+        "name": "Heracross Mega",
+        "baseSpeciesId": 214,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 871,
+        "nationalDex": 229,
+        "name": "Houndoom Mega",
+        "baseSpeciesId": 229,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 872,
+        "nationalDex": 248,
+        "name": "Tyranitar Mega",
+        "baseSpeciesId": 248,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 873,
+        "nationalDex": 257,
+        "name": "Blaziken Mega",
+        "baseSpeciesId": 282,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 874,
+        "nationalDex": 282,
+        "name": "Gardevoir Mega",
+        "baseSpeciesId": 394,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 875,
+        "nationalDex": 303,
+        "name": "Mawile Mega",
+        "baseSpeciesId": 355,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 876,
+        "nationalDex": 306,
+        "name": "Aggron Mega",
+        "baseSpeciesId": 384,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 877,
+        "nationalDex": 308,
+        "name": "Medicham Mega",
+        "baseSpeciesId": 357,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 878,
+        "nationalDex": 310,
+        "name": "Manectric Mega",
+        "baseSpeciesId": 338,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 879,
+        "nationalDex": 354,
+        "name": "Banette Mega",
+        "baseSpeciesId": 378,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 880,
+        "nationalDex": 359,
+        "name": "Absol Mega",
+        "baseSpeciesId": 376,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 881,
+        "nationalDex": 445,
+        "name": "Garchomp Mega",
+        "baseSpeciesId": 498,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 882,
+        "nationalDex": 448,
+        "name": "Lucario Mega",
+        "baseSpeciesId": 501,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 883,
+        "nationalDex": 460,
+        "name": "Abomasnow Mega",
+        "baseSpeciesId": 513,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 884,
+        "nationalDex": 15,
+        "name": "Beedrill Mega",
+        "baseSpeciesId": 15,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 885,
+        "nationalDex": 18,
+        "name": "Pidgeot Mega",
+        "baseSpeciesId": 18,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 886,
+        "nationalDex": 80,
+        "name": "Slowbro Mega",
+        "baseSpeciesId": 80,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 887,
+        "nationalDex": 208,
+        "name": "Steelix Mega",
+        "baseSpeciesId": 208,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 888,
+        "nationalDex": 254,
+        "name": "Sceptile Mega",
+        "baseSpeciesId": 279,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 889,
+        "nationalDex": 260,
+        "name": "Swampert Mega",
+        "baseSpeciesId": 285,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 890,
+        "nationalDex": 302,
+        "name": "Sableye Mega",
+        "baseSpeciesId": 322,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 891,
+        "nationalDex": 319,
+        "name": "Sharpedo Mega",
+        "baseSpeciesId": 331,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 892,
+        "nationalDex": 323,
+        "name": "Camerupt Mega",
+        "baseSpeciesId": 340,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 893,
+        "nationalDex": 334,
+        "name": "Altaria Mega",
+        "baseSpeciesId": 359,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 894,
+        "nationalDex": 362,
+        "name": "Glalie Mega",
+        "baseSpeciesId": 347,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 895,
+        "nationalDex": 373,
+        "name": "Salamence Mega",
+        "baseSpeciesId": 397,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 896,
+        "nationalDex": 376,
+        "name": "Metagross Mega",
+        "baseSpeciesId": 400,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 897,
+        "nationalDex": 380,
+        "name": "Latias Mega",
+        "baseSpeciesId": 407,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 898,
+        "nationalDex": 381,
+        "name": "Latios Mega",
+        "baseSpeciesId": 408,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 899,
+        "nationalDex": 384,
+        "name": "Rayquaza Mega",
+        "baseSpeciesId": 406,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 900,
+        "nationalDex": 428,
+        "name": "Lopunny Mega",
+        "baseSpeciesId": 481,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 901,
+        "nationalDex": 475,
+        "name": "Gallade Mega",
+        "baseSpeciesId": 528,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 902,
+        "nationalDex": 531,
+        "name": "Audino Mega",
+        "baseSpeciesId": 584,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 903,
+        "nationalDex": 719,
+        "name": "Diancie Mega",
+        "baseSpeciesId": 772,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 904,
+        "nationalDex": 382,
+        "name": "Kyogre Primal",
+        "baseSpeciesId": 404,
+        "method": "Primal Reversion"
+      },
+      {
+        "speciesId": 905,
+        "nationalDex": 383,
+        "name": "Groudon Primal",
+        "baseSpeciesId": 405,
+        "method": "Primal Reversion"
+      }
+    ],
+    "pokemon_emerald_rogue": [
+      {
+        "speciesId": 906,
+        "nationalDex": 3,
+        "name": "Venusaur Mega",
+        "baseSpeciesId": 3,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 907,
+        "nationalDex": 6,
+        "name": "Charizard Mega X",
+        "baseSpeciesId": 6,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 908,
+        "nationalDex": 6,
+        "name": "Charizard Mega Y",
+        "baseSpeciesId": 6,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 909,
+        "nationalDex": 9,
+        "name": "Blastoise Mega",
+        "baseSpeciesId": 9,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 910,
+        "nationalDex": 15,
+        "name": "Beedrill Mega",
+        "baseSpeciesId": 15,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 911,
+        "nationalDex": 18,
+        "name": "Pidgeot Mega",
+        "baseSpeciesId": 18,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 912,
+        "nationalDex": 65,
+        "name": "Alakazam Mega",
+        "baseSpeciesId": 65,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 913,
+        "nationalDex": 80,
+        "name": "Slowbro Mega",
+        "baseSpeciesId": 80,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 914,
+        "nationalDex": 94,
+        "name": "Gengar Mega",
+        "baseSpeciesId": 94,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 915,
+        "nationalDex": 115,
+        "name": "Kangaskhan Mega",
+        "baseSpeciesId": 115,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 916,
+        "nationalDex": 127,
+        "name": "Pinsir Mega",
+        "baseSpeciesId": 127,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 917,
+        "nationalDex": 130,
+        "name": "Gyarados Mega",
+        "baseSpeciesId": 130,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 918,
+        "nationalDex": 142,
+        "name": "Aerodactyl Mega",
+        "baseSpeciesId": 142,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 919,
+        "nationalDex": 150,
+        "name": "Mewtwo Mega X",
+        "baseSpeciesId": 150,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 920,
+        "nationalDex": 150,
+        "name": "Mewtwo Mega Y",
+        "baseSpeciesId": 150,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 921,
+        "nationalDex": 181,
+        "name": "Ampharos Mega",
+        "baseSpeciesId": 181,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 922,
+        "nationalDex": 208,
+        "name": "Steelix Mega",
+        "baseSpeciesId": 208,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 923,
+        "nationalDex": 212,
+        "name": "Scizor Mega",
+        "baseSpeciesId": 212,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 924,
+        "nationalDex": 214,
+        "name": "Heracross Mega",
+        "baseSpeciesId": 214,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 925,
+        "nationalDex": 229,
+        "name": "Houndoom Mega",
+        "baseSpeciesId": 229,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 926,
+        "nationalDex": 248,
+        "name": "Tyranitar Mega",
+        "baseSpeciesId": 248,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 927,
+        "nationalDex": 254,
+        "name": "Sceptile Mega",
+        "baseSpeciesId": 254,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 928,
+        "nationalDex": 257,
+        "name": "Blaziken Mega",
+        "baseSpeciesId": 257,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 929,
+        "nationalDex": 260,
+        "name": "Swampert Mega",
+        "baseSpeciesId": 260,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 930,
+        "nationalDex": 282,
+        "name": "Gardevoir Mega",
+        "baseSpeciesId": 282,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 931,
+        "nationalDex": 302,
+        "name": "Sableye Mega",
+        "baseSpeciesId": 302,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 932,
+        "nationalDex": 303,
+        "name": "Mawile Mega",
+        "baseSpeciesId": 303,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 933,
+        "nationalDex": 306,
+        "name": "Aggron Mega",
+        "baseSpeciesId": 306,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 934,
+        "nationalDex": 308,
+        "name": "Medicham Mega",
+        "baseSpeciesId": 308,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 935,
+        "nationalDex": 310,
+        "name": "Manectric Mega",
+        "baseSpeciesId": 310,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 936,
+        "nationalDex": 319,
+        "name": "Sharpedo Mega",
+        "baseSpeciesId": 319,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 937,
+        "nationalDex": 323,
+        "name": "Camerupt Mega",
+        "baseSpeciesId": 323,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 938,
+        "nationalDex": 334,
+        "name": "Altaria Mega",
+        "baseSpeciesId": 334,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 939,
+        "nationalDex": 354,
+        "name": "Banette Mega",
+        "baseSpeciesId": 354,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 940,
+        "nationalDex": 359,
+        "name": "Absol Mega",
+        "baseSpeciesId": 359,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 941,
+        "nationalDex": 362,
+        "name": "Glalie Mega",
+        "baseSpeciesId": 362,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 942,
+        "nationalDex": 373,
+        "name": "Salamence Mega",
+        "baseSpeciesId": 373,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 943,
+        "nationalDex": 376,
+        "name": "Metagross Mega",
+        "baseSpeciesId": 376,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 944,
+        "nationalDex": 380,
+        "name": "Latias Mega",
+        "baseSpeciesId": 380,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 945,
+        "nationalDex": 381,
+        "name": "Latios Mega",
+        "baseSpeciesId": 381,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 946,
+        "nationalDex": 428,
+        "name": "Lopunny Mega",
+        "baseSpeciesId": 428,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 947,
+        "nationalDex": 445,
+        "name": "Garchomp Mega",
+        "baseSpeciesId": 445,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 948,
+        "nationalDex": 448,
+        "name": "Lucario Mega",
+        "baseSpeciesId": 448,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 949,
+        "nationalDex": 460,
+        "name": "Abomasnow Mega",
+        "baseSpeciesId": 460,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 950,
+        "nationalDex": 475,
+        "name": "Gallade Mega",
+        "baseSpeciesId": 475,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 951,
+        "nationalDex": 531,
+        "name": "Audino Mega",
+        "baseSpeciesId": 531,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 952,
+        "nationalDex": 719,
+        "name": "Diancie Mega",
+        "baseSpeciesId": 719,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 953,
+        "nationalDex": 384,
+        "name": "Rayquaza Mega",
+        "baseSpeciesId": 384,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 954,
+        "nationalDex": 382,
+        "name": "Kyogre Primal",
+        "baseSpeciesId": 382,
+        "method": "Primal Reversion"
+      },
+      {
+        "speciesId": 955,
+        "nationalDex": 383,
+        "name": "Groudon Primal",
+        "baseSpeciesId": 383,
+        "method": "Primal Reversion"
+      },
+      {
+        "speciesId": 1525,
+        "nationalDex": 36,
+        "name": "Clefable Mega",
+        "baseSpeciesId": 36,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1526,
+        "nationalDex": 71,
+        "name": "Victreebel Mega",
+        "baseSpeciesId": 71,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1527,
+        "nationalDex": 121,
+        "name": "Starmie Mega",
+        "baseSpeciesId": 121,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1528,
+        "nationalDex": 149,
+        "name": "Dragonite Mega",
+        "baseSpeciesId": 149,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1529,
+        "nationalDex": 154,
+        "name": "Meganium Mega",
+        "baseSpeciesId": 154,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1530,
+        "nationalDex": 160,
+        "name": "Feraligatr Mega",
+        "baseSpeciesId": 160,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1531,
+        "nationalDex": 227,
+        "name": "Skarmory Mega",
+        "baseSpeciesId": 227,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1532,
+        "nationalDex": 478,
+        "name": "Froslass Mega",
+        "baseSpeciesId": 478,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1533,
+        "nationalDex": 500,
+        "name": "Emboar Mega",
+        "baseSpeciesId": 500,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1534,
+        "nationalDex": 530,
+        "name": "Excadrill Mega",
+        "baseSpeciesId": 530,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1535,
+        "nationalDex": 545,
+        "name": "Scolipede Mega",
+        "baseSpeciesId": 545,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1536,
+        "nationalDex": 560,
+        "name": "Scrafty Mega",
+        "baseSpeciesId": 560,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1537,
+        "nationalDex": 604,
+        "name": "Eelektross Mega",
+        "baseSpeciesId": 604,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1538,
+        "nationalDex": 609,
+        "name": "Chandelure Mega",
+        "baseSpeciesId": 609,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1539,
+        "nationalDex": 652,
+        "name": "Chesnaught Mega",
+        "baseSpeciesId": 652,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1540,
+        "nationalDex": 655,
+        "name": "Delphox Mega",
+        "baseSpeciesId": 655,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1541,
+        "nationalDex": 658,
+        "name": "Greninja Mega",
+        "baseSpeciesId": 658,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1542,
+        "nationalDex": 668,
+        "name": "Pyroar Mega",
+        "baseSpeciesId": 668,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1543,
+        "nationalDex": 687,
+        "name": "Malamar Mega",
+        "baseSpeciesId": 687,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1544,
+        "nationalDex": 691,
+        "name": "Dragalge Mega",
+        "baseSpeciesId": 691,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1545,
+        "nationalDex": 701,
+        "name": "Hawlucha Mega",
+        "baseSpeciesId": 701,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1546,
+        "nationalDex": 670,
+        "name": "Floette Mega",
+        "baseSpeciesId": 670,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1547,
+        "nationalDex": 689,
+        "name": "Barbaracle Mega",
+        "baseSpeciesId": 689,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1549,
+        "nationalDex": 780,
+        "name": "Drampa Mega",
+        "baseSpeciesId": 780,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1550,
+        "nationalDex": 870,
+        "name": "Falinks Mega",
+        "baseSpeciesId": 870,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1554,
+        "nationalDex": 26,
+        "name": "Raichu Mega X",
+        "baseSpeciesId": 26,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1555,
+        "nationalDex": 26,
+        "name": "Raichu Mega Y",
+        "baseSpeciesId": 26,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1556,
+        "nationalDex": 358,
+        "name": "Chimecho Mega",
+        "baseSpeciesId": 358,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1558,
+        "nationalDex": 398,
+        "name": "Staraptor Mega",
+        "baseSpeciesId": 398,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1561,
+        "nationalDex": 623,
+        "name": "Golurk Mega",
+        "baseSpeciesId": 623,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1562,
+        "nationalDex": 678,
+        "name": "Meowstic M Mega",
+        "baseSpeciesId": 678,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1563,
+        "nationalDex": 678,
+        "name": "Meowstic F Mega",
+        "baseSpeciesId": 678,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1564,
+        "nationalDex": 740,
+        "name": "Crabominable Mega",
+        "baseSpeciesId": 740,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1568,
+        "nationalDex": 952,
+        "name": "Scovillain Mega",
+        "baseSpeciesId": 1340,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1573,
+        "nationalDex": 970,
+        "name": "Glimmora Mega",
+        "baseSpeciesId": 1359,
+        "method": "Mega Evolution"
+      }
+    ],
+    "pokemon_heart_and_soul": [
+      {
+        "speciesId": 906,
+        "nationalDex": 3,
+        "name": "Venusaur Mega",
+        "baseSpeciesId": 3,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 907,
+        "nationalDex": 6,
+        "name": "Charizard Mega X",
+        "baseSpeciesId": 6,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 908,
+        "nationalDex": 6,
+        "name": "Charizard Mega Y",
+        "baseSpeciesId": 6,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 909,
+        "nationalDex": 9,
+        "name": "Blastoise Mega",
+        "baseSpeciesId": 9,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 910,
+        "nationalDex": 15,
+        "name": "Beedrill Mega",
+        "baseSpeciesId": 15,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 911,
+        "nationalDex": 18,
+        "name": "Pidgeot Mega",
+        "baseSpeciesId": 18,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 912,
+        "nationalDex": 65,
+        "name": "Alakazam Mega",
+        "baseSpeciesId": 65,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 913,
+        "nationalDex": 80,
+        "name": "Slowbro Mega",
+        "baseSpeciesId": 80,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 914,
+        "nationalDex": 94,
+        "name": "Gengar Mega",
+        "baseSpeciesId": 94,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 915,
+        "nationalDex": 115,
+        "name": "Kangaskhan Mega",
+        "baseSpeciesId": 115,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 916,
+        "nationalDex": 127,
+        "name": "Pinsir Mega",
+        "baseSpeciesId": 127,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 917,
+        "nationalDex": 130,
+        "name": "Gyarados Mega",
+        "baseSpeciesId": 130,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 918,
+        "nationalDex": 142,
+        "name": "Aerodactyl Mega",
+        "baseSpeciesId": 142,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 919,
+        "nationalDex": 150,
+        "name": "Mewtwo Mega X",
+        "baseSpeciesId": 150,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 920,
+        "nationalDex": 150,
+        "name": "Mewtwo Mega Y",
+        "baseSpeciesId": 150,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 921,
+        "nationalDex": 181,
+        "name": "Ampharos Mega",
+        "baseSpeciesId": 181,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 922,
+        "nationalDex": 208,
+        "name": "Steelix Mega",
+        "baseSpeciesId": 208,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 923,
+        "nationalDex": 212,
+        "name": "Scizor Mega",
+        "baseSpeciesId": 212,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 924,
+        "nationalDex": 214,
+        "name": "Heracross Mega",
+        "baseSpeciesId": 214,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 925,
+        "nationalDex": 229,
+        "name": "Houndoom Mega",
+        "baseSpeciesId": 229,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 926,
+        "nationalDex": 248,
+        "name": "Tyranitar Mega",
+        "baseSpeciesId": 248,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 927,
+        "nationalDex": 254,
+        "name": "Sceptile Mega",
+        "baseSpeciesId": 254,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 928,
+        "nationalDex": 257,
+        "name": "Blaziken Mega",
+        "baseSpeciesId": 257,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 929,
+        "nationalDex": 260,
+        "name": "Swampert Mega",
+        "baseSpeciesId": 260,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 930,
+        "nationalDex": 282,
+        "name": "Gardevoir Mega",
+        "baseSpeciesId": 282,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 931,
+        "nationalDex": 302,
+        "name": "Sableye Mega",
+        "baseSpeciesId": 302,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 932,
+        "nationalDex": 303,
+        "name": "Mawile Mega",
+        "baseSpeciesId": 303,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 933,
+        "nationalDex": 306,
+        "name": "Aggron Mega",
+        "baseSpeciesId": 306,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 934,
+        "nationalDex": 308,
+        "name": "Medicham Mega",
+        "baseSpeciesId": 308,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 935,
+        "nationalDex": 310,
+        "name": "Manectric Mega",
+        "baseSpeciesId": 310,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 936,
+        "nationalDex": 319,
+        "name": "Sharpedo Mega",
+        "baseSpeciesId": 319,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 937,
+        "nationalDex": 323,
+        "name": "Camerupt Mega",
+        "baseSpeciesId": 323,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 938,
+        "nationalDex": 334,
+        "name": "Altaria Mega",
+        "baseSpeciesId": 334,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 939,
+        "nationalDex": 354,
+        "name": "Banette Mega",
+        "baseSpeciesId": 354,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 940,
+        "nationalDex": 359,
+        "name": "Absol Mega",
+        "baseSpeciesId": 359,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 941,
+        "nationalDex": 362,
+        "name": "Glalie Mega",
+        "baseSpeciesId": 362,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 942,
+        "nationalDex": 373,
+        "name": "Salamence Mega",
+        "baseSpeciesId": 373,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 943,
+        "nationalDex": 376,
+        "name": "Metagross Mega",
+        "baseSpeciesId": 376,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 944,
+        "nationalDex": 380,
+        "name": "Latias Mega",
+        "baseSpeciesId": 380,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 945,
+        "nationalDex": 381,
+        "name": "Latios Mega",
+        "baseSpeciesId": 381,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 946,
+        "nationalDex": 428,
+        "name": "Lopunny Mega",
+        "baseSpeciesId": 428,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 947,
+        "nationalDex": 445,
+        "name": "Garchomp Mega",
+        "baseSpeciesId": 445,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 948,
+        "nationalDex": 448,
+        "name": "Lucario Mega",
+        "baseSpeciesId": 448,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 949,
+        "nationalDex": 460,
+        "name": "Abomasnow Mega",
+        "baseSpeciesId": 460,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 950,
+        "nationalDex": 475,
+        "name": "Gallade Mega",
+        "baseSpeciesId": 475,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 951,
+        "nationalDex": 531,
+        "name": "Audino Mega",
+        "baseSpeciesId": 531,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 952,
+        "nationalDex": 719,
+        "name": "Diancie Mega",
+        "baseSpeciesId": 719,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 953,
+        "nationalDex": 384,
+        "name": "Rayquaza Mega",
+        "baseSpeciesId": 384,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 954,
+        "nationalDex": 382,
+        "name": "Kyogre Primal",
+        "baseSpeciesId": 382,
+        "method": "Primal Reversion"
+      },
+      {
+        "speciesId": 955,
+        "nationalDex": 383,
+        "name": "Groudon Primal",
+        "baseSpeciesId": 383,
+        "method": "Primal Reversion"
+      },
+      {
+        "speciesId": 1524,
+        "nationalDex": 36,
+        "name": "Clefable Mega",
+        "baseSpeciesId": 36,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1525,
+        "nationalDex": 71,
+        "name": "Victreebel Mega",
+        "baseSpeciesId": 71,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1526,
+        "nationalDex": 121,
+        "name": "Starmie Mega",
+        "baseSpeciesId": 121,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1527,
+        "nationalDex": 149,
+        "name": "Dragonite Mega",
+        "baseSpeciesId": 149,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1528,
+        "nationalDex": 154,
+        "name": "Meganium Mega",
+        "baseSpeciesId": 154,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1529,
+        "nationalDex": 160,
+        "name": "Feraligatr Mega",
+        "baseSpeciesId": 160,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1530,
+        "nationalDex": 227,
+        "name": "Skarmory Mega",
+        "baseSpeciesId": 227,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1531,
+        "nationalDex": 478,
+        "name": "Froslass Mega",
+        "baseSpeciesId": 478,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1532,
+        "nationalDex": 500,
+        "name": "Emboar Mega",
+        "baseSpeciesId": 500,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1533,
+        "nationalDex": 530,
+        "name": "Excadrill Mega",
+        "baseSpeciesId": 530,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1534,
+        "nationalDex": 545,
+        "name": "Scolipede Mega",
+        "baseSpeciesId": 545,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1535,
+        "nationalDex": 560,
+        "name": "Scrafty Mega",
+        "baseSpeciesId": 560,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1536,
+        "nationalDex": 604,
+        "name": "Eelektross Mega",
+        "baseSpeciesId": 604,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1537,
+        "nationalDex": 609,
+        "name": "Chandelure Mega",
+        "baseSpeciesId": 609,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1538,
+        "nationalDex": 652,
+        "name": "Chesnaught Mega",
+        "baseSpeciesId": 652,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1539,
+        "nationalDex": 655,
+        "name": "Delphox Mega",
+        "baseSpeciesId": 655,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1540,
+        "nationalDex": 658,
+        "name": "Greninja Mega",
+        "baseSpeciesId": 658,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1541,
+        "nationalDex": 668,
+        "name": "Pyroar Mega",
+        "baseSpeciesId": 668,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1542,
+        "nationalDex": 687,
+        "name": "Malamar Mega",
+        "baseSpeciesId": 687,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1543,
+        "nationalDex": 691,
+        "name": "Dragalge Mega",
+        "baseSpeciesId": 691,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1544,
+        "nationalDex": 701,
+        "name": "Hawlucha Mega",
+        "baseSpeciesId": 701,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1545,
+        "nationalDex": 670,
+        "name": "Floette Mega",
+        "baseSpeciesId": 670,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1546,
+        "nationalDex": 689,
+        "name": "Barbaracle Mega",
+        "baseSpeciesId": 689,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1547,
+        "nationalDex": 718,
+        "name": "Zygarde Mega",
+        "baseSpeciesId": 718,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1548,
+        "nationalDex": 780,
+        "name": "Drampa Mega",
+        "baseSpeciesId": 780,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1549,
+        "nationalDex": 870,
+        "name": "Falinks Mega",
+        "baseSpeciesId": 870,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1550,
+        "nationalDex": 485,
+        "name": "Heatran Mega",
+        "baseSpeciesId": 485,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1551,
+        "nationalDex": 491,
+        "name": "Darkrai Mega",
+        "baseSpeciesId": 491,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1552,
+        "nationalDex": 807,
+        "name": "Zeraora Mega",
+        "baseSpeciesId": 807,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1553,
+        "nationalDex": 26,
+        "name": "Raichu Mega X",
+        "baseSpeciesId": 26,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1554,
+        "nationalDex": 26,
+        "name": "Raichu Mega Y",
+        "baseSpeciesId": 26,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1555,
+        "nationalDex": 358,
+        "name": "Chimecho Mega",
+        "baseSpeciesId": 358,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1556,
+        "nationalDex": 359,
+        "name": "Absol Mega Z",
+        "baseSpeciesId": 359,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1557,
+        "nationalDex": 398,
+        "name": "Staraptor Mega",
+        "baseSpeciesId": 398,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1558,
+        "nationalDex": 445,
+        "name": "Garchomp Mega Z",
+        "baseSpeciesId": 445,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1559,
+        "nationalDex": 448,
+        "name": "Lucario Mega Z",
+        "baseSpeciesId": 448,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1560,
+        "nationalDex": 623,
+        "name": "Golurk Mega",
+        "baseSpeciesId": 623,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1561,
+        "nationalDex": 678,
+        "name": "Meowstic M Mega",
+        "baseSpeciesId": 678,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1562,
+        "nationalDex": 1155,
+        "name": "Meowstic F Mega",
+        "baseSpeciesId": 1155,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1563,
+        "nationalDex": 740,
+        "name": "Crabominable Mega",
+        "baseSpeciesId": 740,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1564,
+        "nationalDex": 768,
+        "name": "Golisopod Mega",
+        "baseSpeciesId": 768,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1565,
+        "nationalDex": 801,
+        "name": "Magearna Mega",
+        "baseSpeciesId": 801,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1566,
+        "nationalDex": 1210,
+        "name": "Magearna Original Mega",
+        "baseSpeciesId": 1210,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1567,
+        "nationalDex": 952,
+        "name": "Scovillain Mega",
+        "baseSpeciesId": 1340,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1568,
+        "nationalDex": 998,
+        "name": "Baxcalibur Mega",
+        "baseSpeciesId": 1390,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1569,
+        "nationalDex": 1367,
+        "name": "Tatsugiri Curly Mega",
+        "baseSpeciesId": 1367,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1570,
+        "nationalDex": 1368,
+        "name": "Tatsugiri Droopy Mega",
+        "baseSpeciesId": 1368,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1571,
+        "nationalDex": 1369,
+        "name": "Tatsugiri Stretchy Mega",
+        "baseSpeciesId": 1369,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1572,
+        "nationalDex": 970,
+        "name": "Glimmora Mega",
+        "baseSpeciesId": 1359,
+        "method": "Mega Evolution"
+      }
+    ],
+    "pokemon_soulgold": [
+      {
+        "speciesId": 906,
+        "nationalDex": 3,
+        "name": "Venusaur Mega",
+        "baseSpeciesId": 3,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 907,
+        "nationalDex": 6,
+        "name": "Charizard Mega X",
+        "baseSpeciesId": 6,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 908,
+        "nationalDex": 6,
+        "name": "Charizard Mega Y",
+        "baseSpeciesId": 6,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 909,
+        "nationalDex": 9,
+        "name": "Blastoise Mega",
+        "baseSpeciesId": 9,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 910,
+        "nationalDex": 15,
+        "name": "Beedrill Mega",
+        "baseSpeciesId": 15,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 911,
+        "nationalDex": 18,
+        "name": "Pidgeot Mega",
+        "baseSpeciesId": 18,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 912,
+        "nationalDex": 65,
+        "name": "Alakazam Mega",
+        "baseSpeciesId": 65,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 913,
+        "nationalDex": 80,
+        "name": "Slowbro Mega",
+        "baseSpeciesId": 80,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 914,
+        "nationalDex": 94,
+        "name": "Gengar Mega",
+        "baseSpeciesId": 94,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 915,
+        "nationalDex": 115,
+        "name": "Kangaskhan Mega",
+        "baseSpeciesId": 115,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 916,
+        "nationalDex": 127,
+        "name": "Pinsir Mega",
+        "baseSpeciesId": 127,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 917,
+        "nationalDex": 130,
+        "name": "Gyarados Mega",
+        "baseSpeciesId": 130,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 918,
+        "nationalDex": 142,
+        "name": "Aerodactyl Mega",
+        "baseSpeciesId": 142,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 919,
+        "nationalDex": 150,
+        "name": "Mewtwo Mega X",
+        "baseSpeciesId": 150,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 920,
+        "nationalDex": 150,
+        "name": "Mewtwo Mega Y",
+        "baseSpeciesId": 150,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 921,
+        "nationalDex": 181,
+        "name": "Ampharos Mega",
+        "baseSpeciesId": 181,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 922,
+        "nationalDex": 208,
+        "name": "Steelix Mega",
+        "baseSpeciesId": 208,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 923,
+        "nationalDex": 212,
+        "name": "Scizor Mega",
+        "baseSpeciesId": 212,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 924,
+        "nationalDex": 214,
+        "name": "Heracross Mega",
+        "baseSpeciesId": 214,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 925,
+        "nationalDex": 229,
+        "name": "Houndoom Mega",
+        "baseSpeciesId": 229,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 926,
+        "nationalDex": 248,
+        "name": "Tyranitar Mega",
+        "baseSpeciesId": 248,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 927,
+        "nationalDex": 254,
+        "name": "Sceptile Mega",
+        "baseSpeciesId": 254,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 928,
+        "nationalDex": 257,
+        "name": "Blaziken Mega",
+        "baseSpeciesId": 257,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 929,
+        "nationalDex": 260,
+        "name": "Swampert Mega",
+        "baseSpeciesId": 260,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 930,
+        "nationalDex": 282,
+        "name": "Gardevoir Mega",
+        "baseSpeciesId": 282,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 931,
+        "nationalDex": 302,
+        "name": "Sableye Mega",
+        "baseSpeciesId": 302,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 932,
+        "nationalDex": 303,
+        "name": "Mawile Mega",
+        "baseSpeciesId": 303,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 933,
+        "nationalDex": 306,
+        "name": "Aggron Mega",
+        "baseSpeciesId": 306,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 934,
+        "nationalDex": 308,
+        "name": "Medicham Mega",
+        "baseSpeciesId": 308,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 935,
+        "nationalDex": 310,
+        "name": "Manectric Mega",
+        "baseSpeciesId": 310,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 936,
+        "nationalDex": 319,
+        "name": "Sharpedo Mega",
+        "baseSpeciesId": 319,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 937,
+        "nationalDex": 323,
+        "name": "Camerupt Mega",
+        "baseSpeciesId": 323,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 938,
+        "nationalDex": 334,
+        "name": "Altaria Mega",
+        "baseSpeciesId": 334,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 939,
+        "nationalDex": 354,
+        "name": "Banette Mega",
+        "baseSpeciesId": 354,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 940,
+        "nationalDex": 359,
+        "name": "Absol Mega",
+        "baseSpeciesId": 359,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 941,
+        "nationalDex": 362,
+        "name": "Glalie Mega",
+        "baseSpeciesId": 362,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 942,
+        "nationalDex": 373,
+        "name": "Salamence Mega",
+        "baseSpeciesId": 373,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 943,
+        "nationalDex": 376,
+        "name": "Metagross Mega",
+        "baseSpeciesId": 376,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 944,
+        "nationalDex": 380,
+        "name": "Latias Mega",
+        "baseSpeciesId": 380,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 945,
+        "nationalDex": 381,
+        "name": "Latios Mega",
+        "baseSpeciesId": 381,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 946,
+        "nationalDex": 428,
+        "name": "Lopunny Mega",
+        "baseSpeciesId": 428,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 947,
+        "nationalDex": 445,
+        "name": "Garchomp Mega",
+        "baseSpeciesId": 445,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 948,
+        "nationalDex": 448,
+        "name": "Lucario Mega",
+        "baseSpeciesId": 448,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 949,
+        "nationalDex": 460,
+        "name": "Abomasnow Mega",
+        "baseSpeciesId": 460,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 950,
+        "nationalDex": 475,
+        "name": "Gallade Mega",
+        "baseSpeciesId": 475,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 951,
+        "nationalDex": 531,
+        "name": "Audino Mega",
+        "baseSpeciesId": 531,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 952,
+        "nationalDex": 719,
+        "name": "Diancie Mega",
+        "baseSpeciesId": 719,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 953,
+        "nationalDex": 384,
+        "name": "Rayquaza Mega",
+        "baseSpeciesId": 384,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 954,
+        "nationalDex": 382,
+        "name": "Kyogre Primal",
+        "baseSpeciesId": 382,
+        "method": "Primal Reversion"
+      },
+      {
+        "speciesId": 955,
+        "nationalDex": 383,
+        "name": "Groudon Primal",
+        "baseSpeciesId": 383,
+        "method": "Primal Reversion"
+      },
+      {
+        "speciesId": 1524,
+        "nationalDex": 36,
+        "name": "Clefable Mega",
+        "baseSpeciesId": 36,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1525,
+        "nationalDex": 71,
+        "name": "Victreebel Mega",
+        "baseSpeciesId": 71,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1526,
+        "nationalDex": 121,
+        "name": "Starmie Mega",
+        "baseSpeciesId": 121,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1527,
+        "nationalDex": 149,
+        "name": "Dragonite Mega",
+        "baseSpeciesId": 149,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1528,
+        "nationalDex": 154,
+        "name": "Meganium Mega",
+        "baseSpeciesId": 154,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1529,
+        "nationalDex": 160,
+        "name": "Feraligatr Mega",
+        "baseSpeciesId": 160,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1530,
+        "nationalDex": 227,
+        "name": "Skarmory Mega",
+        "baseSpeciesId": 227,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1531,
+        "nationalDex": 478,
+        "name": "Froslass Mega",
+        "baseSpeciesId": 478,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1532,
+        "nationalDex": 500,
+        "name": "Emboar Mega",
+        "baseSpeciesId": 500,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1533,
+        "nationalDex": 530,
+        "name": "Excadrill Mega",
+        "baseSpeciesId": 530,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1534,
+        "nationalDex": 545,
+        "name": "Scolipede Mega",
+        "baseSpeciesId": 545,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1535,
+        "nationalDex": 560,
+        "name": "Scrafty Mega",
+        "baseSpeciesId": 560,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1536,
+        "nationalDex": 604,
+        "name": "Eelektross Mega",
+        "baseSpeciesId": 604,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1537,
+        "nationalDex": 609,
+        "name": "Chandelure Mega",
+        "baseSpeciesId": 609,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1538,
+        "nationalDex": 652,
+        "name": "Chesnaught Mega",
+        "baseSpeciesId": 652,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1539,
+        "nationalDex": 655,
+        "name": "Delphox Mega",
+        "baseSpeciesId": 655,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1540,
+        "nationalDex": 658,
+        "name": "Greninja Mega",
+        "baseSpeciesId": 658,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1541,
+        "nationalDex": 668,
+        "name": "Pyroar Mega",
+        "baseSpeciesId": 668,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1542,
+        "nationalDex": 687,
+        "name": "Malamar Mega",
+        "baseSpeciesId": 687,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1543,
+        "nationalDex": 691,
+        "name": "Dragalge Mega",
+        "baseSpeciesId": 691,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1544,
+        "nationalDex": 701,
+        "name": "Hawlucha Mega",
+        "baseSpeciesId": 701,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1545,
+        "nationalDex": 670,
+        "name": "Floette Mega",
+        "baseSpeciesId": 670,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1546,
+        "nationalDex": 689,
+        "name": "Barbaracle Mega",
+        "baseSpeciesId": 689,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1547,
+        "nationalDex": 718,
+        "name": "Zygarde Mega",
+        "baseSpeciesId": 718,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1548,
+        "nationalDex": 780,
+        "name": "Drampa Mega",
+        "baseSpeciesId": 780,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1549,
+        "nationalDex": 870,
+        "name": "Falinks Mega",
+        "baseSpeciesId": 870,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1550,
+        "nationalDex": 485,
+        "name": "Heatran Mega",
+        "baseSpeciesId": 485,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1551,
+        "nationalDex": 491,
+        "name": "Darkrai Mega",
+        "baseSpeciesId": 491,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1552,
+        "nationalDex": 807,
+        "name": "Zeraora Mega",
+        "baseSpeciesId": 807,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1553,
+        "nationalDex": 26,
+        "name": "Raichu Mega X",
+        "baseSpeciesId": 26,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1554,
+        "nationalDex": 26,
+        "name": "Raichu Mega Y",
+        "baseSpeciesId": 26,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1555,
+        "nationalDex": 358,
+        "name": "Chimecho Mega",
+        "baseSpeciesId": 358,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1556,
+        "nationalDex": 359,
+        "name": "Absol Mega Z",
+        "baseSpeciesId": 359,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1557,
+        "nationalDex": 398,
+        "name": "Staraptor Mega",
+        "baseSpeciesId": 398,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1558,
+        "nationalDex": 445,
+        "name": "Garchomp Mega Z",
+        "baseSpeciesId": 445,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1559,
+        "nationalDex": 448,
+        "name": "Lucario Mega Z",
+        "baseSpeciesId": 448,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1560,
+        "nationalDex": 623,
+        "name": "Golurk Mega",
+        "baseSpeciesId": 623,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1561,
+        "nationalDex": 678,
+        "name": "Meowstic M Mega",
+        "baseSpeciesId": 678,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1562,
+        "nationalDex": 678,
+        "name": "Meowstic F Mega",
+        "baseSpeciesId": 1155,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1563,
+        "nationalDex": 740,
+        "name": "Crabominable Mega",
+        "baseSpeciesId": 740,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1564,
+        "nationalDex": 768,
+        "name": "Golisopod Mega",
+        "baseSpeciesId": 768,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1565,
+        "nationalDex": 801,
+        "name": "Magearna Mega",
+        "baseSpeciesId": 801,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1566,
+        "nationalDex": 801,
+        "name": "Magearna Original Mega",
+        "baseSpeciesId": 1210,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1567,
+        "nationalDex": 952,
+        "name": "Scovillain Mega",
+        "baseSpeciesId": 1340,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1568,
+        "nationalDex": 998,
+        "name": "Baxcalibur Mega",
+        "baseSpeciesId": 1390,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1569,
+        "nationalDex": 978,
+        "name": "Tatsugiri Curly Mega",
+        "baseSpeciesId": 1367,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1570,
+        "nationalDex": 978,
+        "name": "Tatsugiri Droopy Mega",
+        "baseSpeciesId": 1368,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1571,
+        "nationalDex": 978,
+        "name": "Tatsugiri Stretchy Mega",
+        "baseSpeciesId": 1369,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1572,
+        "nationalDex": 970,
+        "name": "Glimmora Mega",
+        "baseSpeciesId": 1359,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1573,
+        "nationalDex": 157,
+        "name": "Typhlosion Mega",
+        "baseSpeciesId": 157,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1574,
+        "nationalDex": 730,
+        "name": "Primarina Mega",
+        "baseSpeciesId": 730,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1575,
+        "nationalDex": 908,
+        "name": "Meowscarada Mega",
+        "baseSpeciesId": 1291,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1576,
+        "nationalDex": 282,
+        "name": "Gardevoir Mega Z",
+        "baseSpeciesId": 282,
+        "method": "Mega Evolution"
+      },
+      {
+        "speciesId": 1577,
+        "nationalDex": 483,
+        "name": "Dialga Primal",
+        "baseSpeciesId": 483,
+        "method": "Primal Reversion"
+      }
+    ]
+  }
+}

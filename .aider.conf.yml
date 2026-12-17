@@ -1,0 +1,14 @@
+read:
+  - CONVENTIONS.md
+aiderignore: .aiderignore
+map-tokens: 0
+dry-run: true
+auto-commits: false
+dirty-commits: false
+gitignore: false
+auto-lint: false
+auto-test: false
+watch-files: false
+suggest-shell-commands: false
+auto-accept-architect: false
+yes-always: false

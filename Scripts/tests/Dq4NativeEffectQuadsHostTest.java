@@ -1,0 +1,4 @@
+import com.chimeragaming.pixelnavigator.games.dragonquestiv.DragonQuestIVEffectFrame;import java.nio.file.*;import java.nio.*;import java.util.*;
+public final class Dq4NativeEffectQuadsHostTest{
+ public static void main(String[] args)throws Exception{ByteBuffer b=ByteBuffer.wrap(Files.readAllBytes(Paths.get(args[0])));byte[] magic=new byte[8];b.get(magic);if(!Arrays.equals(magic,"DQ4QUADS".getBytes("US-ASCII")))throw new AssertionError("Native fixture signature");int cases=b.getInt(),checks=0;for(int i=0;i<cases;i++){byte[] quad=new byte[12];b.get(quad);int x=b.getInt(),y=b.getInt(),inset=b.getInt();int[] actual=DragonQuestIVEffectFrame.quad(quad,0,x,y,inset);for(int c=0;c<10;c++){int expected=b.getInt();if(actual[c]!=expected)throw new AssertionError("Original quad "+i+" component "+c);checks++;}}if(b.hasRemaining())throw new AssertionError("Fixture tail");System.out.println("PASS "+checks+" checks, "+cases+" independently executed native quad variants");}
+}

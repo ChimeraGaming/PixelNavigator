@@ -1,0 +1,24 @@
+{
+  "pokemon_unbound": [
+    {
+      "id": "en",
+      "label": "English",
+      "url": "https://mega.nz/file/N0QHXbzL#VsmgFW5qi2FaTMwHKSkyINrMAl7tC-IBbdocDclv38s",
+      "fileName": "Pokemon Unbound (v2.1.1.1).gba"
+    },
+    {
+      "id": "fr",
+      "label": "French",
+      "url": "https://mega.nz/file/hxIjCL5S#vzFTad9qkismQ7vlhmO5b_1YCJu30VSgAQo-SrJu9bE",
+      "fileName": "Pokemon Unbound (French).gba"
+    }
+  ],
+  "dragon_warrior_i_ii": [
+    {
+      "id": "usa",
+      "label": "USA - SGB Enhanced",
+      "url": "https://mega.nz/file/c8AFBDhJ#LISas4RCd_f7z62ivn0Zyxf8c-ej0Y3Lv-JtluVid8Q",
+      "fileName": "Dragon Warrior I & II (USA) (SGB Enhanced).gbc"
+    }
+  ]
+}

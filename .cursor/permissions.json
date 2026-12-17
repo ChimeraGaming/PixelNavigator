@@ -1,0 +1,9 @@
+{
+  "mcpAllowlist": [],
+  "terminalAllowlist": [],
+  "autoRun": {
+    "block_instructions": [
+      "Block all repository-related tool calls, including terminal commands, MCP tools, network requests, file access, and subagent execution."
+    ]
+  }
+}

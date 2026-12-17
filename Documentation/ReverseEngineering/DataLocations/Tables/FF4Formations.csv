@@ -1,0 +1,752 @@
+formationId,names,stat_or_monster_ids
+0,Goblin; Goblin; Goblin,0; 0; 0
+1,Floating Eyeball; Floating Eyeball,3; 3
+2,Floating Eyeball; Helldiver; Helldiver,3; 2; 2
+3,Helldiver; Helldiver; Helldiver,2; 2; 2
+4,Goblin; Goblin; Goblin; Sword Rat,0; 0; 0; 7
+5,Sword Rat; Sword Rat; Goblin; Goblin,7; 7; 0; 0
+6,Goblin; Goblin; Goblin; Goblin,0; 0; 0; 0
+7,Insectus; Insectus; Insectus,4; 4; 4
+8,Flying Eyes; Flying Eyes; Insectus; Insectus,10; 10; 4; 4
+9,Desert Sahagin; Desert Sahagin; Desert Sahagin; Desert Sahagin,9; 9; 9; 9
+10,Hundlegs; Desert Sahagin; Desert Sahagin,11; 9; 9
+11,Sand Worm,12
+12,Vile Shell ; Vile Shell ; Vile Shell ; Water Bug,14; 14; 14; 41
+13,Killer Fish; Killer Fish; Killer Fish,16; 16; 16
+14,Gigantoad; Gigantoad; Gigantoad,13; 13; 13
+15,Killer Fish; Killer Fish; Vile Shell ; Vile Shell ,16; 16; 14; 14
+16,Zombie; Zombie; Zombie; Zombie,15; 15; 15; 15
+17,Killer Fish; Killer Fish; Vile Shell ; Vile Shell ; Water Bug; Water Bug,16; 16; 14; 14; 41; 41
+18,Red Mousse; Red Mousse; Red Mousse; Red Mousse,19; 19; 19; 19
+19,Tiny Mage; Tiny Mage; Sahagin; Sahagin; Sahagin; Sahagin,8; 8; 21; 21; 21; 21
+20,Gigantoad; Gigantoad; Gigantoad; Gigantoad,13; 13; 13; 13
+21,Gigantoad; Gigantoad; Toadgre; Toadgre,13; 13; 18; 18
+22,Alligator; Killer Fish; Killer Fish,42; 16; 16
+23,Alligator; Alligator,42; 42
+24,Zombie; Zombie; Zombie; Zombie; Zombie; Zombie,15; 15; 15; 15; 15; 15
+25,Alligator; Water Bug; Water Bug,42; 41; 41
+26,Toadgre; Toadgre; Toadgre; Toadgre,18; 18; 18; 18
+27,Tiny Mage; Tiny Mage; Tiny Mage; Tiny Mage,8; 8; 8; 8
+28,Goblin; Goblin; Goblin; Goblin; Goblin; Goblin; Goblin; Goblin,0; 0; 0; 0; 0; 0; 0; 0
+29,Goblin; Goblin; Sword Rat; Sword Rat; Tiny Mage; Tiny Mage,0; 0; 7; 7; 8; 8
+30,Sand Worm; Hundlegs,12; 11
+31,Sand Worm; Sand Worm,12; 12
+32,Goblin; Goblin; Goblin; Domovoi,0; 0; 0; 27
+33,Adamantoise; Goblin; Goblin,26; 0; 0
+34,Yellow Jelly; Yellow Jelly; Yellow Jelly; Yellow Jelly,20; 20; 20; 20
+35,Basilisk; Goblin; Goblin; Goblin,1; 0; 0; 0
+36,Adamantoise; Adamantoise,26; 26
+37,Leshy; Adamantoise; Basilisk,22; 26; 1
+38,Basilisk; Adamantoise,1; 26
+39,Leshy; Leshy,22; 22
+40,Skeleton; Skeleton; Skeleton; Skeleton,35; 35; 35; 35
+41,Spirit; Spirit,34; 34
+42,Gargoyle; Cockatrice; Cockatrice,37; 36; 36
+43,Bomb; Bomb; Bomb,85; 85; 85
+44,Cockatrice; Cockatrice; Cockatrice,36; 36; 36
+45,Gargoyle; Gargoyle,37; 37
+46,Gray Bomb; Gray Bomb; Bomb; Bomb,86; 86; 85; 85
+47,Spirit; Spirit; Skeleton; Skeleton,34; 34; 35; 35
+48,Gray Bomb; Bomb; Bomb; Gray Bomb,86; 85; 85; 86
+49,Bloodbones; Skeleton; Skeleton; Skeleton,47; 35; 35; 35
+50,Gray Bomb; Gray Bomb; Bomb; Bomb; Bomb; Bomb,86; 86; 85; 85; 85; 85
+51,Spirit; Spirit; Spirit; Skeleton; Skeleton; Bloodbones,34; 34; 34; 35; 35; 47
+52,Domovoi; Domovoi; Domovoi; Gatlinger,27; 27; 27; 31
+53,Domovoi; Domovoi; Domovoi; Gatlinger; Gatlinger; Gatlinger,27; 27; 27; 31; 31; 31
+54,Domovoi; Domovoi; Domovoi; Domovoi; Goblin; Goblin,27; 27; 27; 27; 0; 0
+55,Sword Rat; Sword Rat; Sword Rat; Gatlinger; Gatlinger; Gatlinger,7; 7; 7; 31; 31; 31
+56,Zu,40
+57,Zu; Cockatrice; Cockatrice; Cockatrice,40; 36; 36; 36
+58,Gatlinger; Gatlinger; Sword Rat; Sword Rat,31; 31; 7; 7
+59,Domovoi; Domovoi; Domovoi; Goblin; Goblin; Goblin,27; 27; 27; 0; 0; 0
+60,Spirit; Spirit; Spirit; Soul,34; 34; 34; 46
+61,Soul; Soul; Bloodbones; Bloodbones,46; 46; 47; 47
+62,Skeleton; Skeleton; Skeleton; Bloodbones; Bloodbones,35; 35; 35; 47; 47
+63,Lilith; Bloodbones; Bloodbones,93; 47; 47
+64,Ghoul; Bloodbones; Bloodbones; Skeleton; Skeleton,48; 47; 47; 35; 35
+65,Spirit; Spirit; Soul; Soul; Bloodbones; Bloodbones,34; 34; 46; 46; 47; 47
+66,Zombie; Zombie; Ghoul; Ghoul,15; 15; 48; 48
+67,Ghoul; Ghoul; Soul; Soul,48; 48; 46; 46
+68,Revenant; Ghoul; Ghoul; Ghoul,50; 48; 48; 48
+69,Zombie; Zombie; Zombie; Ghoul; Ghoul; Revenant; Revenant,15; 15; 15; 48; 48; 50; 50
+70,Lilith,93
+71,Soul; Soul; Ghoul; Ghoul; Revenant; Revenant,46; 46; 48; 48; 50; 50
+72,Soul; Soul; Soul; Ghoul; Revenant,46; 46; 46; 48; 50
+73,Lilith; Lilith,93; 93
+74,Splasher; Splasher; Death Shell; Vile Shell ,43; 43; 73; 14
+75,Killer Fish; Killer Fish; Killer Fish; Splasher; Splasher; Splasher,16; 16; 16; 43; 43; 43
+76,Gigas Gator; Splasher; Splasher,55; 43; 43
+77,Death Shell; Death Shell; Death Shell; Alligator; Gigas Gator,73; 73; 73; 42; 55
+78,Splasher; Splasher; Electrofish; Electrofish,43; 43; 54; 54
+79,Gigas Gator; Electrofish; Electrofish; Electrofish,55; 54; 54; 54
+80,Flood Worm; Splasher; Splasher; Splasher,57; 43; 43; 43
+81,Hydra; Hydra,56; 56
+82,Gigas Gator; Gigas Gator,55; 55
+83,Flood Worm; Electrofish; Electrofish; Electrofish,57; 54; 54; 54
+84,Flood Worm; Hydra; Gigas Gator,57; 56; 55
+85,Baron Guard; Baron Guard,58; 58
+86,Baron Guard; Hydra; Hydra,58; 56; 56
+87,Flood Worm; Flood Worm,57; 57
+88,Hell Needle; Hell Needle; Hell Needle; Treant; Treant,60; 60; 60; 6; 6
+89,Cait Sith; Hell Needle; Hell Needle; Hell Needle,66; 60; 60; 60
+90,Death Flower; Treant; Treant,33; 6; 6
+91,Twin Snake; Hell Needle; Hell Needle,61; 60; 60
+92,Ogre; Cait Sith; Cait Sith,65; 66; 66
+93,Ogre; Ogre,65; 65
+94,Cave Bat; Cave Bat; Cave Bat,5; 5; 5
+95,Cait Sith; Cait Sith,66; 66
+96,Mind Flayer; Mind Flayer,63; 63
+97,Cave Naga; Ogre,52; 65
+98,Cave Naga; Twin Snake; Twin Snake,52; 61; 61
+99,Ogre; Ogre; Ogre,65; 65; 65
+100,Draculady; Cave Bat; Cave Bat; Cave Bat,51; 5; 5; 5
+101,Mind Flayer; Cait Sith; Ogre,63; 66; 65
+102,Cait Sith; Cait Sith; Ogre; Ogre,66; 66; 65; 65
+103,Cave Naga; Cave Naga; Twin Snake; Twin Snake,52; 52; 61; 61
+104,Draculady; Draculady; Cave Bat; Cave Bat; Cave Bat,51; 51; 5; 5; 5
+105,Cait Sith; Cait Sith; Ogre; Cave Naga,66; 66; 65; 52
+106,Draculady; Cave Bat; Cave Bat; Cave Bat; Cave Bat; Cave Bat; Cave Bat,51; 5; 5; 5; 5; 5; 5
+107,Puppeteer; Puppet ; Puppet ; Puppet ,70; 71; 71; 71
+108,Puppeteer; Puppet ; Puppet ; Puppet ; Puppet ,70; 71; 71; 71; 71
+109,Centaur Knight; Cold Beast; Cold Beast,68; 120; 120
+110,Centaur Knight; Centaur Knight; Cold Beast; Cold Beast,68; 68; 120; 120
+111,Centaur Knight; Centaur Knight; Centaur Knight,68; 68; 68
+112,Centaur Knight; Gremlin; Gremlin,68; 112; 112
+113,Purple Bavarois; Purple Bavarois; Purple Bavarois; Purple Bavarois,28; 28; 28; 28
+114,Ice Lizard; Purple Bavarois; Purple Bavarois; Purple Bavarois,117; 28; 28; 28
+115,Red Mousse; Purple Bavarois; Purple Bavarois; Yellow Jelly,19; 28; 28; 20
+116,Gremlin; Gremlin; Ice Lizard; Ice Lizard,112; 112; 117; 117
+117,Hell Turtle; Hell Turtle; Ice Lizard; Ice Lizard,88; 88; 117; 117
+118,Black Knight; Black Knight,67; 67
+119,Black Knight; Ice Lizard; Ice Lizard,67; 117; 117
+120,Black Knight; Black Knight; Ice Lizard; Ice Lizard,67; 67; 117; 117
+121,Black Knight; Cold Beast; Cold Beast,67; 120; 120
+122,Soldieress; Soldieress; Black Knight; Black Knight,77; 77; 67; 67
+123,Soldieress; Soldieress; Soldieress,77; 77; 77
+124,Sorceress; Soldieress; Black Knight,122; 77; 67
+125,Soldieress; Ice Lizard; Cold Beast,77; 117; 120
+126,Sorceress; Soldieress; Centaur Knight,122; 77; 68
+127,Sorceress; Cold Beast; Cold Beast; Soldieress,122; 120; 120; 77
+128,Sorceress; Black Knight; Black Knight; Soldieress,122; 67; 67; 77
+129,Sorceress; Soldieress; Soldieress,122; 77; 77
+130,Goblin,0
+131,Goblin,0
+132,Goblin,0
+133,Goblin,0
+134,Goblin,0
+135,Goblin,0
+136,Roc; Roc Baby; Roc Baby,97; 38; 38
+137,Roc; Roc Baby; Roc Baby; Roc Baby,97; 38; 38; 38
+138,Mors; Mors; Mors; Mors,96; 96; 96; 96
+139,Mors; Mors; Mors,96; 96; 96
+140,Bloody Bat; Bloody Bat; Bloody Bat,101; 101; 101
+141,Bloody Bat; Bloody Bat; Bloody Bat; Bloody Bat,101; 101; 101; 101
+142,Bloody Bat; Bloody Bat; Bloody Bat; Cave Bat; Cave Bat; Cave Bat,101; 101; 101; 5; 5; 5
+143,Ironback; Ironback,89; 89
+144,Ironback; Armadillo; Black Lizard,89; 76; 25
+145,Ironback; Ironback; Black Lizard; Black Lizard,89; 89; 25; 25
+146,Skuldier; Skuldier; Skuldier,49; 49; 49
+147,Skuldier; Skuldier; Skuldier; Skuldier,49; 49; 49; 49
+148,Bloodbones; Bloodbones; Bloodbones; Skuldier; Skuldier,47; 47; 47; 49; 49
+149,Steel Golem,147
+150,Skuldier; Skuldier; Steel Golem,49; 49; 147
+151,Steel Golem; Skuldier; Skuldier; Bloodbones; Bloodbones,147; 49; 49; 47; 47
+152,Mad Ogre; Mad Ogre,99; 99
+153,Mad Ogre; Mad Ogre; Mad Ogre,99; 99; 99
+154,Mad Ogre; Mad Ogre; Mad Ogre; Mad Ogre,99; 99; 99; 99
+155,Coeurl; Coeurl,109; 109
+156,Coeurl; Coeurl; Coeurl,109; 109; 109
+157,Lamia; Coeurl; Mad Ogre,59; 109; 99
+158,Mad Ogre; Coeurl; Coeurl,99; 109; 109
+159,Mad Ogre; Mad Ogre; Coeurl; Coeurl,99; 99; 109; 109
+160,Lamia,59
+161,Lamia; Lamia,59; 59
+162,Lamia; Lamia; Lamia,59; 59; 59
+163,Lamia; Mad Ogre,59; 99
+164,Coeurl; Coeurl; Lamia,109; 109; 59
+165,Coeurl; Coeurl; Lamia; Lamia,109; 109; 59; 59
+166,Balloon; Balloon; Balloon,105; 105; 105
+167,Balloon; Balloon; Balloon; Balloon,105; 105; 105; 105
+168,Mad Ogre; Coeurl; Balloon; Balloon,99; 109; 105; 105
+169,Grudger; Mad Ogre; Balloon; Balloon,62; 99; 105; 105
+170,Grudger; Grudger,62; 62
+171,Grudger; Grudger; Grudger,62; 62; 62
+172,Balloon; Balloon; Balloon; Grudger,105; 105; 105; 62
+173,Grudger; Grudger; Lamia,62; 62; 59
+174,Ghost Knight; Ghost Knight; Ghost Knight,78; 78; 78
+175,Coeurl; Ghost Knight; Mad Ogre,109; 78; 99
+176,Ghost Knight; Coeurl; Balloon; Balloon; Balloon,78; 109; 105; 105; 105
+177,Mad Ogre; Ghost Knight; Coeurl,99; 78; 109
+178,Green Dragon,133
+179,Sorcerer; Ghost Knight; Ghost Knight; Mad Ogre,98; 78; 78; 99
+180,Sorcerer; Ghost Knight; Ghost Knight; Coeurl,98; 78; 78; 109
+181,Sorcerer; Ghost Knight; Ghost Knight; Ghost Knight,98; 78; 78; 78
+182,Sorcerer; Ghost Knight; Ghost Knight; Green Dragon,98; 78; 78; 133
+183,Goblin,0
+184,Searcher; Mech Soldier,150; 136
+185,Searcher; Mech Soldier; Mech Soldier; Mech Soldier,150; 136; 136; 136
+186,Mech Soldier; Mech Soldier; Beamer,136; 136; 104
+187,Mech Soldier; Mech Soldier; Beamer; Beamer,136; 136; 104; 104
+188,Searcher; Mech Soldier; Mech Soldier; Centaurion,150; 136; 136; 145
+189,Centaurion; Mech Soldier; Mech Soldier,145; 136; 136
+190,Giant Soldier,137
+191,Giant Soldier,137
+192,Centaurion; Beamer; Beamer,145; 104; 104
+193,Centaurion; Beamer; Mech Soldier,145; 104; 136
+194,Searcher; Giant Soldier,150; 137
+195,Giant Soldier; Centaurion,137; 145
+196,Searcher; Beamer; Beamer; Centaurion,150; 104; 104; 145
+197,Mech Soldier; Mech Soldier; Beamer; Beamer; Beamer,136; 136; 104; 104; 104
+198,Centaurion; Centaurion,145; 145
+199,Mech Dragon,110
+200,Searcher; Beamer; Beamer; Mech Dragon,150; 104; 104; 110
+201,Beamer; Mech Soldier; Giant Soldier,104; 136; 137
+202,Giant Soldier; Centaurion; Beamer,137; 145; 104
+203,Goblin,0
+204,Mech Soldier; Mech Soldier; Mech Soldier; Beamer; Beamer,136; 136; 136; 104; 104
+205,Beamer; Mech Soldier; Mech Soldier; Centaurion,104; 136; 136; 145
+206,Giant Soldier; Giant Soldier,137; 137
+207,Goblin,0
+208,Goblin; Goblin; Goblin; Goblin; Goblin; Goblin,0; 0; 0; 0; 0; 0
+209,Sword Rat; Sword Rat; Sword Rat; Sword Rat; Sword Rat; Sword Rat,7; 7; 7; 7; 7; 7
+210,Fiery Hound; Fiery Hound; Black Lizard; Black Lizard,90; 90; 25; 25
+211,Centaurion; Mech Soldier; Mech Soldier,145; 136; 136
+212,Centaurion; Eukaryote; Eukaryote,145; 143; 143
+213,Centaurion; Centaurion,145; 145
+214,Wicked Mask,144
+215,Goblin,0
+216,Goblin,0
+217,Goblin,0
+218,Goblin,0
+219,Goblin,0
+220,Elemental Lord; Elemental Lord,193; 194
+221,CPU; Attack Node; Defense Node,197; 213; 198
+222,Mist Dragon,161
+223,Octomammoth,162
+224,Antlion,163
+225,Mom Bomb; Bomb; Bomb; Bomb; Gray Bomb; Gray Bomb; Gray Bomb,164; 85; 85; 85; 86; 86; 86
+226,Scarmiglione; Skullnant; Skullnant; Skullnant; Skullnant,165; 211; 211; 211; 211
+227,Scarmiglione,166
+228,Baigan; Right Arm; Left Arm,167; 168; 169
+229,Cagnazzo,170
+230,Dark Elf,171
+231,Dark Elf; Dark Dragon,172; 195
+232,Sandy; Cindy; Mindy,173; 174; 175
+233,Goblin,0
+234,Barbariccia,177
+235,Floating Eyeball; Floating Eyeball; Floating Eyeball,208; 208; 208
+236,Girl; Titan,206; 207
+237,General; Baron Soldier; Baron Soldier; Baron Soldier,30; 29; 29; 29
+238,Bard,203
+239,Sahagin,196
+240,Domovoi; Domovoi; Domovoi,27; 27; 27
+241,Dragoon,202
+242,Monk,204
+243,Golbez,176
+244,,
+245,Zu,209
+246,Dark Knight,205
+247,Captain; Baron Warrior; Baron Warrior,45; 44; 44
+248,Leshy; Domovoi; Sahagin,22; 27; 21
+249,Gargoyle,37
+250,Baron Guard; Baron Guard,58; 58
+251,Odin,188
+252,Dark Elf,171
+253,Rubicante,187
+254,King of Eblan; Queen of Eblan,185; 186
+255,Rubicante,187
+256,Goblin Captain; Goblin Captain; Goblin Captain,24; 24; 24
+257,Armadillo; Armadillo,76; 76
+258,Goblin Captain; Goblin Captain; Goblin Captain; Armadillo; Black Lizard,24; 24; 24; 76; 25
+259,Armadillo; Magma Tortoise; Magma Tortoise,76; 82; 82
+260,Goblin Captain; Goblin Captain; Goblin Captain; Goblin Captain,24; 24; 24; 24
+261,Magma Tortoise; Goblin Captain; Goblin Captain,82; 24; 24
+262,Magma Tortoise; Magma Tortoise; Armadillo; Black Lizard,82; 82; 76; 25
+263,Black Lizard; Black Lizard; Black Lizard,25; 25; 25
+264,Puppeteer; Evil Doll; Evil Doll; Evil Doll,70; 100; 100; 100
+265,Puppeteer; Evil Doll; Evil Doll; Evil Doll; Evil Doll,70; 100; 100; 100; 100
+266,Fiery Hound; Fiery Hound,90; 90
+267,Fiery Hound; Fiery Hound; Fiery Hound,90; 90; 90
+268,Fiery Hound; Fiery Hound; Fiery Hound; Fiery Hound,90; 90; 90; 90
+269,Fiery Knight; Fiery Hound; Fiery Hound,103; 90; 90
+270,Fiery Knight; Fiery Knight; Fiery Hound; Fiery Hound,103; 103; 90; 90
+271,Black Lizard; Black Lizard,25; 25
+272,Black Lizard; Black Lizard; Black Lizard,25; 25; 25
+273,Black Lizard,25
+274,Magma Tortoise; Magma Tortoise; Black Lizard,82; 82; 25
+275,Magma Tortoise; Magma Tortoise; Black Lizard; Black Lizard,82; 82; 25; 25
+276,White Mousse; White Mousse; White Mousse; White Mousse,129; 129; 129; 129
+277,White Mousse; White Mousse; White Mousse; White Mousse; White Mousse; White Mousse,129; 129; 129; 129; 129; 129
+278,Chimera; White Mousse; White Mousse; White Mousse,87; 129; 129; 129
+279,Chimera,87
+280,Chimera; Chimera,87; 87
+281,Chimera; Fiery Knight,87; 103
+282,Chimera; Fiery Knight; Fiery Knight,87; 103; 103
+283,Chimera; Fiery Hound; Fiery Hound,87; 90; 90
+284,Stone Golem; Medusa,92; 80
+285,Medusa; Medusa,80; 80
+286,Stone Golem; Stone Golem,92; 92
+287,Security Eye; Chimera,135; 87
+288,Security Eye; Stone Golem,135; 92
+289,Security Eye; Naga,135; 64
+290,Security Eye; Fiery Hound,135; 90
+291,Naga; Naga,64; 64
+292,Medusa; Naga,80; 64
+293,Stone Golem,92
+294,Goblin,0
+295,Goblin,0
+296,Lamia; Lamia Matriarch,59; 94
+297,Lamia Matriarch; Lamia; Lamia; Lamia,94; 59; 59; 59
+298,Lamia Matriarch; Lamia; Coeurl; Coeurl,94; 59; 109; 109
+299,Lamia; Lamia; Lamia; Lamia Matriarch,59; 59; 59; 94
+300,Mythril Golem,132
+301,Mythril Golem; Mythril Golem,132; 132
+302,Mythril Golem; Ghost Knight; Ghost Knight,132; 78; 78
+303,Green Dragon,133
+304,Ghost Knight; Coeurl; Lamia Matriarch,78; 109; 94
+305,Mythril Golem; Coeurl; Coeurl,132; 109; 109
+306,Sorcerer; Coeurl; Coeurl; Lamia Matriarch,98; 109; 109; 94
+307,Sorcerer; Coeurl; Coeurl; Mythril Golem,98; 109; 109; 132
+308,Sorcerer; Coeurl; Coeurl; Lamia Matriarch,98; 109; 109; 94
+309,Grudger; Grudger; Ghost Knight; Ghost Knight,62; 62; 78; 78
+310,Grudger; Ghost Knight; Ghost Knight,62; 78; 78
+311,Grudger; Coeurl; Coeurl; Ghost Knight,62; 109; 109; 78
+312,Undergrounder,113
+313,Blood Flower; Undergrounder; Undergrounder,17; 113; 113
+314,Blood Flower; Blood Flower,17; 17
+315,Chrysalis; Chrysalis; Chrysalis; Chrysalis,23; 23; 23; 23
+316,Hell Flapper; Hell Flapper,118; 118
+317,Hell Flapper; Hell Flapper; Chrysalis; Chrysalis,118; 118; 23; 23
+318,Blood Flower; Hell Flapper; Hell Flapper,17; 118; 118
+319,Blood Flower; Hell Flapper; Hell Flapper; Chrysalis; Chrysalis,17; 118; 118; 23; 23
+320,Bog Witch; Tiny Toad; Tiny Toad; Tiny Toad,124; 95; 95; 95
+321,Bog Witch; Tiny Toad; Tiny Toad; Tiny Toad; Tiny Toad; Tiny Toad; Tiny Toad,124; 95; 95; 95; 95; 95; 95
+322,Malboro; Malboro,139; 139
+323,Malboro; Malboro; Malboro,139; 139; 139
+324,Malboro; Evil Dreamer; Evil Dreamer,139; 84; 84
+325,Evil Dreamer; Evil Dreamer; Evil Dreamer,84; 84; 84
+326,Evil Dreamer; Evil Dreamer; Evil Dreamer; Evil Dreamer,84; 84; 84; 84
+327,Malboro; Evil Dreamer; Mammon,139; 84; 125
+328,Evil Dreamer; Evil Dreamer; Evil Dreamer; Mammon; Mammon,84; 84; 84; 125; 125
+329,Mammon; Mammon; Malboro; Evil Dreamer,125; 125; 139; 84
+330,Undergrounder; Malboro; Malboro,113; 139; 139
+331,Mammon; Mammon; Malboro; Malboro,125; 125; 139; 139
+332,Bloody Eye; Bloody Eye,115; 115
+333,Bloody Eye; Bloody Eye; Bloody Eye,115; 115; 115
+334,Belphegor; Bloody Eye,39; 115
+335,Belphegor,39
+336,Belphegor; Belphegor,39; 39
+337,Warrior; Warrior; Mini Satana; Mini Satana,75; 75; 142; 142
+338,Warrior; Warrior; Mini Satana; Mini Satana; Mini Satana; Mini Satana,75; 75; 142; 142; 142; 142
+339,Summoner; Goblin,121; 0
+340,Summoner; Hell Flapper,121; 118
+341,Summoner; Arachne,121; 102
+342,Summoner; King Naga,121; 79
+343,Summoner; Thunder Dragon,121; 157
+344,Arachne,102
+345,Arachne; Arachne,102; 102
+346,Thunder Dragon,157
+347,Thunder Dragon; Thunder Dragon,157; 157
+348,Trap Door; Chimera Brain,123; 126
+349,Trap Door; Chimera Brain,123; 126
+350,Trap Door; Yellow Dragon,123; 141
+351,Trap Door; Yellow Dragon,123; 141
+352,Evil Bat; Evil Bat; Evil Bat; Evil Bat,119; 119; 119; 119
+353,Evil Bat; Evil Bat; Evil Bat,119; 119; 119
+354,Miss Vamp; Evil Bat; Evil Bat; Evil Bat,69; 119; 119; 119
+355,Miss Vamp; Evil Bat; Evil Bat; Evil Bat; Evil Bat; Evil Bat; Evil Bat,69; 119; 119; 119; 119; 119; 119
+356,Miss Vamp; Miss Vamp; Evil Bat; Evil Bat; Evil Bat,69; 69; 119; 119; 119
+357,Yellow Dragon,141
+358,Screamer; Screamer,74; 74
+359,Chimera Brain; Screamer,126; 74
+360,King Naga; King Naga,79; 79
+361,Screamer; King Naga,74; 79
+362,King Naga; Screamer; Screamer,79; 74; 74
+363,Chimera Brain,126
+364,Chimera Brain; Chimera Brain,126; 126
+365,Chimera Brain; King Naga; King Naga,126; 79; 79
+366,King Naga; King Naga,79; 79
+367,Yellow Dragon; King Naga,141; 79
+368,Lunar Virus; Lunar Virus; Black Flan; Black Flan,127; 127; 130; 130
+369,Eukaryote; Dark Grenade; Dark Grenade,143; 106; 106
+370,Eukaryote; Eukaryote; Lunar Virus; Lunar Virus; Dark Grenade,143; 143; 127; 127; 106
+371,Prokaryote; Eukaryote; Eukaryote,153; 143; 143
+372,Prokaryote; Black Flan; Black Flan,153; 130; 130
+373,Eukaryote; Prokaryote; Prokaryote,143; 153; 153
+374,Abyss Worm; Prokaryote; Eukaryote,114; 153; 143
+375,Abyss Worm; Abyss Worm,114; 114
+376,Hiroyuki Ito,217
+377,Katsuhisa Higuchi,215
+378,Kazuhiko Aoki,219
+379,Akihiko Matsui,218
+380,Kiyoshi Yoshii,221
+381,Hiromi Nakada,220
+382,Tetsuya Takahashi,222
+383,Goblin,0
+384,Dark Sage,151
+385,Dark Sage; Selene Guardian,151; 138
+386,Dark Sage; Selene Guardian; Selene Guardian,151; 138; 138
+387,Giant Warrior,146
+388,Dark Sage; Selene Guardian; Giant Warrior,151; 138; 146
+389,Giant Warrior; Giant Warrior,146; 146
+390,Dark Sage; Dark Sage; Giant Warrior,151; 151; 146
+391,Bone Dragon,53
+392,Silver Dragon,140
+393,Bone Dragon; Dark Sage,53; 151
+394,Gold Dragon; Gold Dragon,156; 156
+395,Dark Sage; Dark Sage; Dark Sage,151; 151; 151
+396,Blue Dragon,155
+397,Ahriman,148
+398,Blue Dragon; Blue Dragon,155; 155
+399,Silver Dragon; Giant Warrior,140; 146
+400,Ahriman; Ahriman,148; 148
+401,Dinozombie,81
+402,Gold Dragon,156
+403,Gold Dragon; Silver Dragon,156; 140
+404,Li'l Murderer,32
+405,Li'l Murderer,32
+406,Flan Princess; Flan Princess; Flan Princess; Flan Princess; Flan Princess,134; 134; 134; 134; 134
+407,Wicked Mask,144
+408,Behemoth,160
+409,Red Dragon,159
+410,Red Dragon; Red Dragon,159; 159
+411,Red Dragon; Behemoth,159; 160
+412,Wicked Mask,144
+413,Behemoth; Behemoth,160; 160
+414,Wicked Mask; Wicked Mask,144; 144
+415,Red Dragon; Red Dragon; Red Dragon,159; 159; 159
+416,Hiromi Nakada,220
+417,Zemus's Breath,128
+418,Zemus's Mind,131
+419,Behemoth,160
+420,Goblin,0
+421,Goblin,0
+422,Goblin,0
+423,Calco; Calco; Calco; Brina; Brina; Brina; Calcobrena,178; 178; 178; 210; 210; 210; 179
+424,,
+425,Doctor; Barnabas; Barnabas-Z,182; 183; 212
+426,King of Eblan; Queen of Eblan,185; 186
+427,Rubicante,187
+428,Odin,188
+429,Leviathan,189
+430,Bahamut,190
+431,Demon Wall,191
+432,Asura,192
+433,,
+434,CPU; Defense Node; Attack Node,197; 198; 213
+435,Zemus,199
+436,Zeromus,216
+437,Dr. Lugae,184
+438,Golbez; Shadow Dragon,180; 181
+439,Zeromus; Zeromus,200; 201
+440,Goblin,0
+441,Hiroyuki Ito,217
+442,Akihiko Matsui,218
+443,Black Flan; Black Flan; Black Flan; Black Flan,130; 130; 130; 130
+444,Black Flan; Black Flan; Dark Grenade; Dark Grenade,130; 130; 106; 106
+445,Balloon; Balloon; Dark Grenade; Dark Grenade,105; 105; 106; 106
+446,Purple Bavarois; White Mousse; Black Flan,28; 129; 130
+447,Abyss Worm; Dark Grenade; Dark Grenade; Dark Grenade,114; 106; 106; 106
+448,Steel Golem; Skuldier; Skuldier; Skuldier; Skuldier,147; 49; 49; 49; 49
+449,Coeurl; Coeurl; Lamia,109; 109; 59
+450,Mad Ogre; Mad Ogre; Mad Ogre,99; 99; 99
+451,Fiery Hound,90
+452,Mad Ogre; Mad Ogre; Mad Ogre; Mad Ogre,99; 99; 99; 99
+453,Green Dragon,133
+454,Steel Golem; Steel Golem,147; 147
+455,Last Arm,108
+456,Goblin,0
+457,Goblin,0
+458,Goblin,0
+459,Goblin,0
+460,Goblin,0
+461,Goblin,0
+462,Goblin,0
+463,Goblin,0
+464,Goblin,0
+465,Goblin,0
+466,Goblin,0
+467,Goblin,0
+468,Goblin,0
+469,Goblin,0
+470,Goblin,0
+471,Goblin,0
+472,Blood Flower; Gloomwing; Gloomwing; Crawler; Crawler,17; 72; 72; 116; 116
+473,Medusa; Gorgon; Stone Golem,80; 91; 92
+474,Tarantula; Coeurl; Coeurl,111; 109; 109
+475,Black Lizard,25
+476,Lamia,59
+477,King Naga,79
+478,Green Dragon,133
+479,Yellow Dragon,141
+480,Security Eye; Chimera,135; 87
+481,Security Eye; Stone Golem,135; 92
+482,Security Eye; Naga,135; 64
+483,Security Eye; Fiery Hound,135; 90
+484,Warrior; Warrior; Warrior; Warrior; Warrior,75; 75; 75; 75; 75
+485,Tiny Toad; Tiny Toad; Tiny Toad; Tiny Toad; Tiny Toad; Tiny Toad; Bog Witch,95; 95; 95; 95; 95; 95; 124
+486,Evil Dreamer; Evil Dreamer; Evil Dreamer; Evil Dreamer; Evil Dreamer; Evil Dreamer,84; 84; 84; 84; 84; 84
+487,Mammon; Mammon; Malboro; Malboro,125; 125; 139; 139
+488,Malboro; Malboro; Malboro; Malboro,139; 139; 139; 139
+489,Undergrounder; Undergrounder,113; 113
+490,Prokaryote; Prokaryote; Eukaryote; Eukaryote,153; 153; 143; 143
+491,Giant Warrior; Giant Warrior,146; 146
+492,Dark Sage; Dark Sage; Selene Guardian; Selene Guardian,151; 151; 138; 138
+493,Dark Sage; Selene Guardian; Selene Guardian; Selene Guardian,151; 138; 138; 138
+494,Red Dragon; Blue Dragon,159; 155
+495,Blue Dragon; Blue Dragon,155; 155
+496,Behemoth,160
+497,Red Dragon; Red Dragon,159; 159
+498,Dinozombie; Dark Sage,81; 151
+499,Behemoth,160
+500,Behemoth,160
+501,Goblin,0
+502,Goblin,0
+503,Goblin,0
+504,Goblin,0
+505,Goblin,0
+506,Ogopogo,154
+507,White Dragon,158
+508,Dark Bahamut,152
+509,Lunasaur; Lunasaur,149; 149
+510,Plague,107
+511,Goblin,0
+512,Soldier Monk; Soldier Monk; Soldier Monk; Soldier Monk; Soldier Monk; Soldier Monk; Soldier Monk; Soldier Monk,274; 274; 274; 274; 274; 274; 274; 274
+513,Lunar Titan,265
+514,Lunar Shiva,269
+515,Goblin Prince; Goblin Prince,257; 257
+516,Giant Warrior; Giant Soldier,146; 137
+517,Goblin Prince; Black Flan; Black Flan; Black Flan,257; 130; 130; 130
+518,Wicked Mask; Gold Dragon,144; 156
+519,Red Dragon; Mech Dragon,159; 110
+520,Goblin Prince; Goblin Prince; Behemoth,257; 257; 160
+521,Goblin Prince; Red Dragon,257; 159
+522,Goblin Prince; Goblin Prince; Great Malboro,257; 257; 229
+523,Echidna,238
+524,Goblin Prince; Echidna,257; 238
+525,Wicked Mask; Behemoth,144; 160
+526,Great Malboro; Great Malboro,229; 229
+527,Behemoth; Echidna,160; 238
+528,Lamia Queen,239
+529,Goblin Prince; Goblin Prince; Goblin Prince; Domovoi; Domovoi; Domovoi,257; 257; 257; 27; 27; 27
+530,Yellow Jelly; Yellow Jelly; Yellow Jelly; Goblin Prince; Goblin Prince; Goblin Prince,20; 20; 20; 257; 257; 257
+531,Behemoth; Basilisk,160; 1
+532,Adamantoise; Leshy; Echidna,26; 22; 238
+533,Echidna; Leshy; Leshy,238; 22; 22
+534,Goblin Prince; Lamia Queen; Leshy,257; 239; 22
+535,Goblin Prince; Goblin Prince; Behemoth,257; 257; 160
+536,Lamia Queen; Goblin Prince; Goblin Prince,239; 257; 257
+537,Mech Dragon; Echidna,110; 238
+538,Echidna; Mech Soldier; Centaurion,238; 136; 145
+539,Beamer; Searcher; Lamia Queen,104; 150; 239
+540,Beamer; Goblin Prince; Goblin Prince; Goblin Prince; Beamer,104; 257; 257; 257; 104
+541,Giant Soldier; Lamia Queen,137; 239
+542,Giant Soldier; Echidna,137; 238
+543,Lamia Queen; Lamia Queen,239; 239
+544,Echidna; Echidna; Last Arm,238; 238; 108
+545,Lamia Queen; Echidna; Gigantoad,239; 238; 13
+546,Echidna; Zombie; Zombie,238; 15; 15
+547,Echidna; Water Bug; Vile Shell ,238; 41; 14
+548,Lamia Queen; Toadgre,239; 18
+549,Sahagin Prince; Sahagin; Killer Fish,256; 21; 16
+550,Sahagin Prince; Tiny Mage; Tiny Mage; Tiny Mage,256; 8; 8; 8
+551,Alligator; Echidna,42; 238
+552,Sahagin Prince; Sahagin Prince,256; 256
+553,Lunar Virus; Prokaryote; Echidna,127; 153; 238
+554,Behemoth; Black Flan; Black Flan,160; 130; 130
+555,Lamia Queen; Dark Grenade; Dark Grenade; Dark Grenade,239; 106; 106; 106
+556,Behemoth; Crawler,160; 116
+557,Echidna; Abyss Worm,238; 114
+558,Lamia Queen; Tarantula,239; 111
+559,Lamia Queen; Lamia Queen; Lamia Queen,239; 239; 239
+560,King Bomb,243
+561,Lamia Queen; Goblin Prince; Goblin Prince,239; 257; 257
+562,Sahagin Prince; Goblin Prince; Goblin Prince,256; 257; 257
+563,Sahagin Prince; Lamia Queen,256; 239
+564,Lamia Queen; Great Malboro,239; 229
+565,Palace Guard,240
+566,King Bomb; King Bomb,243; 243
+567,Beamer; Beamer; King Bomb,104; 104; 243
+568,Lamia Queen; Lamia Queen; Beamer; Beamer,239; 239; 104; 104
+569,Centaurion; Palace Guard,145; 240
+570,Centaurion; King Bomb,145; 243
+571,Palace Guard; Mech Soldier,240; 136
+572,King Bomb; Mind Flayer,243; 63
+573,Lamia Queen; Draculady,239; 51
+574,King Bomb; Goblin Prince; Cave Naga,243; 257; 52
+575,King Bomb; Goblin Prince; Cave Bat,243; 257; 5
+576,Palace Guard; Ogre,240; 65
+577,King Bomb; Lamia Queen; Lamia Queen,243; 239; 239
+578,Coeurl Regina,250
+579,King Bomb; Gray Bomb; Gray Bomb; Bomb,243; 86; 86; 85
+580,Lamia Queen; Spirit; King Bomb,239; 34; 243
+581,King Bomb; Gargoyle; Skeleton; Skeleton,243; 37; 35; 35
+582,Palace Guard; Bloodbones,240; 47
+583,Palace Guard; Cockatrice; Cockatrice; Goblin Prince,240; 36; 36; 257
+584,Palace Guard; King Bomb,240; 243
+585,Coeurl Regina; Goblin Prince,250; 257
+586,King Bomb; Malboro; Malboro,243; 139; 139
+587,King Bomb; King Bomb; Mammon; Mammon,243; 243; 125; 125
+588,King Bomb; Lamia Queen; Evil Dreamer,243; 239; 84
+589,King Bomb; King Bomb; King Bomb,243; 243; 243
+590,Palace Guard; Lamia Queen,240; 239
+591,Sorceress; Palace Guard; Purple Bavarois; Purple Bavarois,122; 240; 28; 28
+592,King Bomb; King Bomb; Ice Lizard,243; 243; 117
+593,Coeurl Regina; Black Knight,250; 67
+594,Soldieress; Palace Guard; King Bomb,77; 240; 243
+595,Hell Turtle; Cold Beast; Coeurl Regina,88; 120; 250
+596,Coeurl Regina; Coeurl Regina,250; 250
+597,Palace Guard; Bloody Bat; Bloody Bat; Bloody Bat,240; 101; 101; 101
+598,Bloody Bat; Bloody Bat; Bloody Bat; Palace Guard; Palace Guard,101; 101; 101; 240; 240
+599,King Bomb; King Bomb; Skuldier; Skuldier,243; 243; 49; 49
+600,Palace Guard; Palace Guard; Palace Guard,240; 240; 240
+601,Coeurl Regina; Palace Guard; Palace Guard,250; 240; 240
+602,Crystal Dragon,247
+603,Evil Doll; Ironback; Palace Guard,100; 89; 240
+604,Palace Guard; Palace Guard; White Mousse; White Mousse,240; 240; 129; 129
+605,King Bomb; King Bomb; Fiery Hound; Ghost Knight,243; 243; 90; 78
+606,Coeurl Regina; Lamia Matriarch; Lamia,250; 94; 59
+607,Coeurl Regina; Green Dragon,250; 133
+608,Crystal Dragon; Black Lizard,247; 25
+609,Crystal Dragon; Mythril Golem,247; 132
+610,Crystal Dragon; Palace Guard,247; 240
+611,Sahagin Prince; Sahagin Prince; Electrofish; Splasher,256; 256; 54; 43
+612,Hydra; Palace Guard; Palace Guard,56; 240; 240
+613,Flood Worm; Coeurl Regina; Death Shell,57; 250; 73
+614,Magic Dragon,248
+615,Sahagin Prince; Sahagin Prince; Red Mousse; Gigantoad,256; 256; 19; 13
+616,Sahagin Prince; Sahagin Prince; Sahagin Prince; Zombie; Zombie,256; 256; 256; 15; 15
+617,Sahagin Prince; Sahagin Prince; Sahagin Prince; Vile Shell ; Water Bug,256; 256; 256; 14; 41
+618,Crystal Dragon; Coeurl Regina; Toadgre,247; 250; 18
+619,King Bomb; King Bomb; Sahagin Prince; Killer Fish,243; 243; 256; 16
+620,Crystal Dragon; Tiny Mage; Tiny Mage; Tiny Mage,247; 8; 8; 8
+621,Alligator; Magic Dragon,42; 248
+622,Magic Dragon; Coeurl Regina,248; 250
+623,Coeurl Regina; Miss Vamp; Echidna,250; 69; 238
+624,King Bomb; King Bomb; Evil Bat; Evil Bat; Evil Bat,243; 243; 119; 119; 119
+625,Crystal Dragon; Chimera Brain,247; 126
+626,Chaotic Knight,251
+627,Crystal Dragon; Coeurl Regina,247; 250
+628,Magic Dragon; Crystal Dragon,248; 247
+629,Crystal Dragon; Palace Guard,247; 240
+630,Crystal Dragon; Crystal Dragon,247; 247
+631,Magic Dragon; Magic Dragon,248; 248
+632,Stratoavis,258
+633,Golden Flan; Black Flan; Black Flan; Red Mousse; Red Mousse,236; 130; 130; 19; 19
+634,Dust Mousse; White Mousse; White Mousse; Purple Bavarois; Purple Bavarois,237; 129; 129; 28; 28
+635,Golden Flan; Dust Mousse; Yellow Jelly; Yellow Jelly; Yellow Jelly,236; 237; 20; 20; 20
+636,Golden Flan; Dust Mousse; White Mousse; White Mousse; White Mousse,236; 237; 129; 129; 129
+637,Dust Mousse; Dust Mousse; Black Flan; Black Flan; Purple Bavarois; Purple Bavarois,237; 237; 130; 130; 28; 28
+638,Golden Flan; Golden Flan; White Mousse; White Mousse; Red Mousse; Red Mousse,236; 236; 129; 129; 19; 19
+639,Flan Princess; Flan Princess; Flan Princess; Flan Princess; Flan Princess; Flan Princess; Flan Princess; Flan Princess,134; 134; 134; 134; 134; 134; 134; 134
+640,Golden Flan; Golden Flan; Golden Flan; Dust Mousse; Dust Mousse; Dust Mousse,236; 236; 236; 237; 237; 237
+641,Magic Dragon; Palace Guard; Goblin Prince,248; 240; 257
+642,Chaotic Knight; Lamia Queen,251; 239
+643,Stratoavis; Coeurl Regina,258; 250
+644,Magic Dragon; Chaotic Knight,248; 251
+645,Stratoavis; King Bomb,258; 243
+646,Goblin Prince; Goblin Prince; Goblin Prince; Domovoi; Domovoi; Domovoi; Goblin; Goblin,257; 257; 257; 27; 27; 27; 0; 0
+647,Crystal Dragon; Coeurl Regina; Insectus; Insectus,247; 250; 4; 4
+648,Chaotic Knight; Sword Rat; Sword Rat,251; 7; 7
+649,Worst Malboro,249
+650,Magic Dragon; Soul; Soul,248; 46; 46
+651,Magic Dragon; Ghoul; King Bomb,248; 48; 243
+652,Magic Dragon; Revenant; Palace Guard,248; 50; 240
+653,Chaotic Knight; Lilith,251; 93
+654,Magic Dragon; Mech Dragon,248; 110
+655,Stratoavis; Centaurion,258; 145
+656,Chaotic Knight; Searcher,251; 150
+657,Magic Dragon; Beamer; Coeurl Regina,248; 104; 250
+658,Stratoavis; Mech Soldier,258; 136
+659,Stratoavis; Chaotic Knight,258; 251
+660,Giant Soldier; Chaotic Knight,137; 251
+661,Last Arm; Worst Malboro,108; 249
+662,Crystal Dragon; Thunder Dragon,247; 157
+663,Stratoavis; Arachne,258; 102
+664,Warrior; Mini Satana; Mini Satana; Chaotic Knight,75; 142; 142; 251
+665,Magic Dragon; Belphegor,248; 39
+666,Stratoavis; Chaotic Knight,258; 251
+667,Chimerageist,254
+668,Magic Dragon; Gold Dragon; Silver Dragon,248; 156; 140
+669,Chaotic Knight; Dark Sage,251; 151
+670,Stratoavis; Selene Guardian,258; 138
+671,Chimerageist; Red Dragon,254; 159
+672,Stratoavis; Magic Dragon,258; 248
+673,Wicked Mask; Chaotic Knight,144; 251
+674,Chimerageist; Ahriman,254; 148
+675,Chaotic Knight; Chaotic Knight,251; 251
+676,Chimerageist; Chimerageist,254; 254
+677,Catoblepas,253
+678,Iron Giant,252
+679,King Behemoth,255
+680,Proto Phase,259
+681,Chimerageist; Stratoavis,254; 258
+682,Catoblepas; Stratoavis,253; 258
+683,King Bomb; Gray Bomb; Gray Bomb; Bomb,243; 86; 86; 85
+684,Lamia Queen; Spirit; King Bomb,239; 34; 243
+685,King Bomb; Gargoyle; Skeleton; Skeleton,243; 37; 35; 35
+686,Palace Guard; Bloodbones,240; 47
+687,Palace Guard; Cockatrice; Cockatrice; Goblin Prince,240; 36; 36; 257
+688,Chaotic Knight,251
+689,King Behemoth; Sahagin Prince,255; 256
+690,Proto Phase; Goblin Prince,259; 257
+691,Palace Guard,279
+692,Palace Guard; Goblin Prince; Goblin Prince,279; 257; 257
+693,Palace Guard; Lamia Queen,279; 239
+694,Palace Guard; Behemoth,279; 160
+695,Tiny Toad,95
+696,Tiny Mage,8
+697,Gigantoad,13
+698,Puppet ,71
+699,Hell Needle,60
+700,Toadgre,18
+701,Flying Eyes,10
+702,Insectus,4
+703,Mist Eagle,231
+704,Mist Eagle; Mist Eagle,231; 231
+705,Mist Kraken,232
+706,Mist Kraken; Mist Kraken,232; 232
+707,Mist Summoner; Mist Eagle,233; 231
+708,Mist Summoner; Mist Kraken,233; 232
+709,Mist Summoner; Mist Kraken; Mist Eagle,233; 232; 231
+710,Mist Summoner; Mist Kraken; Mist Eagle; Mist Eagle,233; 232; 231; 231
+711,Gilgamesh,241
+712,Proto Phase; Magic Dragon,259; 248
+713,Proto Phase; Coeurl Regina,259; 250
+714,Proto Phase; Chimerageist,259; 254
+715,Great Malboro,229
+716,Golden Toad,230
+717,Goblin Prince,257
+718,Yellow Dragon; Yellow Dragon,141; 141
+719,Storm Dragon,224
+720,Gigas Worm,225
+721,Master Flan; Black Flan; Black Flan; White Mousse; White Mousse,226; 130; 130; 129; 129
+722,T-Rex,227
+723,Death Mech,228
+724,Metamorpha; Behemoth; Blue Dragon; White Dragon; Ahriman,234; 160; 155; 158; 148
+725,Specter,235
+726,Specter,282
+727,Brachioraidos,242
+728,Zeromus EG,260
+729,Lunar Bahamut,261
+730,Lunar Leviathan,262
+731,Lunar Odin,263
+732,Lunar Asura,264
+733,Lunar Dragon,266
+734,Lunar Ifrit,267
+735,Lunar Ramuh,268
+736,Super Monk; Super Monk; Super Monk; Super Monk; Super Monk; Super Monk; Super Monk; Super Monk,275; 275; 275; 275; 275; 275; 275; 275
+737,Drillmaster; Drillmaster; Drillmaster; Drillmaster; Drillmaster; Drillmaster; Drillmaster; Drillmaster,276; 276; 276; 276; 276; 276; 276; 276
+738,Ifrit,270
+739,Shiva,271
+740,Ramuh,273
+741,Titan,272
+742,Grudge Puppet; Grudge Puppet; Grudge Puppet,245; 245; 245
+743,Death Puppet,246
+744,Dark Kain; Lunar Bahamut,280; 261
+745,Bandit,281
+746,Goblin,278
+747,Giant Warrior,146
+748,Platinum Toad,244
+749,Melt Bomb,277
+750,Grudge Puppet; Grudge Puppet; Grudge Puppet; Death Puppet,245; 245; 245; 246

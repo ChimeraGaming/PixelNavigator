@@ -1,0 +1,121 @@
+{
+  "method": "Recompile official upstream JAR/class inputs with the documented D8 toolchain at min API 26, decode with Apktool 3.0.3, compare every class after removing only blank lines, comments, .source and .line directives. Registers, instructions, annotations, field values, method descriptors and other directives remain significant.",
+  "interpretation": "A matched artifact supplies concrete implementation/source correspondence. It does not reconstruct the original dependency lockfile or exclude another release with identical compiled classes. Partial matches are not exact-version identifications.",
+  "artifacts": [
+    {
+      "artifact": "lifecycle-runtime-2.6.2.aar",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-runtime/2.6.2/lifecycle-runtime-2.6.2.aar",
+      "sha256": "4867fd5279742fba8388821930cb2affe06d81a52814e7e41e70392ea0ef887c",
+      "normalized_smali_matches": 11,
+      "classes_compared": 12,
+      "unmatched_classes": [
+        "androidx/lifecycle/LifecycleRegistry.smali"
+      ],
+      "status": "partial normalized smali match; compiler/code differences remain"
+    },
+    {
+      "artifact": "lifecycle-livedata-core-2.6.2.aar",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-livedata-core/2.6.2/lifecycle-livedata-core-2.6.2.aar",
+      "sha256": "2256780a3cff4a1e57fbb3d442557c17dc363ab8af105bcaf5261d8e2d5db949",
+      "normalized_smali_matches": 7,
+      "classes_compared": 7,
+      "unmatched_classes": [],
+      "status": "complete normalized smali match"
+    },
+    {
+      "artifact": "lifecycle-livedata-2.6.2.aar",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-livedata/2.6.2/lifecycle-livedata-2.6.2.aar",
+      "sha256": "67359f609dfc2bf65da1270b23033f856064ec279f058e0a70c715f7c9003031",
+      "normalized_smali_matches": 13,
+      "classes_compared": 13,
+      "unmatched_classes": [],
+      "status": "complete normalized smali match"
+    },
+    {
+      "artifact": "lifecycle-process-2.6.2.aar",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-process/2.6.2/lifecycle-process-2.6.2.aar",
+      "sha256": "0f33b1bd017f965a6afb2e7bf3e3bd343c624061c1986dea8ba2469d04349437",
+      "normalized_smali_matches": 10,
+      "classes_compared": 10,
+      "unmatched_classes": [],
+      "status": "complete normalized smali match"
+    },
+    {
+      "artifact": "lifecycle-viewmodel-savedstate-2.6.2.aar",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel-savedstate/2.6.2/lifecycle-viewmodel-savedstate-2.6.2.aar",
+      "sha256": "7bc7dcbab17636ec076f12afe4d02671265c389457b1b366b37a0e8cb91e2da0",
+      "normalized_smali_matches": 16,
+      "classes_compared": 20,
+      "unmatched_classes": [
+        "androidx/lifecycle/LegacySavedStateHandleController$OnRecreation.smali",
+        "androidx/lifecycle/SavedStateHandle.smali",
+        "androidx/lifecycle/SavedStateHandleController.smali",
+        "androidx/lifecycle/SavedStateViewModelFactoryKt.smali"
+      ],
+      "status": "partial normalized smali match; compiler/code differences remain"
+    },
+    {
+      "artifact": "lifecycle-viewmodel-2.6.2.aar",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel/2.6.2/lifecycle-viewmodel-2.6.2.aar",
+      "sha256": "e4ff4338999e1c6c9c724719f5d4aa7dd61bf6f545d5256a27a9d375df9f2330",
+      "normalized_smali_matches": 30,
+      "classes_compared": 31,
+      "unmatched_classes": [
+        "androidx/lifecycle/ViewModelProvider$AndroidViewModelFactory.smali"
+      ],
+      "status": "partial normalized smali match; compiler/code differences remain"
+    },
+    {
+      "artifact": "core-runtime-2.2.0.aar",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/arch/core/core-runtime/2.2.0/core-runtime-2.2.0.aar",
+      "sha256": "a1be5e0caa2b07623862af6ae21b3ab0718123245184d0e30dea81b53f990a47",
+      "normalized_smali_matches": 4,
+      "classes_compared": 5,
+      "unmatched_classes": [
+        "androidx/arch/core/executor/DefaultTaskExecutor.smali"
+      ],
+      "status": "partial normalized smali match; compiler/code differences remain"
+    },
+    {
+      "artifact": "core-common-2.2.0.jar",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/arch/core/core-common/2.2.0/core-common-2.2.0.jar",
+      "sha256": "65308a06b1c00ee186cb9e19321383f043b993813f1522c47f4a3e3303bdba41",
+      "normalized_smali_matches": 8,
+      "classes_compared": 9,
+      "unmatched_classes": [
+        "androidx/arch/core/internal/SafeIterableMap.smali"
+      ],
+      "status": "partial normalized smali match; compiler/code differences remain"
+    },
+    {
+      "artifact": "lifecycle-common-2.6.2.jar",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-common/2.6.2/lifecycle-common-2.6.2.jar",
+      "sha256": "f34831b6c71cd844e1d35d1be49d5e79447c5ab856346531b1e8676fda7374b1",
+      "normalized_smali_matches": 34,
+      "classes_compared": 36,
+      "unmatched_classes": [
+        "androidx/lifecycle/DispatchQueue.smali",
+        "androidx/lifecycle/Lifecycling.smali"
+      ],
+      "status": "partial normalized smali match; compiler/code differences remain"
+    },
+    {
+      "artifact": "annotations-13.0.jar",
+      "source": "https://repo.maven.apache.org/maven2/org/jetbrains/annotations/13.0/annotations-13.0.jar",
+      "sha256": "ace2a10dc8e2d5fd34925ecac03e4988b2c0f851650c94b8cef49ba1bd111478",
+      "normalized_smali_matches": 32,
+      "classes_compared": 32,
+      "unmatched_classes": [],
+      "status": "complete normalized smali match"
+    },
+    {
+      "artifact": "listenablefuture-1.0.jar",
+      "source": "https://repo.maven.apache.org/maven2/com/google/guava/listenablefuture/1.0/listenablefuture-1.0.jar",
+      "sha256": "e4ad7607e5c0477c6f890ef26a49cb8d1bb4dffb650bab4502afee64644e3069",
+      "normalized_smali_matches": 1,
+      "classes_compared": 1,
+      "unmatched_classes": [],
+      "status": "complete normalized smali match"
+    }
+  ]
+}

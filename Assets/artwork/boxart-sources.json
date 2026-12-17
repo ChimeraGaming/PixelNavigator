@@ -1,0 +1,77 @@
+{
+  "game_breath_of_fire_gba": {
+    "game": "Breath of Fire",
+    "platform": "Game Boy Advance",
+    "region": "North America",
+    "type": "Original box front scan",
+    "sourcePage": "https://gamesdb.launchbox-app.com/games/images/3174-breath-of-fire",
+    "sourceImage": "https://images.launchbox-app.com/690fa41a-53c5-4f72-adee-cb0c9e60bc1c.jpg",
+    "referencePage": "https://gamefaqs.gamespot.com/gba/472722-breath-of-fire/boxes/50849",
+    "resource": "Assets/android-res/drawable-nodpi/game_breath_of_fire_gba.png",
+    "conversion": "JPEG decoded to PNG without resizing or artwork changes"
+  },
+  "game_breath_of_fire_ii_gba": {
+    "game": "Breath of Fire II",
+    "platform": "Game Boy Advance",
+    "type": "Owner-supplied box art",
+    "resource": "Assets/android-res/drawable-nodpi/game_breath_of_fire_ii_gba.png",
+    "conversion": "Original PNG, unchanged"
+  },
+  "game_breath_of_fire_dragon_quarter": {
+    "game": "Breath of Fire: Dragon Quarter",
+    "platform": "PlayStation 2",
+    "region": "North America",
+    "type": "Original box front scan",
+    "sourcePage": "https://gamesdb.launchbox-app.com/games/images/9265-breath-of-fire-dragon-quarter",
+    "sourceImage": "https://images.launchbox-app.com/ce0fde51-3510-4682-85d9-91fd0769d5f7.jpg",
+    "resource": "Assets/android-res/drawable-nodpi/game_breath_of_fire_dragon_quarter.jpg",
+    "conversion": "Original JPEG, unchanged"
+  },
+  "game_pokemon_crystal_awakening": {
+    "game": "Pok\u00e9mon Crystal Awakening",
+    "type": "Owner-supplied box art",
+    "resource": "Assets/android-res/drawable-nodpi/game_pokemon_crystal_awakening.png",
+    "conversion": "Original PNG, unchanged"
+  },
+  "game_breath_of_fire_iv": {
+    "game": "Breath of Fire IV",
+    "type": "Owner-supplied box art",
+    "resource": "Assets/android-res/drawable-nodpi/game_breath_of_fire_iv.png",
+    "conversion": "Original PNG, unchanged"
+  },
+  "game_breath_of_fire_iii": {
+    "game": "Breath of Fire III",
+    "type": "Owner-supplied box art",
+    "resource": "Assets/android-res/drawable-nodpi/game_breath_of_fire_iii.png",
+    "conversion": "Original PNG, unchanged"
+  },
+  "game_zelda_oracle_of_seasons": {
+    "game": "The Legend of Zelda: Oracle of Seasons",
+    "platform": "Game Boy Color",
+    "region": "North America",
+    "type": "Original box front scan",
+    "sourcePage": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Boxarts/",
+    "sourceImage": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20Oracle%20of%20Seasons%20%28USA%2C%20Australia%29.png",
+    "resource": "Assets/android-res/drawable-nodpi/game_zelda_oracle_of_seasons.png",
+    "conversion": "Original PNG, unchanged"
+  },
+  "game_zelda_oracle_of_ages": {
+    "game": "The Legend of Zelda: Oracle of Ages",
+    "platform": "Game Boy Color",
+    "region": "North America",
+    "type": "Original box front scan",
+    "sourcePage": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Boxarts/",
+    "sourceImage": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20Oracle%20of%20Ages%20%28USA%2C%20Australia%29.png",
+    "resource": "Assets/android-res/drawable-nodpi/game_zelda_oracle_of_ages.png",
+    "conversion": "Original PNG, unchanged"
+  },
+  "game_final_fantasy_i_ii_dawn_of_souls_mob22": {
+    "game": "Final Fantasy I & II: Dawn of Souls",
+    "platform": "Game Boy Advance",
+    "type": "Owner-supplied box art",
+    "resource": "Assets/app-assets/shared/gba_box_art/final_fantasy_i_ii_dawn_of_souls_mob22.png",
+    "conversion": "Lossless crop [0,23,447,424] removes only blank white outer bands; no resizing; full cover and GBA spine retained",
+    "sha256": "00f35bfb4d60f27bd3c7a6624a8bd73ef337c767a3596d8d55133f73375a02cc",
+    "original": "Assets/source-art/final_fantasy_i_ii_dawn_of_souls_supplied.png"
+  }
+}

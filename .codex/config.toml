@@ -1,0 +1,25 @@
+approval_policy = "never"
+default_permissions = "deny_repository"
+web_search = "disabled"
+
+[agents]
+enabled = false
+
+[features]
+shell_tool = false
+apps = false
+multi_agent = false
+multi_agent_v2 = false
+skill_mcp_dependency_install = false
+
+[plugins._default]
+enabled = false
+
+[permissions.deny_repository]
+extends = ":read-only"
+
+[permissions.deny_repository.filesystem.":workspace_roots"]
+"." = "deny"
+
+[permissions.deny_repository.network]
+enabled = false

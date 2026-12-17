@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="drawable" name="app_icon">@drawable/app_icon_splash</item>
+    <item type="drawable" name="pixelnavigator_circle_icon">@drawable/app_icon_splash</item>
+    <item type="drawable" name="pixelnavigator_launcher_icon">@drawable/app_icon_splash</item>
+    <item type="drawable" name="game_pokemon_elysium_part_b">@drawable/game_pokemon_elysium_part_a</item>
+</resources>

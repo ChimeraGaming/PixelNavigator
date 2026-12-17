@@ -1,0 +1,909 @@
+{
+  "romSha256": "910f88d3701e6c9f99c0d63660c14c61d8b79b0c17bfd7b35a15185be36430a5",
+  "enemies": [
+    {
+      "id": 0,
+      "name": "Bat",
+      "update": 134927941,
+      "hp": 10,
+      "icon": "sprites/enemy_00.png",
+      "boss": false
+    },
+    {
+      "id": 1,
+      "name": "Zombie",
+      "update": 134719981,
+      "hp": 18,
+      "icon": "sprites/enemy_01.png",
+      "boss": false
+    },
+    {
+      "id": 2,
+      "name": "Skeleton",
+      "update": 135017721,
+      "hp": 20,
+      "icon": "sprites/enemy_02.png",
+      "boss": false
+    },
+    {
+      "id": 3,
+      "name": "Merman",
+      "update": 134679357,
+      "hp": 20,
+      "icon": "sprites/enemy_03.png",
+      "boss": false
+    },
+    {
+      "id": 4,
+      "name": "Axe Armor",
+      "update": 134943685,
+      "hp": 60,
+      "icon": "sprites/enemy_04.png",
+      "boss": false
+    },
+    {
+      "id": 5,
+      "name": "Skull Archer",
+      "update": 134938005,
+      "hp": 42,
+      "icon": "sprites/enemy_05.png",
+      "boss": false
+    },
+    {
+      "id": 6,
+      "name": "Peeping Eye",
+      "update": 134774209,
+      "hp": 38,
+      "icon": "sprites/enemy_06.png",
+      "boss": false
+    },
+    {
+      "id": 7,
+      "name": "Killer Fish",
+      "update": 134674533,
+      "hp": 25,
+      "icon": "sprites/enemy_07.png",
+      "boss": false
+    },
+    {
+      "id": 8,
+      "name": "Bone Pillar",
+      "update": 134954793,
+      "hp": 75,
+      "icon": "sprites/enemy_08.png",
+      "boss": false
+    },
+    {
+      "id": 9,
+      "name": "Blue Crow",
+      "update": 135045029,
+      "hp": 25,
+      "icon": "sprites/enemy_09.png",
+      "boss": false
+    },
+    {
+      "id": 10,
+      "name": "Buer",
+      "update": 135054157,
+      "hp": 20,
+      "icon": "sprites/enemy_0a.png",
+      "boss": false
+    },
+    {
+      "id": 11,
+      "name": "White Dragon",
+      "update": 134702345,
+      "hp": 95,
+      "icon": "sprites/enemy_0b.png",
+      "boss": false
+    },
+    {
+      "id": 12,
+      "name": "Zombie Soldier",
+      "update": 134817529,
+      "hp": 46,
+      "icon": "sprites/enemy_0c.png",
+      "boss": false
+    },
+    {
+      "id": 13,
+      "name": "Skeleton Knight",
+      "update": 134803865,
+      "hp": 48,
+      "icon": "sprites/enemy_0d.png",
+      "boss": false
+    },
+    {
+      "id": 14,
+      "name": "Ghost",
+      "update": 134781689,
+      "hp": 10,
+      "icon": "sprites/enemy_0e.png",
+      "boss": false
+    },
+    {
+      "id": 15,
+      "name": "Siren",
+      "update": 134702321,
+      "hp": 50,
+      "icon": "sprites/enemy_0f.png",
+      "boss": false
+    },
+    {
+      "id": 16,
+      "name": "Tiny Devil",
+      "update": 135025541,
+      "hp": 20,
+      "icon": "sprites/enemy_10.png",
+      "boss": false
+    },
+    {
+      "id": 17,
+      "name": "Durga",
+      "update": 134821629,
+      "hp": 34,
+      "icon": "sprites/enemy_11.png",
+      "boss": false
+    },
+    {
+      "id": 18,
+      "name": "Rock Armor",
+      "update": 134951077,
+      "hp": 72,
+      "icon": "sprites/enemy_12.png",
+      "boss": false
+    },
+    {
+      "id": 19,
+      "name": "Giant Ghost",
+      "update": 134729769,
+      "hp": 75,
+      "icon": "sprites/enemy_13.png",
+      "boss": false
+    },
+    {
+      "id": 20,
+      "name": "Winged Skeleton",
+      "update": 134695185,
+      "hp": 20,
+      "icon": "sprites/enemy_14.png",
+      "boss": false
+    },
+    {
+      "id": 21,
+      "name": "Minotaur",
+      "update": 134942009,
+      "hp": 200,
+      "icon": "sprites/enemy_15.png",
+      "boss": false
+    },
+    {
+      "id": 22,
+      "name": "Student Witch",
+      "update": 134974801,
+      "hp": 80,
+      "icon": "sprites/enemy_16.png",
+      "boss": false
+    },
+    {
+      "id": 23,
+      "name": "Arachne",
+      "update": 134715633,
+      "hp": 100,
+      "icon": "sprites/enemy_17.png",
+      "boss": false
+    },
+    {
+      "id": 24,
+      "name": "Fleaman",
+      "update": 135012125,
+      "hp": 10,
+      "icon": "sprites/enemy_18.png",
+      "boss": false
+    },
+    {
+      "id": 25,
+      "name": "Evil Butcher",
+      "update": 135003925,
+      "hp": 112,
+      "icon": "sprites/enemy_19.png",
+      "boss": false
+    },
+    {
+      "id": 26,
+      "name": "Quezlcoatl",
+      "update": 134708413,
+      "hp": 60,
+      "icon": "sprites/enemy_1a.png",
+      "boss": false
+    },
+    {
+      "id": 27,
+      "name": "Ectoplasm",
+      "update": 134845665,
+      "hp": 30,
+      "icon": "sprites/enemy_1b.png",
+      "boss": false
+    },
+    {
+      "id": 28,
+      "name": "Catoblepas",
+      "update": 134781665,
+      "hp": 200,
+      "icon": "sprites/enemy_1c.png",
+      "boss": false
+    },
+    {
+      "id": 29,
+      "name": "Ghost Dancer",
+      "update": 135016205,
+      "hp": 25,
+      "icon": "sprites/enemy_1d.png",
+      "boss": false
+    },
+    {
+      "id": 30,
+      "name": "Waiter Skeleton",
+      "update": 134936145,
+      "hp": 120,
+      "icon": "sprites/enemy_1e.png",
+      "boss": false
+    },
+    {
+      "id": 31,
+      "name": "Killer Doll",
+      "update": 135039049,
+      "hp": 110,
+      "icon": "sprites/enemy_1f.png",
+      "boss": false
+    },
+    {
+      "id": 32,
+      "name": "Zombie Officer",
+      "update": 134816117,
+      "hp": 150,
+      "icon": "sprites/enemy_20.png",
+      "boss": false
+    },
+    {
+      "id": 33,
+      "name": "Creaking Skull",
+      "update": 134828833,
+      "hp": 240,
+      "icon": "sprites/enemy_21.png",
+      "boss": true
+    },
+    {
+      "id": 34,
+      "name": "Wooden Golem",
+      "update": 134748897,
+      "hp": 250,
+      "icon": "sprites/enemy_22.png",
+      "boss": false
+    },
+    {
+      "id": 35,
+      "name": "Tsuchinoko",
+      "update": 134904661,
+      "hp": 300,
+      "icon": "sprites/enemy_23.png",
+      "boss": false
+    },
+    {
+      "id": 36,
+      "name": "Persephone",
+      "update": 134722685,
+      "hp": 150,
+      "icon": "sprites/enemy_24.png",
+      "boss": false
+    },
+    {
+      "id": 37,
+      "name": "Lilith",
+      "update": 134825809,
+      "hp": 220,
+      "icon": "sprites/enemy_25.png",
+      "boss": false
+    },
+    {
+      "id": 38,
+      "name": "Nemesis",
+      "update": 135030733,
+      "hp": 170,
+      "icon": "sprites/enemy_26.png",
+      "boss": false
+    },
+    {
+      "id": 39,
+      "name": "Kyoma Demon",
+      "update": 134873309,
+      "hp": 220,
+      "icon": "sprites/enemy_27.png",
+      "boss": false
+    },
+    {
+      "id": 40,
+      "name": "Chronomage",
+      "update": 134967801,
+      "hp": 80,
+      "icon": "sprites/enemy_28.png",
+      "boss": false
+    },
+    {
+      "id": 41,
+      "name": "Valkyrie",
+      "update": 134671617,
+      "hp": 55,
+      "icon": "sprites/enemy_29.png",
+      "boss": false
+    },
+    {
+      "id": 42,
+      "name": "Witch",
+      "update": 134979117,
+      "hp": 180,
+      "icon": "sprites/enemy_2a.png",
+      "boss": false
+    },
+    {
+      "id": 43,
+      "name": "Curly",
+      "update": 134821537,
+      "hp": 90,
+      "icon": "sprites/enemy_2b.png",
+      "boss": false
+    },
+    {
+      "id": 44,
+      "name": "Altair",
+      "update": 135009737,
+      "hp": 30,
+      "icon": "sprites/enemy_2c.png",
+      "boss": false
+    },
+    {
+      "id": 45,
+      "name": "Red Crow",
+      "update": 135046469,
+      "hp": 70,
+      "icon": "sprites/enemy_2d.png",
+      "boss": false
+    },
+    {
+      "id": 46,
+      "name": "Cockatrice",
+      "update": 134988133,
+      "hp": 380,
+      "icon": "sprites/enemy_2e.png",
+      "boss": false
+    },
+    {
+      "id": 47,
+      "name": "Dead Warrior",
+      "update": 134968965,
+      "hp": 110,
+      "icon": "sprites/enemy_2f.png",
+      "boss": false
+    },
+    {
+      "id": 48,
+      "name": "Devil",
+      "update": 134805861,
+      "hp": 300,
+      "icon": "sprites/enemy_30.png",
+      "boss": false
+    },
+    {
+      "id": 49,
+      "name": "Imp",
+      "update": 135022585,
+      "hp": 52,
+      "icon": "sprites/enemy_31.png",
+      "boss": false
+    },
+    {
+      "id": 50,
+      "name": "Werewolf",
+      "update": 134671801,
+      "hp": 290,
+      "icon": "sprites/enemy_32.png",
+      "boss": false
+    },
+    {
+      "id": 51,
+      "name": "Gorgon",
+      "update": 134778533,
+      "hp": 320,
+      "icon": "sprites/enemy_33.png",
+      "boss": false
+    },
+    {
+      "id": 52,
+      "name": "Disc Armor",
+      "update": 134947541,
+      "hp": 240,
+      "icon": "sprites/enemy_34.png",
+      "boss": false
+    },
+    {
+      "id": 53,
+      "name": "Golem",
+      "update": 134734685,
+      "hp": 200,
+      "icon": "sprites/enemy_35.png",
+      "boss": false
+    },
+    {
+      "id": 54,
+      "name": "Manticore",
+      "update": 134686569,
+      "hp": 440,
+      "icon": "sprites/enemy_36.png",
+      "boss": true
+    },
+    {
+      "id": 55,
+      "name": "Gremlin",
+      "update": 134906381,
+      "hp": 70,
+      "icon": "sprites/enemy_37.png",
+      "boss": false
+    },
+    {
+      "id": 56,
+      "name": "Harpy",
+      "update": 134702205,
+      "hp": 150,
+      "icon": "sprites/enemy_38.png",
+      "boss": false
+    },
+    {
+      "id": 57,
+      "name": "Medusa Head",
+      "update": 134821653,
+      "hp": 30,
+      "icon": "sprites/enemy_39.png",
+      "boss": false
+    },
+    {
+      "id": 58,
+      "name": "Bomber Armor",
+      "update": 134950977,
+      "hp": 200,
+      "icon": "sprites/enemy_3a.png",
+      "boss": false
+    },
+    {
+      "id": 59,
+      "name": "Lightning Doll",
+      "update": 135039645,
+      "hp": 170,
+      "icon": "sprites/enemy_3b.png",
+      "boss": false
+    },
+    {
+      "id": 60,
+      "name": "Great Armor",
+      "update": 134783525,
+      "hp": 650,
+      "icon": "sprites/enemy_3c.png",
+      "boss": true
+    },
+    {
+      "id": 61,
+      "name": "Une",
+      "update": 134693169,
+      "hp": 10,
+      "icon": "sprites/enemy_3d.png",
+      "boss": false
+    },
+    {
+      "id": 62,
+      "name": "Giant Worm",
+      "update": 134931309,
+      "hp": 100,
+      "icon": "sprites/enemy_3e.png",
+      "boss": false
+    },
+    {
+      "id": 63,
+      "name": "Needles",
+      "update": 135051349,
+      "hp": 1,
+      "icon": "sprites/enemy_3f.png",
+      "boss": false
+    },
+    {
+      "id": 64,
+      "name": "Man-Eater",
+      "update": 134983017,
+      "hp": 666,
+      "icon": "sprites/enemy_40.png",
+      "boss": false
+    },
+    {
+      "id": 65,
+      "name": "Fish Head",
+      "update": 134954817,
+      "hp": 280,
+      "icon": "sprites/enemy_41.png",
+      "boss": false
+    },
+    {
+      "id": 66,
+      "name": "Nightmare",
+      "update": 134972597,
+      "hp": 260,
+      "icon": "sprites/enemy_42.png",
+      "boss": false
+    },
+    {
+      "id": 67,
+      "name": "Triton",
+      "update": 134769141,
+      "hp": 400,
+      "icon": "sprites/enemy_43.png",
+      "boss": false
+    },
+    {
+      "id": 68,
+      "name": "Slime",
+      "update": 135009097,
+      "hp": 200,
+      "icon": "sprites/enemy_44.png",
+      "boss": false
+    },
+    {
+      "id": 69,
+      "name": "Big Golem",
+      "update": 134906405,
+      "hp": 1200,
+      "icon": "sprites/enemy_45.png",
+      "boss": true
+    },
+    {
+      "id": 70,
+      "name": "Dryad",
+      "update": 134933389,
+      "hp": 350,
+      "icon": "sprites/enemy_46.png",
+      "boss": false
+    },
+    {
+      "id": 71,
+      "name": "Poison Worm",
+      "update": 134931333,
+      "hp": 100,
+      "icon": "sprites/enemy_47.png",
+      "boss": false
+    },
+    {
+      "id": 72,
+      "name": "Arc Demon",
+      "update": 134816069,
+      "hp": 500,
+      "icon": "sprites/enemy_48.png",
+      "boss": false
+    },
+    {
+      "id": 73,
+      "name": "Cagnazzo",
+      "update": 134971529,
+      "hp": 180,
+      "icon": "sprites/enemy_49.png",
+      "boss": false
+    },
+    {
+      "id": 74,
+      "name": "Ripper",
+      "update": 135013721,
+      "hp": 80,
+      "icon": "sprites/enemy_4a.png",
+      "boss": false
+    },
+    {
+      "id": 75,
+      "name": "Werejaguar",
+      "update": 134711125,
+      "hp": 380,
+      "icon": "sprites/enemy_4b.png",
+      "boss": false
+    },
+    {
+      "id": 76,
+      "name": "Ukoback",
+      "update": 135029889,
+      "hp": 80,
+      "icon": "sprites/enemy_4c.png",
+      "boss": false
+    },
+    {
+      "id": 77,
+      "name": "Alura Une",
+      "update": 134729629,
+      "hp": 800,
+      "icon": "sprites/enemy_4d.png",
+      "boss": false
+    },
+    {
+      "id": 78,
+      "name": "Biphron",
+      "update": 134849617,
+      "hp": 380,
+      "icon": "sprites/enemy_4e.png",
+      "boss": false
+    },
+    {
+      "id": 79,
+      "name": "Mandragora",
+      "update": 135068061,
+      "hp": 200,
+      "icon": "sprites/enemy_4f.png",
+      "boss": false
+    },
+    {
+      "id": 80,
+      "name": "Flesh Golem",
+      "update": 134748921,
+      "hp": 2000,
+      "icon": "sprites/enemy_50.png",
+      "boss": false
+    },
+    {
+      "id": 81,
+      "name": "Sky Fish",
+      "update": 134904785,
+      "hp": 100,
+      "icon": "sprites/enemy_51.png",
+      "boss": false
+    },
+    {
+      "id": 82,
+      "name": "Dead Crusader",
+      "update": 134803957,
+      "hp": 180,
+      "icon": "sprites/enemy_52.png",
+      "boss": false
+    },
+    {
+      "id": 83,
+      "name": "Kicker Skeleton",
+      "update": 135005137,
+      "hp": 200,
+      "icon": "sprites/enemy_53.png",
+      "boss": false
+    },
+    {
+      "id": 84,
+      "name": "Weretiger",
+      "update": 134715245,
+      "hp": 400,
+      "icon": "sprites/enemy_54.png",
+      "boss": false
+    },
+    {
+      "id": 85,
+      "name": "Killer Mantle",
+      "update": 134985765,
+      "hp": 200,
+      "icon": "sprites/enemy_55.png",
+      "boss": false
+    },
+    {
+      "id": 86,
+      "name": "Mudman",
+      "update": 134682885,
+      "hp": 200,
+      "icon": "sprites/enemy_56.png",
+      "boss": false
+    },
+    {
+      "id": 87,
+      "name": "Gargoyle",
+      "update": 134769041,
+      "hp": 70,
+      "icon": "sprites/enemy_57.png",
+      "boss": false
+    },
+    {
+      "id": 88,
+      "name": "Red Minotaur",
+      "update": 134942033,
+      "hp": 929,
+      "icon": "sprites/enemy_58.png",
+      "boss": false
+    },
+    {
+      "id": 89,
+      "name": "Beam Skeleton",
+      "update": 135046885,
+      "hp": 400,
+      "icon": "sprites/enemy_59.png",
+      "boss": false
+    },
+    {
+      "id": 90,
+      "name": "Alastor",
+      "update": 135059013,
+      "hp": 1200,
+      "icon": "sprites/enemy_5a.png",
+      "boss": false
+    },
+    {
+      "id": 91,
+      "name": "Skull Millione",
+      "update": 134971489,
+      "hp": 250,
+      "icon": "sprites/enemy_5b.png",
+      "boss": false
+    },
+    {
+      "id": 92,
+      "name": "Giant Skeleton",
+      "update": 134844141,
+      "hp": 2000,
+      "icon": "sprites/enemy_5c.png",
+      "boss": false
+    },
+    {
+      "id": 93,
+      "name": "Gladiator",
+      "update": 134880613,
+      "hp": 600,
+      "icon": "sprites/enemy_5d.png",
+      "boss": false
+    },
+    {
+      "id": 94,
+      "name": "Bael",
+      "update": 135058129,
+      "hp": 300,
+      "icon": "sprites/enemy_5e.png",
+      "boss": false
+    },
+    {
+      "id": 95,
+      "name": "Succubus",
+      "update": 134822965,
+      "hp": 550,
+      "icon": "sprites/enemy_5f.png",
+      "boss": false
+    },
+    {
+      "id": 96,
+      "name": "Mimic",
+      "update": 134844165,
+      "hp": 100,
+      "icon": "sprites/enemy_60.png",
+      "boss": false
+    },
+    {
+      "id": 97,
+      "name": "Stolas",
+      "update": 134849709,
+      "hp": 1500,
+      "icon": "sprites/enemy_61.png",
+      "boss": false
+    },
+    {
+      "id": 98,
+      "name": "Erinys",
+      "update": 134902197,
+      "hp": 200,
+      "icon": "sprites/enemy_62.png",
+      "boss": false
+    },
+    {
+      "id": 99,
+      "name": "Lubicant",
+      "update": 134971569,
+      "hp": 500,
+      "icon": "sprites/enemy_63.png",
+      "boss": false
+    },
+    {
+      "id": 100,
+      "name": "Basilisk",
+      "update": 134988293,
+      "hp": 700,
+      "icon": "sprites/enemy_64.png",
+      "boss": false
+    },
+    {
+      "id": 101,
+      "name": "Iron Golem",
+      "update": 134748873,
+      "hp": 9999,
+      "icon": "sprites/enemy_65.png",
+      "boss": false
+    },
+    {
+      "id": 102,
+      "name": "Demon Lord",
+      "update": 134816093,
+      "hp": 1800,
+      "icon": "sprites/enemy_66.png",
+      "boss": false
+    },
+    {
+      "id": 103,
+      "name": "Final Guard",
+      "update": 134802485,
+      "hp": 1200,
+      "icon": "sprites/enemy_67.png",
+      "boss": false
+    },
+    {
+      "id": 104,
+      "name": "Flame Demon",
+      "update": 134816045,
+      "hp": 500,
+      "icon": "sprites/enemy_68.png",
+      "boss": false
+    },
+    {
+      "id": 105,
+      "name": "Shadow Knight",
+      "update": 134802509,
+      "hp": 3000,
+      "icon": "sprites/enemy_69.png",
+      "boss": false
+    },
+    {
+      "id": 106,
+      "name": "Headhunter",
+      "update": 134748945,
+      "hp": 700,
+      "icon": "sprites/enemy_6a.png",
+      "boss": true
+    },
+    {
+      "id": 107,
+      "name": "Death",
+      "update": 135001597,
+      "hp": 4444,
+      "icon": "sprites/enemy_6b.png",
+      "boss": true
+    },
+    {
+      "id": 108,
+      "name": "Legion",
+      "update": 134858217,
+      "hp": 5000,
+      "icon": "sprites/enemy_6c.png",
+      "boss": true
+    },
+    {
+      "id": 109,
+      "name": "Balore",
+      "update": 134962625,
+      "hp": 4000,
+      "icon": "sprites/enemy_6d.png",
+      "boss": true
+    },
+    {
+      "id": 110,
+      "name": "Belmont",
+      "update": 135069393,
+      "hp": 6000,
+      "icon": "sprites/enemy_6e.png",
+      "boss": true
+    },
+    {
+      "id": 111,
+      "name": "Graham",
+      "update": 135093749,
+      "hp": 5000,
+      "icon": "sprites/enemy_6f.png",
+      "boss": true
+    },
+    {
+      "id": 112,
+      "name": "Chaos",
+      "update": 134890305,
+      "hp": 9999,
+      "icon": "sprites/enemy_70.png",
+      "boss": true
+    }
+  ]
+}

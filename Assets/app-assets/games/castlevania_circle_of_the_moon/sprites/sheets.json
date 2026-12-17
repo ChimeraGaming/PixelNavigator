@@ -1,0 +1,575 @@
+{
+  "source": "https://www.castlevaniacrypt.com/cotm-sprites/",
+  "sheets": [
+    {
+      "file": "sheets/abiondarg.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/abiondarg.png",
+      "sha256": "2d6d206e85711d8e94608de47337cb2cd77310cf179ed2759be3c65c5b4bd009"
+    },
+    {
+      "file": "sheets/adramelech-2.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/adramelech-2.png",
+      "sha256": "04a838fba8f88765f7065479b90037ea86b34924e160edd089bfb2043719e915"
+    },
+    {
+      "file": "sheets/adramelech.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/adramelech.png",
+      "sha256": "394fef436fdec94482745c93c89430bb0adf970bca8571e9a22a2bfca5becf05"
+    },
+    {
+      "file": "sheets/alraune.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/alraune.png",
+      "sha256": "5febe3171b9fe106473c4e3d853ee29904109193cebf80832baef4a363d19c2b"
+    },
+    {
+      "file": "sheets/arachne.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/arachne.png",
+      "sha256": "f33dd3c1d32250fce81de505eb38ce25659b6b6865e632eea2344fc66b0f040d"
+    },
+    {
+      "file": "sheets/arch-demons.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/arch-demons.png",
+      "sha256": "b94b779c6f4fe0e54ac44fa0165e31407c34e5c2367dbb79d0b41623f86294a5"
+    },
+    {
+      "file": "sheets/archers.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/archers.png",
+      "sha256": "25e96eff04426715f1c3e96113e9ac536fc3e6ac9be0ce73c7c40eccbf0c7136"
+    },
+    {
+      "file": "sheets/armored-enemies-2.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/armored-enemies-2.png",
+      "sha256": "b55cf3cfe0563d639df9a08ba24747ef6a9ce9a313acd607280519cb76b2fdfd"
+    },
+    {
+      "file": "sheets/armored-enemies-3.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/armored-enemies-3.png",
+      "sha256": "01b815f82c23f8f4ce9ebb0af89813e7fe1413cb2bcd284fdee6131d8cb9dcc0"
+    },
+    {
+      "file": "sheets/armored-enemies-4.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/armored-enemies-4.png",
+      "sha256": "5e33a8cb6a1165b4cc50b1172309c99c959d524b24ae6d52c7a95887da160da4"
+    },
+    {
+      "file": "sheets/armored-enemies-5.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/armored-enemies-5.png",
+      "sha256": "86ebde8dd5110a8ba1a57b0fb1577b59ef45823377a36fa27ce1cc424a67ed0d"
+    },
+    {
+      "file": "sheets/armored-enemies.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/armored-enemies.png",
+      "sha256": "37c622222f45f1531acb197899c7e010b37ee95790e45bdb4b84173dbb8f30ee"
+    },
+    {
+      "file": "sheets/bat.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/bat.png",
+      "sha256": "988ec45e8707c0f1dbb24368beb640be88996cfacdf005faff4e9ed7b249a24c"
+    },
+    {
+      "file": "sheets/bears.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/bears.png",
+      "sha256": "8e0e902a19ff37a3b7b8a014b23c31daedf239733f09e51457ad60ba8eca4721"
+    },
+    {
+      "file": "sheets/beartank.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/beartank.png",
+      "sha256": "b94de9c1fdd0691691276c41fa46619ac8386a980ed26ff568d5cd0ae5ccbc27"
+    },
+    {
+      "file": "sheets/blood-sword.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/blood-sword.png",
+      "sha256": "156a8410bb5f206a0944e4efcaad1178a33a53d25a39959744ed6773b57313c0"
+    },
+    {
+      "file": "sheets/bone-pillars.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/bone-pillars.png",
+      "sha256": "35c17acdec1585a6658cd72014316f21c4ad5335bd3a9a1874554a1f3fffb6d5"
+    },
+    {
+      "file": "sheets/brain-float.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/brain-float.png",
+      "sha256": "b29324ae6e95ac41035ae0f6104fa28e5e48f07b5b5845cf611ab956190e61b9"
+    },
+    {
+      "file": "sheets/camilla-2.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/camilla-2.png",
+      "sha256": "f3e2da64df5270978b06565d0c429c788d8bfa574503341dd569079bc9393f79"
+    },
+    {
+      "file": "sheets/camilla-3.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/camilla-3.png",
+      "sha256": "02b88a8cc72db4072990f02c2ac345dd0f0cbc461ad19f62ac89028fdede7958"
+    },
+    {
+      "file": "sheets/camilla.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/camilla.png",
+      "sha256": "c275f772b65fc97305cf0794e02aed56770bf4aa13ca0dc023eb4aaa6eb834c8"
+    },
+    {
+      "file": "sheets/candle-enemies.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/candle-enemies.png",
+      "sha256": "8bc068a60e42c074d80e41201f51f949020163848ed54766aa61152f22d17c36"
+    },
+    {
+      "file": "sheets/cerberus-2.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/cerberus-2.png",
+      "sha256": "14a8c2d6dbf8fe715902e774153715b47789ebacc2a7a72685dc1f5929c60831"
+    },
+    {
+      "file": "sheets/cerberus.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/cerberus.png",
+      "sha256": "f769c2544335c8f9429816a86605db07b35499896e30cc11ecb2a93f263197a6"
+    },
+    {
+      "file": "sheets/crate-and-stone-block.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/crate-and-stone-block.png",
+      "sha256": "4e9db0d8cba1b4946c7268ac47bdc7005caef2c07c4cc4e5ad8a4cc22b569e66"
+    },
+    {
+      "file": "sheets/death-2.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/death-2.png",
+      "sha256": "5e440cdaa4d0dda55cfd53c1f2a6cb1fb34f369a21d4b3aa3864771d702ac0fa"
+    },
+    {
+      "file": "sheets/death-mantis.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/death-mantis.png",
+      "sha256": "96d7f1d0c5a9f8fea319e286e75e20c29aa46edb540b13267809652c7644182b"
+    },
+    {
+      "file": "sheets/death.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/death.png",
+      "sha256": "6e021bacdbf9ddbf3281f07a4009f892e166380807ee26ba6857024c7835112d"
+    },
+    {
+      "file": "sheets/demons-2.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/demons-2.png",
+      "sha256": "3dd9c6daac5d98e43a636886846f171264ef990981eedd7940948f1ed95a3147"
+    },
+    {
+      "file": "sheets/demons.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/demons.png",
+      "sha256": "75a56560942f9d459c8cf15a13731e66409ae4cce5fbd15d3c8983374fed47a1"
+    },
+    {
+      "file": "sheets/devil.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/devil.png",
+      "sha256": "ed4e42dee01a7c74109938a2df9e2059019827c177686b1d5c7fdb94b609aa30"
+    },
+    {
+      "file": "sheets/dracula-2.gif",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/dracula-2.gif",
+      "sha256": "8fc156ddef0f2f89c8567240cf8f297b748238fa765df86ceeb82688e8aae059"
+    },
+    {
+      "file": "sheets/dracula.gif",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/dracula.gif",
+      "sha256": "a8bedb136c9fb3f8214e83557693b80cd40a97cae69621801d8580299527dfce"
+    },
+    {
+      "file": "sheets/draculas-coffin.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/draculas-coffin.png",
+      "sha256": "0f148ee82964d2262608187f22720562bc6e6b29ccd9e6c2770821c474d6b163"
+    },
+    {
+      "file": "sheets/dragon-zombies-2.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/dragon-zombies-2.png",
+      "sha256": "5a83b8cbb48c8e574b7e83e02db3a168f9861009e3ba9de8611b37eb41e59515"
+    },
+    {
+      "file": "sheets/dragon-zombies.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/dragon-zombies.png",
+      "sha256": "5d9cc27c6836a83aa2c1a3c8f1b2c01e47a9a7c5d1bd5cca797be679ce0f1152"
+    },
+    {
+      "file": "sheets/dryad.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/dryad.png",
+      "sha256": "565c64079a050c52b396991be32f5eeca19d983f6e6c1d25a66da9f1811ac0ce"
+    },
+    {
+      "file": "sheets/dss-cards-2.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/dss-cards-2.png",
+      "sha256": "83e3b1bcb5f5125b2a04bd1fc46f859606db69c09109548934bd318a535b3a3b"
+    },
+    {
+      "file": "sheets/dss-cards-3.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/dss-cards-3.png",
+      "sha256": "2248d11101cfde1e2c2487ff370474bd2944387114609e48bdf54618c9a43fd9"
+    },
+    {
+      "file": "sheets/dss-cards.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/dss-cards.png",
+      "sha256": "c2859975af0c35edaf29b75b4533a677499758f2a6e3b8ce22a99c110a1615fa"
+    },
+    {
+      "file": "sheets/dss-summons.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/dss-summons.png",
+      "sha256": "b070c7d20f0ec7848b5ecf5fd5eac47eeedbf2d74013ffb855ef30fe959e383f"
+    },
+    {
+      "file": "sheets/dss.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/dss.png",
+      "sha256": "db5aaaf5886c86f25b98686fb6842f306f64694a6f57291e6201f0326b53354e"
+    },
+    {
+      "file": "sheets/dullahan.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/dullahan.png",
+      "sha256": "3edefd80f0d37293fcd171f76021c16afd3121e573017702d4d12d6e8c236306"
+    },
+    {
+      "file": "sheets/ending.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/ending.png",
+      "sha256": "733338cf7a9370e52bd91df544f7725ce50545d57617d223fade048ff6888725"
+    },
+    {
+      "file": "sheets/enemies-2.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/enemies-2.png",
+      "sha256": "fb9ad4a280f6417bbe13444de0fb3a02ae425880172879d00896f6daf4f5ab88"
+    },
+    {
+      "file": "sheets/enemies.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/enemies.png",
+      "sha256": "cf11f21f850205c6e59545e3254c60c4ea1a224f32a397cf1fe463348750c46d"
+    },
+    {
+      "file": "sheets/evil-hand.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/evil-hand.png",
+      "sha256": "4d215198ca768a2fb780990c6d496db4a97d8f4dea147ad6db01c33e3fa194cd"
+    },
+    {
+      "file": "sheets/fallen-angel.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/fallen-angel.png",
+      "sha256": "1421bc53eb04fb9951d80585165f8d9c5e835327d4c6996efdb10a2b0d5801bb"
+    },
+    {
+      "file": "sheets/fire.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/fire.png",
+      "sha256": "c1ae97832beb681cbf9d2d929a7e6d0de1d74643efae36ebf2d1ea098c38a574"
+    },
+    {
+      "file": "sheets/fish-head.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/fish-head.png",
+      "sha256": "20faeaf9823fb7a7102cc158413c74a95addeba5494a5e6a324b5d0d658d214f"
+    },
+    {
+      "file": "sheets/fleamen.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/fleamen.png",
+      "sha256": "46b4931900c54467bc2786025f5bdc7a0b62d893c3c22396804b8e2f54e2016b"
+    },
+    {
+      "file": "sheets/font.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/font.png",
+      "sha256": "52dbd3c05e8204510ea0d4cc63b1799d54d2470de60f8b5ffb41334be367b84a"
+    },
+    {
+      "file": "sheets/franken.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/franken.png",
+      "sha256": "739d74ad4f00ed6c55b73708833b2c718ee6028ceea61e4a9f3682a4e3771028"
+    },
+    {
+      "file": "sheets/gameoverscreen.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/gameoverscreen.png",
+      "sha256": "80af619ee27dca4f38f3b95bcbcc9cce0971b2821aa3cc0d0eee55cb66a5b3c2"
+    },
+    {
+      "file": "sheets/gargoyles.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/gargoyles.png",
+      "sha256": "a2ccd00a135cb49ab19a6fbe0543a9e6e7dcca65914185d203c96317a68832aa"
+    },
+    {
+      "file": "sheets/golem.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/golem.png",
+      "sha256": "24efe2d9cff412f99507502b339d77f38a7d3481195658047f84af8ba643793c"
+    },
+    {
+      "file": "sheets/gorgon.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/gorgon.png",
+      "sha256": "7ac81ff1a459631681093d94653e223500aa6b2f53d6d22480248979111ede52"
+    },
+    {
+      "file": "sheets/harpy.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/harpy.png",
+      "sha256": "c057344ee3ef92735f5360429d195fefa11284815fb8a2f339e2f65058d69921"
+    },
+    {
+      "file": "sheets/hippogryph.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/hippogryph.png",
+      "sha256": "0f81d3247a7fb620ac146bb4726480a1b60cc049cd0f2d3b90954ffdead0da10"
+    },
+    {
+      "file": "sheets/hud.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/hud.png",
+      "sha256": "9f581a1457ef7e1d9b91e72868adfcc5e06a9c66ee1313a39801ae8560d4a916"
+    },
+    {
+      "file": "sheets/hugh-baldwin-2.gif",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/hugh-baldwin-2.gif",
+      "sha256": "e4065e80ad31983f0012db919afd283113114b14b4406f04e9d14d7756a21f21"
+    },
+    {
+      "file": "sheets/hugh-baldwin.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/hugh-baldwin.png",
+      "sha256": "589fdb0ec244e436e848c2a6ceae063e86114f90fa694241273ee5dba1727fb8"
+    },
+    {
+      "file": "sheets/hyena.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/hyena.png",
+      "sha256": "81ac6e69807ca15e561615c0e9179dea2d1944584d1842d431ccb46e28f2dbe7"
+    },
+    {
+      "file": "sheets/imp.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/imp.png",
+      "sha256": "a5273f7154650e87caefb408b54d408404a1c5aee49da0419b7f241c599418ee"
+    },
+    {
+      "file": "sheets/intro.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/intro.png",
+      "sha256": "f8a3276c713dea3ca14dd01ace1c5d48009afc42d698d93c10ec1090d4ba42c7"
+    },
+    {
+      "file": "sheets/iron-golem-2.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/iron-golem-2.png",
+      "sha256": "fca10f4b30e9987f415e61f31bbb54c69442a590d6e361965d1a307b41e8b1d6"
+    },
+    {
+      "file": "sheets/iron-golem.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/iron-golem.png",
+      "sha256": "949afe9a0f881e8689ae3e82b5b1ea1860231b9e46e5d627cb5dd58315f11def"
+    },
+    {
+      "file": "sheets/items.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/items.png",
+      "sha256": "342aa97fb1117d934c24df387686de8f18fc20c7d2beca2bc02bb9ba1a038e73"
+    },
+    {
+      "file": "sheets/killer-bee.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/killer-bee.png",
+      "sha256": "9ef73cb63beb13d8af3e05c62fb20575e2c108842889d03e2b3cd4c98fd214c9"
+    },
+    {
+      "file": "sheets/king-moth.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/king-moth.png",
+      "sha256": "337e8d5badd50f8c73a4673484d77fb87346210afcbac8977e6d47613198e66f"
+    },
+    {
+      "file": "sheets/legion.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/legion.png",
+      "sha256": "a876f450c98aa44b72d84c5d5253939c8d3f1f64177b9784726c9a8ca02bd8d9"
+    },
+    {
+      "file": "sheets/lever-and-moving-platform.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/lever-and-moving-platform.png",
+      "sha256": "3baddda144d9686512df0475ae9ff04a8854dbbaaaef04058734deb0760a3b3f"
+    },
+    {
+      "file": "sheets/lizard-man.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/lizard-man.png",
+      "sha256": "bd7fdba0dcb08bdcf651b01ff6b0a36f904babf8fdfef5fef4fcca5c5aae810a"
+    },
+    {
+      "file": "sheets/man-eater.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/man-eater.png",
+      "sha256": "0d814467d9a8a25782748a1f7ee50828acca8ba350784937a3ace0230d3bae61"
+    },
+    {
+      "file": "sheets/map.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/map.png",
+      "sha256": "a7c49391fe3146768c55e77ecf77582774f51f78cebb7e2cc08354ac3d25f93a"
+    },
+    {
+      "file": "sheets/marrionette.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/marrionette.png",
+      "sha256": "159829ccde8ce9ce7a85612db293bfe582392f99b32e064a71f3e30d8eca57b2"
+    },
+    {
+      "file": "sheets/medusa-head.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/medusa-head.png",
+      "sha256": "55df354a1034fd5a53dc4e6855e3f78448fa7b916d9867b94d6efa737d5c480e"
+    },
+    {
+      "file": "sheets/merman.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/merman.png",
+      "sha256": "e7c7be55c80551acd3af8992da9b24eb57f7d94a5db649d8b8c7ea03098936f2"
+    },
+    {
+      "file": "sheets/minotaurs.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/minotaurs.png",
+      "sha256": "1347c2d53713d22a2563cf502d03fe7a0593bee52f576b5044c88d7f0ebc2880"
+    },
+    {
+      "file": "sheets/misc.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/misc.png",
+      "sha256": "104563b04bb65dbb281a2ca82a9f601cf95ca60c60a99ab51f7a0631aaa3d013"
+    },
+    {
+      "file": "sheets/morris-baldwin.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/morris-baldwin.png",
+      "sha256": "cbb5fa550093e030380e550daa62ae82f65eeb1f001687fc0fdc1253f5cea063"
+    },
+    {
+      "file": "sheets/moving-platform.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/moving-platform.png",
+      "sha256": "10ef97b76cbe5877b4f1033b3121f1012fa74ef8c172d86a1653d35c93a59656"
+    },
+    {
+      "file": "sheets/mudman.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/mudman.png",
+      "sha256": "7dcdca0a4aa1e94ed9cb820fb7fbd89fd64668cdf5ce88f41f02684c648a88be"
+    },
+    {
+      "file": "sheets/mummy.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/mummy.png",
+      "sha256": "38d1292ce35b4a0630b7878e3f89a92488fdb9613e01adb81a8f4fc7b5a2fae6"
+    },
+    {
+      "file": "sheets/myconid.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/myconid.png",
+      "sha256": "71ca8d1e4df6947400649079fcdac38356820471a1a34ab4d01a1b96f099edfe"
+    },
+    {
+      "file": "sheets/nathan-graves-2.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/nathan-graves-2.png",
+      "sha256": "4fb2cd06d464f9c2e3d20aa1258e4604fc082237e1f6f393789296bf849f2ab2"
+    },
+    {
+      "file": "sheets/nathan-graves.gif",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/nathan-graves.gif",
+      "sha256": "a10001a48c8f584833154dda8c27a65386c0cf209f22d197b75e0945b8aa04b4"
+    },
+    {
+      "file": "sheets/necromancer-2.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/necromancer-2.png",
+      "sha256": "8cdf57ff2f9db4ee791a05cbbade66be3a1433357385a83ea2aadc54834aa87b"
+    },
+    {
+      "file": "sheets/necromancer.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/necromancer.png",
+      "sha256": "4fb127a0daa4884c38e2ee0846a5019e0558e71bb535903597a18e1d1f39ac14"
+    },
+    {
+      "file": "sheets/pillars.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/pillars.png",
+      "sha256": "a20864750a4f1fb12330696439211af50c1c555c519322324d260d2ee3b9c71c"
+    },
+    {
+      "file": "sheets/poison-worm.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/poison-worm.png",
+      "sha256": "2472214483a3406a683af85b794e1c8c577ff04102d9ab3640a9ce751014f46d"
+    },
+    {
+      "file": "sheets/poltergeist.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/poltergeist.png",
+      "sha256": "13b0d6daf9fc12e815c755cc7abeec24367756d48b9b93f897caa9b3180ab9ca"
+    },
+    {
+      "file": "sheets/portraits.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/portraits.png",
+      "sha256": "8820e3379ef3c42a5296aefbe7597edb4d6496f517a3044100f9dc14102748c9"
+    },
+    {
+      "file": "sheets/save-options.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/save-options.png",
+      "sha256": "2c946472d43ce1e794699ae22b4f08d877109f0f91c2dae6d439164ee2fedd97"
+    },
+    {
+      "file": "sheets/save-point-lens-flare.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/save-point-lens-flare.png",
+      "sha256": "c07e36d92d463842204d6ac698016bafca5574e259bf113a81fb107bd57aa5fe"
+    },
+    {
+      "file": "sheets/shades.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/shades.png",
+      "sha256": "6441cc6be889a62624bdfdb4e1c782ce482824091cfc8e7982a76d88f43e4d6f"
+    },
+    {
+      "file": "sheets/skeleton-runners.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/skeleton-runners.png",
+      "sha256": "e0265f4ea377c749e43089f9a55a9e5950e146df50ca080c99172c5d939ec656"
+    },
+    {
+      "file": "sheets/skeleton-warriors.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/skeleton-warriors.png",
+      "sha256": "d8817ff59639168eadb749e45f733b9378e6324995cd6e6cb73db116b436978d"
+    },
+    {
+      "file": "sheets/skeletons.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/skeletons.png",
+      "sha256": "23e9c6fe6f4a9fa9e536a5c0bb68314cc8828e641dc87a1de3aa15efe89a0e76"
+    },
+    {
+      "file": "sheets/slime.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/slime.png",
+      "sha256": "c4455d5756edcce04e17051f68acb270dbc2a7aff8ae2f7cdd81695fce1555ed"
+    },
+    {
+      "file": "sheets/spearfish.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/spearfish.png",
+      "sha256": "96095d1d4a81eca08df3317b148746a56948247574a75e93a9cbaeb0cbc69a19"
+    },
+    {
+      "file": "sheets/spirits.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/spirits.png",
+      "sha256": "68bdf19aed0c48c2e7cdfef02a7eaa5c57a2cc02844c9ef22345bb71db955208"
+    },
+    {
+      "file": "sheets/start-screens.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/start-screens.png",
+      "sha256": "f72b32d3d3f1365a3712437f72c6a137c46de8dbf885729792df8c9fd4dcee7a"
+    },
+    {
+      "file": "sheets/stone-crumbling-platform.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/stone-crumbling-platform.png",
+      "sha256": "9a62ad258c3454ad3292c2b0b8a98fdf536c568da42a2e3b4847f60edb794f81"
+    },
+    {
+      "file": "sheets/succubi.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/succubi.png",
+      "sha256": "6802ddeeff26d85963d4e932db3a15d2c27f101fb7be5e4fef6bb1cf5803b474"
+    },
+    {
+      "file": "sheets/thieves.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/thieves.png",
+      "sha256": "ad868f0eee0a163b75aeb9487c1be61e8a12b1dd56046339e749c2a38e48e7af"
+    },
+    {
+      "file": "sheets/title.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/title.png",
+      "sha256": "b103d26fa76f3cbb539e5a4c583ae7429121e05ca25973e543f8c5492fed5a95"
+    },
+    {
+      "file": "sheets/warp-room-lens-flare.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/warp-room-lens-flare.png",
+      "sha256": "a878ddf57083b2d8ec5650863f685b2d58881e803862531425292b4d61e7cb57"
+    },
+    {
+      "file": "sheets/werecats.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/werecats.png",
+      "sha256": "73412125cee8b716179edde655c4f00bf79dc5a2cbb356db2a91be76a038f2e0"
+    },
+    {
+      "file": "sheets/werewolf.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/werewolf.png",
+      "sha256": "1a4f93c451fda1739dff90d425eae89cc1ff4c00529fb00272c88a17d08cb4e6"
+    },
+    {
+      "file": "sheets/will-o-wisp.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/will-o-wisp.png",
+      "sha256": "ad3ff8329830350e50e4f20bed9ab42da03f5755bc3647cab3ea7cfd4352db0f"
+    },
+    {
+      "file": "sheets/witch.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/witch.png",
+      "sha256": "c8628960aef7a135c85eb596d05f3851aa2b22ec198ac402d51a2f2f88244ca4"
+    },
+    {
+      "file": "sheets/wooden-door.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/wooden-door.png",
+      "sha256": "a96c4721d151e4d8097e06a68b2705967e345cb6e99960b4b45f8c41368233cc"
+    },
+    {
+      "file": "sheets/zombies.png",
+      "source": "https://www.castlevaniacrypt.com/wp-content/img/cotm/sprites/zombies.png",
+      "sha256": "a40dbf7afac426a85ed7455f36830652c051316404957e1d4362965665d138c9"
+    }
+  ]
+}

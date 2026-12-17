@@ -1,0 +1,50 @@
+{
+  "platform": "Windows x64",
+  "jdk": "Temurin 17.0.20.1+1",
+  "apktool": "3.0.3",
+  "androidBuildTools": "35.0.0",
+  "androidPlatform": "35 revision 2",
+  "note": "Fingerprints of the installed tool binaries used for verification, not hashes of their downloadable distribution archives. Tools are obtained separately from upstream.",
+  "files": [
+    {
+      "path": "Tools/apktool.jar",
+      "bytes": 15478013,
+      "sha256": "dbf930b076c6b9be08d57c449cacefc3bdd6b71ebd59b3066fc0e1f5b14f9423"
+    },
+    {
+      "path": "Tools/android-platform/android-35/android.jar",
+      "bytes": 27092450,
+      "sha256": "4566663c3876e022b4fa4ced8c8697c4ab1688267f090114fd92d027b32e619b"
+    },
+    {
+      "path": "Tools/android-build-tools/android-15/lib/d8.jar",
+      "bytes": 16614740,
+      "sha256": "305622ad00535684534eb8f742cbf5e628a9abc09d8ea4d39d1babb95bf0cee5"
+    },
+    {
+      "path": "Tools/android-build-tools/android-15/aapt.exe",
+      "bytes": 1646880,
+      "sha256": "db0ba2050b8f6b37185d2ba458d6e25b565aefa3f3b96040adf0a82c3469ce3c"
+    },
+    {
+      "path": "Tools/android-build-tools/android-15/zipalign.exe",
+      "bytes": 818976,
+      "sha256": "aa2475ce201962b871fb8daec020da03fd6292c9c1f422cd0fe2e39b20d4f673"
+    },
+    {
+      "path": "Tools/java/jdk-17.0.20.1+1/bin/java.exe",
+      "bytes": 50296,
+      "sha256": "1977f302375adbb920d41dac65c7e22eb9c2ed8e1e8d6258964154ff16f14406"
+    },
+    {
+      "path": "Tools/java/jdk-17.0.20.1+1/bin/javac.exe",
+      "bytes": 24184,
+      "sha256": "9c71eee841aeebb723bfc2cceca7d72c6c1988fb679402f4123aa4d0e86aa549"
+    },
+    {
+      "path": "Tools/java/jdk-17.0.20.1+1/bin/jar.exe",
+      "bytes": 24184,
+      "sha256": "12ccf4c5e1ae55959c0b8d36b2e1f1c51d6612c176a142236c3e6292fadd6d03"
+    }
+  ]
+}

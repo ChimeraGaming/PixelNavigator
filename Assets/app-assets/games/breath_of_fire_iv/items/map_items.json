@@ -1,0 +1,15 @@
+{
+  "E012:0": [
+    {
+      "areaKey": "E012",
+      "descriptor": 0,
+      "x": 320.0,
+      "y": 12.0,
+      "z": 352.0,
+      "name": "Baby Frog",
+      "quantity": 1,
+      "container": "chest",
+      "stateFlag": -1
+    }
+  ]
+}

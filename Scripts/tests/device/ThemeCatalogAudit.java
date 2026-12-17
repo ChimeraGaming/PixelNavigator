@@ -1,0 +1,100 @@
+package com.chimeragaming.pixelnavigator.themeaudit;
+
+import android.app.*;
+import android.content.*;
+import android.graphics.*;
+import android.os.*;
+import android.view.*;
+import android.widget.*;
+import java.io.*;
+import java.lang.reflect.*;
+import java.util.*;
+import org.json.*;
+
+/** Compare the real library screens and game menus with the independent game registry. */
+public final class ThemeCatalogAudit extends Instrumentation {
+    Bundle args;
+    Activity activity;
+    ClassLoader loader;
+    int checks, rendered, menus;
+    final Map<String,Object> games=new LinkedHashMap<>();
+    final Map<String,Set<String>> byFamily=new TreeMap<>();
+    final Map<String,Map<String,Set<String>>> bySystem=new TreeMap<>();
+    final Set<String> visited=new LinkedHashSet<>();
+    final JSONArray pages=new JSONArray();
+    Bitmap sheet;
+    Canvas sheetCanvas;
+    File folder;
+    String theme;
+    int display;
+
+    void check(boolean ok,String message){checks++;if(!ok)throw new AssertionError(message);}
+    void main(Runnable action){Throwable[] error={null};runOnMainSync(()->{try{action.run();}catch(Throwable t){error[0]=t;}});if(error[0]!=null)throw new RuntimeException(error[0]);waitForIdleSync();}
+    String value(Object item,String getter)throws Exception{return (String)item.getClass().getMethod(getter).invoke(item);}
+    Object registry(String name)throws Exception{return loader.loadClass("com.chimeragaming.pixelnavigator."+name).getField("INSTANCE").get(null);}
+    void shell()throws Exception{Class<?> page=loader.loadClass("com.chimeragaming.pixelnavigator.MainActivity$Page");Object systems=Enum.valueOf((Class)page,"SYSTEMS");Method show=activity.getClass().getDeclaredMethod("showShell",page);show.setAccessible(true);main(()->{try{show.invoke(activity,systems);}catch(Exception e){throw new RuntimeException(e);}});}
+    void showGames(Object system,String family)throws Exception{Method show=activity.getClass().getDeclaredMethod("showGames",system.getClass(),String.class);show.setAccessible(true);main(()->{try{show.invoke(activity,system,family);}catch(Exception e){throw new RuntimeException(e);}});}
+    View root(){return activity.getWindow().getDecorView();}
+    View tagged(String tag){return root().findViewWithTag(tag);}
+    Map<String,List<View>> tags(String prefix){Map<String,List<View>> result=new LinkedHashMap<>();collect(root(),prefix,result);return result;}
+    void collect(View view,String prefix,Map<String,List<View>> result){if(view.getTag() instanceof String){String tag=(String)view.getTag();if(tag.startsWith(prefix))result.computeIfAbsent(tag.substring(prefix.length()),k->new ArrayList<>()).add(view);}if(view instanceof ViewGroup){ViewGroup group=(ViewGroup)view;for(int i=0;i<group.getChildCount();i++)collect(group.getChildAt(i),prefix,result);}}
+    View text(View view,String value){if(view instanceof TextView&&value.equals(((TextView)view).getText().toString()))return view;if(view instanceof ViewGroup){ViewGroup group=(ViewGroup)view;for(int i=0;i<group.getChildCount();i++){View found=text(group.getChildAt(i),value);if(found!=null)return found;}}return null;}
+    View artwork(View view){CharSequence description=view.getContentDescription();if(description!=null&&description.toString().contains("box art"))return view;if(view instanceof ViewGroup){ViewGroup group=(ViewGroup)view;for(int i=0;i<group.getChildCount();i++){View found=artwork(group.getChildAt(i));if(found!=null)return found;}}return null;}
+    void laidOut(View view)throws Exception{for(int i=0;i<60;i++){boolean[] ok={false};main(()->ok[0]=view.getWidth()>0&&view.getHeight()>0);if(ok[0])return;Thread.sleep(16);}throw new AssertionError("View did not lay out");}
+    void screenshot(String name)throws Exception{Bitmap[] b={null};main(()->{View v=root();b[0]=Bitmap.createBitmap(v.getWidth(),v.getHeight(),Bitmap.Config.ARGB_8888);v.draw(new Canvas(b[0]));});write(b[0],name);b[0].recycle();}
+    void write(Bitmap b,String name)throws Exception{try(FileOutputStream out=new FileOutputStream(new File(folder,name+".png"))){b.compress(Bitmap.CompressFormat.PNG,100,out);}}
+    void thumbnail(View art,String id)throws Exception{main(()->{int index=new ArrayList<>(games.keySet()).indexOf(id),x=index%6*200,y=index/6*205;Paint paint=new Paint(Paint.ANTI_ALIAS_FLAG);paint.setColor(Color.rgb(2,7,17));sheetCanvas.drawRect(x,y,x+200,y+205,paint);sheetCanvas.save();sheetCanvas.translate(x+20,y+5);float scale=Math.min(160f/art.getWidth(),160f/art.getHeight());sheetCanvas.scale(scale,scale);art.draw(sheetCanvas);sheetCanvas.restore();paint.setColor(Color.WHITE);paint.setTextSize(12);String title;try{title=value(games.get(id),"getDisplayName");}catch(Exception e){throw new RuntimeException(e);}if(title.length()>27)title=title.substring(0,26)+"...";sheetCanvas.drawText(title,x+4,y+180,paint);sheetCanvas.drawText(id.length()>28?id.substring(0,27)+"...":id,x+4,y+197,paint);});}
+    View menuWindow(String title)throws Exception {
+        for(int i=0;i<60;i++){View[] found={null};main(()->{for(View window:android.view.inspector.WindowInspector.getGlobalWindowViews())if(window!=root()&&window.isAttachedToWindow()&&window.getWidth()>0&&text(window,title)!=null)found[0]=window;});if(found[0]!=null)return found[0];Thread.sleep(16);}return null;
+    }
+    void closeMenu(View window)throws Exception {main(()->{window.dispatchKeyEvent(new KeyEvent(KeyEvent.ACTION_DOWN,KeyEvent.KEYCODE_BACK));window.dispatchKeyEvent(new KeyEvent(KeyEvent.ACTION_UP,KeyEvent.KEYCODE_BACK));});for(int i=0;i<60&&window.isAttachedToWindow();i++)Thread.sleep(16);check(!window.isAttachedToWindow(),"Only the tested game menu closes");}
+    void menu(View card,String id)throws Exception{
+        String title=value(games.get(id),"getDisplayName");main(()->check(card.performLongClick(),"Game menu handler for "+id));
+        View window=menuWindow(title);check(window!=null,"Correct menu title for "+id);menus++;closeMenu(window);
+    }
+    void card(View view,String id,boolean list)throws Exception{
+        laidOut(view);main(()->{if(!list)view.requestRectangleOnScreen(new Rect(0,0,view.getWidth(),view.getHeight()),true);});Thread.sleep(16);
+        View[] art={null};main(()->{check(list?view.getParent() instanceof ListView&&((ListView)view.getParent()).getOnItemClickListener()!=null:view.hasOnClickListeners(),"Tap handler for "+id);Rect visible=new Rect();check(view.getGlobalVisibleRect(visible),"Game reachable by scrolling: "+id);check(visible.width()>=view.getWidth()-3,"No horizontal clipping: "+id+" "+visible.width()+"/"+view.getWidth());if(list){try{Field field=view.getTag().getClass().getDeclaredField("cover");field.setAccessible(true);art[0]=(View)field.get(view.getTag());}catch(Exception e){throw new RuntimeException(e);}}else art[0]=artwork(view);check(art[0]!=null&&art[0].getWidth()>0&&art[0].getHeight()>0,"Artwork view for "+id);});
+        if(visited.add(id)){thumbnail(art[0],id);rendered++;}
+        if(list){View[] option={null};main(()->{try{Field field=view.getTag().getClass().getDeclaredField("options");field.setAccessible(true);option[0]=(View)field.get(view.getTag());}catch(Exception e){throw new RuntimeException(e);}});main(()->option[0].performClick());String title=value(games.get(id),"getDisplayName");View window=menuWindow(title);check(window!=null,"List options bound to "+id);menus++;closeMenu(window);}
+        else menu(view,id);
+    }
+    void grid(Set<String> expected,String name)throws Exception{Map<String,List<View>>[] items=new Map[]{null};main(()->items[0]=tags("game_card:"));check(items[0].keySet().equals(expected),"Exact game membership in "+name+" expected="+expected+" actual="+items[0].keySet());checkDragonOrder(items[0].keySet());for(String id:expected){check(items[0].get(id).size()==1,"One card per game in "+name+": "+id);card(items[0].get(id).get(0),id,false);}pages.put(new JSONObject().put("page",name).put("games",expected.size()));}
+    void checkDragonOrder(Set<String> actual){List<String> expected=new ArrayList<>(),seen=new ArrayList<>();for(String id:Arrays.asList("dragon_warrior_i_ii","dragon_warrior_iii","dragon_quest_iv","dragon_quest_v_ps2"))if(actual.contains(id))expected.add(id);for(String id:actual)if(expected.contains(id))seen.add(id);check(seen.equals(expected),"Dragon Quest series order I&II, III, IV, V: "+seen);}
+    void openFolder(View tile,String id)throws Exception {laidOut(tile);main(()->tile.requestRectangleOnScreen(new Rect(0,0,tile.getWidth(),tile.getHeight()),true));Thread.sleep(16);main(()->{Rect visible=new Rect();check(tile.getGlobalVisibleRect(visible),"Family reachable by scrolling: "+id);check(visible.width()>=tile.getWidth()-3,"Family has no horizontal clipping: "+id);check(visible.height()>=tile.getHeight()-3,"Whole family tile can be scrolled into view: "+id);check(tile.performClick(),"Family navigation works: "+id);});}
+    void familyGrid(Set<String> expected,String page)throws Exception{Map<String,List<View>>[] items=new Map[]{null};main(()->items[0]=tags("game_family:"));check(items[0].keySet().equals(expected),"Exact family membership in "+page+" expected="+expected+" actual="+items[0].keySet());for(String id:expected)check(items[0].get(id).size()==1,"One folder per family: "+id);}
+    void systemsRow()throws Exception {
+        Map<String,List<View>> cards=tags("system_card:");check(cards.keySet().equals(bySystem.keySet()),"All five system cards in the home row");check(cards.size()==5,"Five visible system cards");List<Rect> bounds=new ArrayList<>();JSONArray proof=new JSONArray();int[] top={Integer.MIN_VALUE};
+        for(String id:cards.keySet()){check(cards.get(id).size()==1,"One system card "+id);View card=cards.get(id).get(0);laidOut(card);main(()->{check(card.hasOnClickListeners(),"System tap handler "+id);check(card.getParent() instanceof GridLayout&&((GridLayout)card.getParent()).getColumnCount()==5,"Five-column system grid");Rect visible=new Rect();check(card.getGlobalVisibleRect(visible),"Visible system card "+id);check(visible.width()>=card.getWidth()-1&&visible.height()>=card.getHeight()-1,"Whole system card visible "+id);check(card.getWidth()>=48*activity.getResources().getDisplayMetrics().density,"System touch width "+id);if(top[0]==Integer.MIN_VALUE)top[0]=visible.top;check(Math.abs(top[0]-visible.top)<=1,"All five systems share one row");for(Rect previous:bounds)check(!Rect.intersects(previous,visible),"System cards do not overlap "+id);bounds.add(new Rect(visible));
+                LinearLayout layout=(LinearLayout)card;check(layout.getChildCount()>=3,"Artwork and game count preserved "+id);ImageView art=(ImageView)layout.getChildAt(0);check(art.getScaleType()==ImageView.ScaleType.FIT_CENTER&&art.getScaleX()==1f&&art.getScaleY()==1f,"Uncropped system artwork "+id);android.graphics.drawable.Drawable drawable=art.getDrawable();check(drawable!=null&&drawable.getIntrinsicWidth()>0&&drawable.getIntrinsicHeight()>0,"Original system artwork available "+id);RectF content=new RectF(0,0,drawable.getIntrinsicWidth(),drawable.getIntrinsicHeight());art.getImageMatrix().mapRect(content);int[] point=new int[2];art.getLocationOnScreen(point);content.offset(point[0]+art.getPaddingLeft(),point[1]+art.getPaddingTop());check(content.left>=visible.left-1&&content.right<=visible.right+1&&content.top>=visible.top-1&&content.bottom<=visible.bottom+1,"Artwork fits inside its system card "+id);
+                TextView count=(TextView)layout.getChildAt(layout.getChildCount()-1);String expected=bySystem.get(id).values().stream().mapToInt(Set::size).sum()+" "+(bySystem.get(id).values().stream().mapToInt(Set::size).sum()==1?"game":"games");check(count.getVisibility()==View.VISIBLE&&expected.equals(count.getText().toString()),"Correct visible system game count "+id);Rect countRect=new Rect();check(count.getGlobalVisibleRect(countRect)&&countRect.height()>=count.getHeight()-1,"Whole game count visible "+id);check(count.getLayout()!=null&&count.getLayout().getEllipsisCount(0)==0,"Untruncated game count "+id);check(content.bottom<=countRect.top+1,"Artwork does not overlap game count "+id);
+                if(id.equals("nes")&&drawable instanceof android.graphics.drawable.BitmapDrawable){Bitmap nes=((android.graphics.drawable.BitmapDrawable)drawable).getBitmap();int opaque=0,dark=0;for(int y=0;y<nes.getHeight();y++)for(int x=0;x<nes.getWidth();x++){int c=nes.getPixel(x,y);if(Color.alpha(c)>0){opaque++;if(Math.max(Color.red(c),Math.max(Color.green(c),Color.blue(c)))<100)dark++;}}check(opaque>0&&opaque<nes.getWidth()*nes.getHeight()&&dark>0,"Original NES console colors and transparent exterior preserved");}
+                try{proof.put(new JSONObject().put("system",id).put("left",visible.left).put("top",visible.top).put("right",visible.right).put("bottom",visible.bottom).put("count",expected));}catch(Exception error){throw new RuntimeException(error);}
+            });}
+        pages.put(new JSONObject().put("page","systems-row").put("systems",proof));
+    }
+    void inventory()throws Exception{
+        Object registry=registry("GameRegistry");List<?> profiles=(List<?>)registry.getClass().getMethod("getGames").invoke(registry);
+        for(Object game:profiles){String id=value(game,"getId"),category=value(game,"getCategoryId"),system=value(game,"getSystemId");check(!games.containsKey(id),"Unique catalog ID "+id);games.put(id,game);byFamily.computeIfAbsent(category,k->new LinkedHashSet<>()).add(id);bySystem.computeIfAbsent(system,k->new TreeMap<>()).computeIfAbsent(category,k->new LinkedHashSet<>()).add(id);}
+        int expectedGames=Integer.parseInt(args.getString("expectedGames","66")),expectedSystems=Integer.parseInt(args.getString("expectedSystems","4"));
+        check(games.size()==expectedGames,"All "+expectedGames+" catalog profiles");check(byFamily.size()==Integer.parseInt(args.getString("expectedFamilies","12")),"All expected game families");check(bySystem.size()==expectedSystems,"All "+expectedSystems+" platforms");
+    }
+    @Override public void onCreate(Bundle args){this.args=args;super.onCreate(args);start();}
+    @Override public void onStart(){Context context=getTargetContext();SharedPreferences prefs=context.getSharedPreferences("pixelnavigator_settings",0);if(args.containsKey("selectTheme")){String selected=args.getString("selectTheme");Bundle outcome=new Bundle();if(!Arrays.asList("systems","families","clean","list","list_clean").contains(selected)){outcome.putString("stream","FAIL invalid theme");finish(Activity.RESULT_CANCELED,outcome);return;}prefs.edit().putString("library_theme",selected).commit();outcome.putString("stream","Selected "+selected+" for review\n");finish(Activity.RESULT_OK,outcome);return;}Object oldTheme=prefs.getAll().get("library_theme"),oldAuto=prefs.getAll().get("quick_launch"),oldCounts=prefs.getAll().get("hide_game_count");Bundle result=new Bundle();int status=Activity.RESULT_CANCELED;
+        try{
+            theme=args.getString("theme","systems");display=Integer.parseInt(args.getString("display","0"));loader=context.getClassLoader();folder=new File(context.getExternalFilesDir(null),"theme-catalog-audit/"+theme+"-"+display);check(folder.isDirectory()||folder.mkdirs(),"Proof directory");inventory();prefs.edit().putString("library_theme",theme).putBoolean("quick_launch",false).putBoolean("hide_game_count",false).commit();Intent intent=new Intent().setClassName(context.getPackageName(),"com.chimeragaming.pixelnavigator.MainActivity").addFlags(Intent.FLAG_ACTIVITY_NEW_TASK|Intent.FLAG_ACTIVITY_MULTIPLE_TASK);ActivityOptions options=ActivityOptions.makeBasic();options.setLaunchDisplayId(display);activity=startActivitySync(intent,options.toBundle());shell();check(activity.getDisplay().getDisplayId()==display,"Correct display");sheet=Bitmap.createBitmap(1200,((games.size()+5)/6)*205,Bitmap.Config.ARGB_8888);sheetCanvas=new Canvas(sheet);sheetCanvas.drawColor(Color.rgb(2,7,17));Thread.sleep(100);screenshot("home");
+            if(theme.equals("systems")){
+                systemsRow();
+                Object systems=registry("SystemRegistry");List<?> profiles=(List<?>)systems.getClass().getMethod("getSystems").invoke(systems);Set<String> seenSystems=new LinkedHashSet<>();
+                for(Object system:profiles){String systemId=value(system,"getId");seenSystems.add(systemId);shell();View[] systemTile={null};main(()->systemTile[0]=tags("system_card:").get(systemId).get(0));laidOut(systemTile[0]);main(()->check(systemTile[0].performClick(),"System card navigation "+systemId));familyGrid(bySystem.get(systemId).keySet(),systemId);Thread.sleep(50);screenshot("families-"+systemId);for(String family:bySystem.get(systemId).keySet()){showGames(system,null);View[] tile={null};main(()->tile[0]=tags("game_family:").get(family).get(0));openFolder(tile[0],family);grid(bySystem.get(systemId).get(family),systemId+"/"+family);}}check(seenSystems.equals(bySystem.keySet()),"Systems cover every platform");
+            }else if(theme.equals("families")||theme.equals("clean")){
+                familyGrid(byFamily.keySet(),"global hub");for(String family:byFamily.keySet()){shell();View[] tile={null};main(()->tile[0]=tags("game_family:").get(family).get(0));openFolder(tile[0],family);grid(byFamily.get(family),family);}
+            }else{
+                ListView[] list={null};main(()->list[0]=(ListView)tagged("game_list_rows"));check(list[0]!=null,"List exists");Set<String> actual=new LinkedHashSet<>();for(int i=0;i<list[0].getCount();i++){Object row=list[0].getAdapter().getItem(i);Field id=row.getClass().getDeclaredField("id");id.setAccessible(true);check(actual.add((String)id.get(row)),"Unique list row ID");}check(actual.equals(games.keySet()),"Exact full list catalog");checkDragonOrder(actual);
+                for(int i=0;i<list[0].getCount();i++){final int position=i;View[] row={null};main(()->list[0].setSelection(position));Thread.sleep(16);main(()->row[0]=list[0].getChildAt(position-list[0].getFirstVisiblePosition()));check(row[0]!=null,"Scrolled list row "+position);Object data=list[0].getAdapter().getItem(i);Field id=data.getClass().getDeclaredField("id");id.setAccessible(true);card(row[0],(String)id.get(data),true);}pages.put(new JSONObject().put("page","list").put("games",actual.size()));
+            }
+            check(visited.equals(games.keySet()),"Every catalog game rendered and reachable");check(rendered==games.size()&&menus==games.size(),"All catalog games and menus checked");check(theme.equals(prefs.getString("library_theme","")),"Theme preserved through every game menu");write(sheet,"all-game-covers");sheet.recycle();sheet=null;JSONObject systems=new JSONObject();for(String id:bySystem.keySet()){JSONObject families=new JSONObject();for(String family:bySystem.get(id).keySet())families.put(family,bySystem.get(id).get(family).size());systems.put(id,families);}JSONObject report=new JSONObject().put("passed",true).put("theme",theme).put("display",display).put("checks",checks).put("gameCards",rendered).put("menus",menus).put("catalogIds",new JSONArray(games.keySet())).put("systems",systems).put("pages",pages).put("emulatorLaunches",0);try(FileOutputStream out=new FileOutputStream(new File(folder,"report.json"))){out.write(report.toString(2).getBytes("UTF-8"));}main(activity::finish);status=Activity.RESULT_OK;result.putString("stream","PASS "+theme+" display "+display+": "+checks+" checks, "+rendered+" games, "+menus+" menus\n");
+        }catch(Throwable error){result.putString("stream","FAIL "+theme+" display "+display+" after "+checks+" checks, game "+rendered+": "+android.util.Log.getStackTraceString(error));}
+        finally{SharedPreferences.Editor edit=prefs.edit();if(oldTheme==null)edit.remove("library_theme");else edit.putString("library_theme",(String)oldTheme);if(oldAuto==null)edit.remove("quick_launch");else edit.putBoolean("quick_launch",(Boolean)oldAuto);if(oldCounts==null)edit.remove("hide_game_count");else edit.putBoolean("hide_game_count",(Boolean)oldCounts);edit.commit();if(sheet!=null)sheet.recycle();}finish(status,result);
+    }
+}

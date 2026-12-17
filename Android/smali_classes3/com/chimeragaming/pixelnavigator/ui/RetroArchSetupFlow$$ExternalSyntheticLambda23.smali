@@ -1,0 +1,60 @@
+.class public final synthetic Lcom/chimeragaming/pixelnavigator/ui/RetroArchSetupFlow$$ExternalSyntheticLambda23;
+.super Ljava/lang/Object;
+.source "D8$$SyntheticClass"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic f$0:Landroid/app/Activity;
+
+.field public final synthetic f$1:Lcom/chimeragaming/pixelnavigator/ui/RetroArchSetupFlow$State;
+
+.field public final synthetic f$2:J
+
+.field public final synthetic f$3:Lcom/chimeragaming/pixelnavigator/ui/RetroArchSetupFlow$Target;
+
+.field public final synthetic f$4:Lcom/chimeragaming/pixelnavigator/ui/RetroArchSetupConnection$Verification;
+
+
+# direct methods
+.method public synthetic constructor <init>(Landroid/app/Activity;Lcom/chimeragaming/pixelnavigator/ui/RetroArchSetupFlow$State;JLcom/chimeragaming/pixelnavigator/ui/RetroArchSetupFlow$Target;Lcom/chimeragaming/pixelnavigator/ui/RetroArchSetupConnection$Verification;)V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/chimeragaming/pixelnavigator/ui/RetroArchSetupFlow$$ExternalSyntheticLambda23;->f$0:Landroid/app/Activity;
+
+    iput-object p2, p0, Lcom/chimeragaming/pixelnavigator/ui/RetroArchSetupFlow$$ExternalSyntheticLambda23;->f$1:Lcom/chimeragaming/pixelnavigator/ui/RetroArchSetupFlow$State;
+
+    iput-wide p3, p0, Lcom/chimeragaming/pixelnavigator/ui/RetroArchSetupFlow$$ExternalSyntheticLambda23;->f$2:J
+
+    iput-object p5, p0, Lcom/chimeragaming/pixelnavigator/ui/RetroArchSetupFlow$$ExternalSyntheticLambda23;->f$3:Lcom/chimeragaming/pixelnavigator/ui/RetroArchSetupFlow$Target;
+
+    iput-object p6, p0, Lcom/chimeragaming/pixelnavigator/ui/RetroArchSetupFlow$$ExternalSyntheticLambda23;->f$4:Lcom/chimeragaming/pixelnavigator/ui/RetroArchSetupConnection$Verification;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 6
+
+    .line 0
+    iget-object v0, p0, Lcom/chimeragaming/pixelnavigator/ui/RetroArchSetupFlow$$ExternalSyntheticLambda23;->f$0:Landroid/app/Activity;
+
+    iget-object v1, p0, Lcom/chimeragaming/pixelnavigator/ui/RetroArchSetupFlow$$ExternalSyntheticLambda23;->f$1:Lcom/chimeragaming/pixelnavigator/ui/RetroArchSetupFlow$State;
+
+    iget-wide v2, p0, Lcom/chimeragaming/pixelnavigator/ui/RetroArchSetupFlow$$ExternalSyntheticLambda23;->f$2:J
+
+    iget-object v4, p0, Lcom/chimeragaming/pixelnavigator/ui/RetroArchSetupFlow$$ExternalSyntheticLambda23;->f$3:Lcom/chimeragaming/pixelnavigator/ui/RetroArchSetupFlow$Target;
+
+    iget-object v5, p0, Lcom/chimeragaming/pixelnavigator/ui/RetroArchSetupFlow$$ExternalSyntheticLambda23;->f$4:Lcom/chimeragaming/pixelnavigator/ui/RetroArchSetupConnection$Verification;
+
+    invoke-static/range {v0 .. v5}, Lcom/chimeragaming/pixelnavigator/ui/RetroArchSetupFlow;->lambda$verifySession$28(Landroid/app/Activity;Lcom/chimeragaming/pixelnavigator/ui/RetroArchSetupFlow$State;JLcom/chimeragaming/pixelnavigator/ui/RetroArchSetupFlow$Target;Lcom/chimeragaming/pixelnavigator/ui/RetroArchSetupConnection$Verification;)V
+
+    return-void
+.end method

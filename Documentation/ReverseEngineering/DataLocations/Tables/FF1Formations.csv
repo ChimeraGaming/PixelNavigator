@@ -1,0 +1,370 @@
+Formation ID,Configuration,Flee disabled,Monster groups (stored min-max)
+0,0,0,21 Skeleton 0-1; 0 Goblin 3-5
+1,0,0,21 Skeleton 2-7
+2,0,0,1 Goblin Guard 1-3; 2 Wolf 0-2; 3 Warg Wolf 0-2; 0 Goblin 0-2
+3,0,0,2 Wolf 1-2; 3 Warg Wolf 0-0
+4,0,0,43 Zombie 2-5; 21 Skeleton 0-2
+5,0,0,73 Black Widow 1-2; 69 Green Slime 0-0
+6,2,0,116 Crazy Horse 1-1
+7,0,0,23 Gigas Worm 1-2; 27 Ogre 0-0
+8,0,0,44 Ghoul 1-1; 43 Zombie 0-2
+9,2,0,9 Hill Gigas 0-0; 6 Lizard 1-1
+10,0,0,39 Shadow 2-4
+11,0,0,3 Warg Wolf 2-5; 2 Wolf 0-3
+12,2,0,27 Ogre 1-2; 25 Hyenadon 0-0
+13,0,0,30 Cobra 1-2
+14,1,0,1 Goblin Guard 0-5; 4 Werewolf 1-3; 9 Hill Gigas 0-2; 6 Lizard 0-2
+15,0,0,45 Ghast 1-4; 43 Zombie 0-3
+16,0,0,62 Gargoyle 2-3
+17,0,0,4 Werewolf 3-6; 3 Warg Wolf 0-0
+18,0,0,73 Black Widow 0-3; 74 Tarantula 1-4
+19,2,0,28 Ogre Chief 1-1; 27 Ogre 1-2
+20,0,0,69 Green Slime 1-3; 74 Tarantula 0-2
+21,0,0,31 Anaconda 2-6; 33 Scorpion 0-0
+22,0,0,81 Cockatrice 2-6; 79 Mummy 0-0
+23,2,0,56 Ankheg 1-4
+24,0,0,40 Wraith 2-6; 41 Specter 0-0
+25,2,0,59 Sabertooth 0-0; 58 Lesser Tiger 1-3
+26,0,0,33 Scorpion 1-3
+27,2,0,37 Troll 1-2; 35 Minotaur 0-1
+28,0,1,103 Piscodemon 2-4
+29,0,0,79 Mummy 2-5; 80 King Mummy 0-0
+30,2,0,9 Hill Gigas 1-2
+31,2,0,9 Hill Gigas 1-2; 6 Lizard 0-3
+32,0,0,90 White Croc 1-3
+33,2,1,64 Earth Elemental 1-1
+34,2,1,26 Hellhound 0-1; 29 Ogre Mage 1-2
+35,0,0,82 Pyrolisk 2-5
+36,2,0,94 Fire Hydra 1-1
+37,2,0,91 Ochu 1-3; 87 Piranha 0-0
+38,2,0,11 Fire Gigas 1-2; 7 Fire Lizard 0-0
+39,2,1,65 Fire Elemental 1-2
+40,2,0,49 Lava Worm 1-1
+41,2,0,7 Fire Lizard 1-1
+42,2,0,67 Red Dragon 1-1
+43,0,0,22 Bloodbones 1-1; 21 Skeleton 2-4; 24 Crawler 1-1
+44,0,0,41 Specter 1-4; 60 Vampire 0-2; 46 Wight 0-4; 22 Bloodbones 0-6
+45,0,0,5 Winter Wolf 3-7
+46,1,1,10 Ice Gigas 1-2; 5 Winter Wolf 0-2
+47,0,0,114 Dark Wizard 1-3
+48,2,0,66 White Dragon 1-2
+49,2,0,57 Remorazz 1-1
+50,2,1,36 Minotaur Zombie 1-3; 37 Troll 0-0
+51,0,0,54 Weretiger 1-3; 55 Rakshasa 1-3
+52,0,0,52 Medusa 2-5; 59 Sabertooth 0-0
+53,1,0,104 Mindflayer 1-4; 108 Clay Golem 0-1
+54,2,0,75 Manticore 1-3
+55,2,0,84 Wyrm 1-3
+56,1,0,178 Dark Elemental 1-3; 184 Death Elemental 0-8
+57,0,0,54 Weretiger 2-4; 59 Sabertooth 0-0
+58,2,0,147 Elm Gigas 1-1; 8 Basilisk 1-3
+59,2,0,101 Chimera 1-2
+60,2,0,48 Sand Worm 1-2
+61,2,0,85 Allosaurus 1-1; 83 Wyvern 0-0
+62,2,0,86 Tyrannosaur 1-2; 85 Allosaurus 0-2
+63,2,0,108 Clay Golem 1-4
+64,0,0,53 Earth Medusa 1-4
+65,5,0,169 Pharaoh 0-2; 189 Reaper 1-4; 194 Revenant 0-3; 170 Bonesnatch 0-3
+66,1,0,38 Sea Troll 1-2; 34 Sea Scorpion 1-3
+67,0,0,34 Sea Scorpion 2-6
+68,1,0,34 Sea Scorpion 1-6; 32 Sea Snake 2-5; 38 Sea Troll 2-2
+69,1,0,14 Sahagin Prince 0-1; 18 White Shark 1-2
+70,1,1,42 Ghost 2-6; 51 Death Eye 1-2; 50 Evil Eye 0-1
+71,1,0,99 Water Naga 1-2; 97 Water Elemental 0-2
+72,2,0,20 Deepeyes 1-2; 18 White Shark 0-1
+73,0,1,97 Water Elemental 1-3
+74,5,0,81 Cockatrice 0-8; 82 Pyrolisk 0-8; 80 King Mummy 1-5; 79 Mummy 0-8
+75,2,1,68 Dragon Zombie 1-2
+76,0,0,95 Guardian 2-5; 96 Soldier 0-0
+77,0,0,111 Black Knight 2-5
+78,2,1,107 Blue Dragon 1-1
+79,1,0,117 Nightmare 1-3; 82 Pyrolisk 3-6
+80,0,0,72 Black Flan 3-6
+81,0,0,98 Air Elemental 2-4
+82,1,0,100 Spirit Naga 1-2; 98 Air Elemental 0-2
+83,1,0,61 Vampire Lord 2-4; 100 Spirit Naga 0-2
+84,1,0,112 Death Knight 1-1; 117 Nightmare 1-2
+85,2,0,101 Chimera 1-2; 102 Rhyos 1-2
+86,1,0,118 WarMECH 0-2; 193 Prototype 1-3
+87,2,1,47 Purple Worm 1-2
+88,2,0,109 Stone Golem 1-2
+89,2,1,106 Green Dragon 1-2
+90,2,0,18 White Shark 1-1; 17 Shark 0-3
+91,1,0,12 Sahagin 0-6; 13 Sahagin Chief 0-0; 19 Bigeyes 1-2
+92,0,0,16 Buccaneer 1-5; 17 Shark 0-0
+93,2,0,19 Bigeyes 1-2; 17 Shark 0-2
+94,1,0,17 Shark 1-1; 13 Sahagin Chief 0-1
+95,2,0,93 Hydra 1-2
+96,2,0,93 Hydra 1-2; 91 Ochu 0-2
+97,1,0,38 Sea Troll 1-2; 32 Sea Snake 0-2; 34 Sea Scorpion 0-2
+98,1,0,93 Hydra 0-1; 91 Ochu 0-1; 89 Crocodile 2-4
+99,2,0,37 Troll 1-2
+100,2,0,35 Minotaur 1-2
+101,0,0,88 Red Piranha 2-5; 87 Piranha 0-7
+102,0,0,74 Tarantula 1-2; 73 Black Widow 0-2; 69 Green Slime 0-1; 70 Gray Ooze 0-1
+103,1,0,54 Weretiger 1-3; 59 Sabertooth 0-2; 58 Lesser Tiger 0-2
+104,0,0,61 Vampire Lord 0-2; 60 Vampire 2-6
+105,2,1,50 Evil Eye 1-2
+106,0,0,63 Horned Devil 2-5
+107,0,0,70 Gray Ooze 1-3
+108,0,0,104 Mindflayer 1-2; 103 Piscodemon 0-3
+109,2,0,26 Hellhound 1-2
+110,2,0,29 Ogre Mage 1-1; 28 Ogre Chief 1-1; 25 Hyenadon 0-7
+111,2,0,76 Sphinx 1-2
+112,2,0,83 Wyvern 1-3
+113,2,0,78 Desert Baretta 1-1
+114,0,0,32 Sea Snake 2-4
+115,3,1,120 Lich 1-1
+116,3,1,122 Marilith 1-1
+117,3,1,124 Kraken 1-1
+118,3,1,126 Tiamat 1-1
+119,3,1,125 Tiamat 1-1
+120,3,1,123 Kraken 1-1
+121,3,1,121 Marilith 1-1
+122,3,1,119 Lich 1-1
+123,3,1,127 Chaos 1-1
+124,1,1,60 Vampire 1-1
+125,4,1,113 Astos 1-1
+126,0,1,16 Buccaneer 2-3; 15 Pirate 9-9
+127,4,1,105 Garland 1-1
+128,0,0,1 Goblin Guard 0-4; 0 Goblin 1-5; 21 Skeleton 0-3
+129,0,0,21 Skeleton 3-5; 24 Crawler 0-2
+130,0,0,1 Goblin Guard 1-3; 2 Wolf 0-0
+131,0,0,2 Wolf 4-6; 3 Warg Wolf 0-1
+132,0,0,43 Zombie 2-3; 44 Ghoul 2-4
+133,0,0,73 Black Widow 0-0; 69 Green Slime 2-4
+134,2,0,116 Crazy Horse 2-4
+135,1,0,23 Gigas Worm 1-3; 27 Ogre 1-1
+136,0,0,44 Ghoul 2-5; 45 Ghast 0-4
+137,2,0,9 Hill Gigas 1-3; 6 Lizard 0-2
+138,0,0,39 Shadow 3-7
+139,0,0,3 Warg Wolf 4-8; 2 Wolf 0-0
+140,2,0,25 Hyenadon 1-2; 27 Ogre 0-3
+141,0,0,30 Cobra 3-7
+142,0,0,1 Goblin Guard 2-5; 4 Werewolf 0-2
+143,0,0,46 Wight 2-5; 45 Ghast 2-5
+144,0,0,62 Gargoyle 3-8
+145,0,0,4 Werewolf 2-5; 3 Warg Wolf 0-5
+146,0,0,71 Ochre Jelly 2-5; 74 Tarantula 0-5
+147,2,0,28 Ogre Chief 1-4; 27 Ogre 0-2
+148,0,0,74 Tarantula 4-8
+149,0,0,31 Anaconda 2-6; 33 Scorpion 0-4
+150,5,0,81 Cockatrice 0-4; 80 King Mummy 0-1; 79 Mummy 1-5
+151,2,0,56 Ankheg 1-6
+152,0,0,40 Wraith 2-6; 41 Specter 0-4
+153,2,0,59 Sabertooth 1-3; 58 Lesser Tiger 0-2
+154,1,0,33 Scorpion 2-6; 35 Minotaur 1-2
+155,2,0,37 Troll 1-2; 35 Minotaur 0-2
+156,0,1,103 Piscodemon 3-7
+157,0,0,79 Mummy 3-7; 80 King Mummy 1-1
+158,2,0,9 Hill Gigas 2-4
+159,2,0,9 Hill Gigas 1-4; 6 Lizard 1-1
+160,1,0,99 Water Naga 2-2; 42 Ghost 2-6
+161,2,1,64 Earth Elemental 2-4
+162,2,1,26 Hellhound 1-3; 29 Ogre Mage 0-2
+163,2,0,100 Spirit Naga 0-2; 99 Water Naga 1-2
+164,2,0,94 Fire Hydra 4-4
+165,1,0,114 Dark Wizard 1-2; 115 Dark Fighter 1-2; 112 Death Knight 1-2; 111 Black Knight 1-3
+166,2,0,11 Fire Gigas 1-2; 7 Fire Lizard 0-4
+167,2,1,65 Fire Elemental 3-4
+168,2,0,49 Lava Worm 2-4
+169,1,0,149 Unicorn 0-3; 86 Tyrannosaur 0-3; 167 Duel Knight 0-5; 145 Devil Wizard 2-4
+170,2,0,67 Red Dragon 1-1; 7 Fire Lizard 0-1; 67 Red Dragon 0-4; 7 Fire Lizard 3-3
+171,0,0,60 Vampire 0-1; 22 Bloodbones 3-9; 46 Wight 0-3
+172,0,0,60 Vampire 0-1; 41 Specter 2-5
+173,0,0,5 Winter Wolf 4-7
+174,1,1,10 Ice Gigas 2-2; 5 Winter Wolf 2-6
+175,0,0,115 Dark Fighter 1-3; 114 Dark Wizard 2-3
+176,2,0,66 White Dragon 3-4
+177,2,0,57 Remorazz 1-2
+178,2,1,36 Minotaur Zombie 1-4; 37 Troll 0-2
+179,0,0,55 Rakshasa 3-7; 52 Medusa 0-5
+180,1,0,52 Medusa 3-6; 59 Sabertooth 1-2
+181,1,0,104 Mindflayer 1-6; 108 Clay Golem 1-2
+182,2,0,75 Manticore 3-4
+183,2,0,84 Wyrm 1-2; 83 Wyvern 1-3
+184,2,0,77 Baretta 2-4
+185,1,0,54 Weretiger 3-6; 59 Sabertooth 1-2
+186,2,0,8 Basilisk 2-4
+187,1,0,65 Fire Elemental 0-2; 64 Earth Elemental 0-2; 97 Water Elemental 1-4; 98 Air Elemental 1-4
+188,2,0,48 Sand Worm 1-4
+189,2,0,85 Allosaurus 1-2; 83 Wyvern 0-3
+190,2,0,83 Wyvern 1-3; 84 Wyrm 0-5
+191,2,0,108 Clay Golem 1-4; 109 Stone Golem 1-3
+192,0,0,53 Earth Medusa 4-7
+193,2,0,92 Neochu 1-2
+194,1,0,38 Sea Troll 1-2; 34 Sea Scorpion 1-4
+195,0,0,34 Sea Scorpion 3-7
+196,0,0,34 Sea Scorpion 1-5; 32 Sea Snake 0-3
+197,1,0,14 Sahagin Prince 3-6; 18 White Shark 2-2
+198,1,1,42 Ghost 2-5; 51 Death Eye 0-0
+199,1,0,99 Water Naga 1-2; 97 Water Elemental 3-6
+200,2,0,18 White Shark 1-2; 20 Deepeyes 1-2
+201,0,1,97 Water Elemental 3-8
+202,0,0,80 King Mummy 1-3; 79 Mummy 2-6
+203,2,1,68 Dragon Zombie 2-4
+204,0,0,95 Guardian 0-3; 96 Soldier 1-2
+205,0,0,112 Death Knight 0-5; 111 Black Knight 3-9
+206,2,0,158 Blood Tiger 1-2; 175 Poison Naga 0-1; 180 Sekhret 0-1; 151 Mad Ogre 1-2
+207,1,0,117 Nightmare 1-2; 111 Black Knight 1-2
+208,0,0,72 Black Flan 4-8
+209,0,0,98 Air Elemental 3-8
+210,1,0,100 Spirit Naga 0-1; 98 Air Elemental 1-3
+211,1,0,61 Vampire Lord 1-3; 68 Dragon Zombie 1-2
+212,2,0,183 Undergrounder 0-2; 182 Hundlegs 1-2; 176 Earth Plant 0-32; 146 Abyss Worm 2-3
+213,2,0,102 Rhyos 0-1; 101 Chimera 1-4
+214,1,0,118 WarMECH 1-2; 115 Dark Fighter 0-0
+215,2,0,171 Silver Dragon 1-2; 153 Yellow Dragon 0-2; 154 Holy Dragon 0-2; 172 Black Dragon 0-2
+216,2,0,110 Iron Golem 0-1; 109 Stone Golem 2-4; 108 Clay Golem 0-2
+217,2,1,106 Green Dragon 2-4
+218,2,0,99 Water Naga 0-1; 18 White Shark 1-2
+219,0,0,12 Sahagin 3-7; 13 Sahagin Chief 0-2
+220,0,0,16 Buccaneer 0-2; 15 Pirate 2-5
+221,1,0,17 Shark 0-0; 12 Sahagin 4-6
+222,1,0,17 Shark 1-2; 13 Sahagin Chief 0-3
+223,0,0,88 Red Piranha 0-1; 87 Piranha 3-8
+224,0,0,90 White Croc 0-2; 89 Crocodile 1-4
+225,1,0,38 Sea Troll 1-1; 32 Sea Snake 0-3
+226,1,0,91 Ochu 0-2; 93 Hydra 0-2; 89 Crocodile 1-2; 87 Piranha 0-4
+227,2,0,37 Troll 2-4
+228,2,0,35 Minotaur 2-4
+229,1,0,91 Ochu 1-2; 93 Hydra 0-1; 88 Red Piranha 1-2; 87 Piranha 0-4
+230,0,0,74 Tarantula 3-6; 73 Black Widow 0-2
+231,0,0,54 Weretiger 4-7
+232,1,0,160 Bloody Eye 0-3; 157 Death Manticore 0-3; 192 Red Flan 2-6; 168 Squidraken 0-4
+233,2,1,50 Evil Eye 2-4
+234,0,0,63 Horned Devil 3-7
+235,0,0,70 Gray Ooze 4-7
+236,1,0,148 Flare Gigas 0-2; 174 Earth Troll 0-3; 161 Flood Gigas 0-4; 164 Knocker 1-6
+237,2,0,26 Hellhound 3-4
+238,2,0,29 Ogre Mage 1-3; 28 Ogre Chief 0-2
+239,2,0,76 Sphinx 1-4
+240,2,0,83 Wyvern 1-4
+241,2,0,78 Desert Baretta 1-2
+242,0,0,32 Sea Snake 3-6
+243,0,0,73 Black Widow 0-2; 21 Skeleton 1-4
+244,0,0,1 Goblin Guard 0-1; 0 Goblin 0-3; 15 Pirate 2-5
+245,1,0,27 Ogre 1-2; 24 Crawler 0-2
+246,1,0,58 Lesser Tiger 0-1; 3 Warg Wolf 1-2; 2 Wolf 0-4
+247,2,0,28 Ogre Chief 1-1; 27 Ogre 0-2; 25 Hyenadon 0-2
+248,2,0,56 Ankheg 1-1
+249,1,0,71 Ochre Jelly 2-6; 1 Goblin Guard 0-0
+250,0,0,71 Ochre Jelly 1-3; 70 Gray Ooze 0-3; 69 Green Slime 0-3
+251,2,0,8 Basilisk 1-1; 6 Lizard 0-2
+252,1,0,53 Earth Medusa 1-2
+253,1,0,152 Mage Chimera 0-2; 155 Mythril Golem 1-3; 187 Rock Gargoyle 1-4; 162 Poison Eagle 0-4
+254,0,1,14 Sahagin Prince 1-2; 13 Sahagin Chief 8-8
+255,1,0,110 Iron Golem 0-2; 98 Air Elemental 4-9
+256,6,1,128 Echidna 1-1
+257,6,1,129 Cerberus 1-1
+258,6,1,130 Ahriman 1-1
+259,6,1,131 2-Headed Dragon 1-1
+260,6,1,132 Scarmiglione 1-1
+261,6,1,133 Scarmiglione 1-1
+262,6,1,134 Cagnazzo 1-1
+263,6,1,135 Barbariccia 1-1
+264,6,1,136 Rubicante 1-1
+265,6,1,137 Gilgamesh 1-1
+266,6,1,138 Omega 1-1
+267,6,1,139 Shinryu 1-1
+268,6,1,140 Atomos 1-1
+269,6,1,141 Typhon 1-1
+270,6,1,142 Orthros 1-1
+271,6,1,143 Phantom Train 1-1
+272,6,1,144 Death Gaze 1-1
+273,0,0,193 Prototype 2-4
+274,2,0,174 Earth Troll 1-3; 180 Sekhret 0-2
+275,2,0,176 Earth Plant 1-2
+276,2,1,146 Abyss Worm 1-2
+277,2,0,183 Undergrounder 1-2
+278,1,0,150 Yellow Ogre 1-2; 163 Black Goblin 0-4; 161 Flood Gigas 0-3
+279,2,0,150 Yellow Ogre 2-4
+280,2,0,153 Yellow Dragon 1-2
+281,1,1,147 Elm Gigas 1-1; 186 Dark Wolf 0-2
+282,2,0,147 Elm Gigas 1-2
+283,2,0,147 Elm Gigas 2-4
+284,2,0,181 Catoblepas 1-2
+285,2,0,181 Catoblepas 1-3
+286,2,0,156 Killer Shark 0-2; 175 Poison Naga 1-1
+287,2,0,159 Dark Eye 1-2; 156 Killer Shark 0-2
+288,0,0,166 Gloom Widow 1-3
+289,0,0,166 Gloom Widow 2-4
+290,0,0,191 Skuldier 1-3; 166 Gloom Widow 1-3
+291,0,0,166 Gloom Widow 4-8
+292,1,0,188 Sahagin Queen 0-2; 156 Killer Shark 1-2
+293,0,1,188 Sahagin Queen 5-8
+294,0,0,189 Reaper 1-3; 194 Revenant 0-8
+295,0,0,189 Reaper 2-5
+296,0,0,189 Reaper 3-7
+297,2,0,171 Silver Dragon 1-2
+298,2,0,171 Silver Dragon 1-2; 155 Mythril Golem 0-1
+299,0,0,191 Skuldier 2-6
+300,0,0,191 Skuldier 3-5; 161 Flood Gigas 0-2
+301,0,1,168 Squidraken 1-3
+302,0,1,168 Squidraken 2-4
+303,0,1,168 Squidraken 3-7
+304,2,0,180 Sekhret 2-4
+305,2,1,159 Dark Eye 1-1; 175 Poison Naga 0-1; 173 Blue Troll 0-2; 156 Killer Shark 0-1
+306,2,0,178 Dark Elemental 1-2
+307,2,0,178 Dark Elemental 2-4
+308,0,0,165 Desertpede 2-4
+309,0,1,184 Death Elemental 1-3
+310,0,1,184 Death Elemental 3-7
+311,2,0,157 Death Manticore 2-4
+312,0,0,145 Devil Wizard 1-1
+313,0,0,145 Devil Wizard 1-3
+314,2,0,179 Devil Hound 1-2
+315,2,0,179 Devil Hound 1-3; 150 Yellow Ogre 0-2
+316,1,0,167 Duel Knight 0-2; 149 Unicorn 1-2
+317,1,0,179 Devil Hound 1-2; 145 Devil Wizard 0-1; 164 Knocker 0-2; 167 Duel Knight 1-3
+318,0,0,167 Duel Knight 2-5
+319,0,0,164 Knocker 2-5
+320,2,0,151 Mad Ogre 1-3; 150 Yellow Ogre 0-3
+321,0,0,190 Python 2-4
+322,0,0,190 Python 2-6
+323,0,0,190 Python 4-9
+324,2,0,182 Hundlegs 2-4
+325,0,0,162 Poison Eagle 4-9
+326,0,0,169 Pharaoh 1-3
+327,0,0,186 Dark Wolf 2-5
+328,0,0,186 Dark Wolf 3-7
+329,1,0,164 Knocker 0-3; 186 Dark Wolf 1-4; 147 Elm Gigas 0-2; 181 Catoblepas 0-2
+330,0,0,163 Black Goblin 2-8; 164 Knocker 1-3
+331,0,0,191 Skuldier 0-1; 163 Black Goblin 2-6
+332,0,0,163 Black Goblin 3-6; 185 Wild Nakk 0-6
+333,2,1,172 Black Dragon 1-3
+334,2,1,160 Bloody Eye 1-2
+335,2,0,158 Blood Tiger 1-3
+336,2,0,173 Blue Troll 1-5
+337,1,0,173 Blue Troll 1-2; 190 Python 0-5
+338,2,0,148 Flare Gigas 1-4
+339,1,0,118 WarMECH 0-1; 193 Prototype 1-2
+340,1,0,175 Poison Naga 1-2; 184 Death Elemental 0-2
+341,2,0,154 Holy Dragon 2-4
+342,0,0,170 Bonesnatch 1-2; 191 Skuldier 1-5; 161 Flood Gigas 1-3
+343,0,0,170 Bonesnatch 2-4; 191 Skuldier 0-7
+344,0,0,170 Bonesnatch 1-3
+345,0,0,170 Bonesnatch 3-6
+346,2,0,155 Mythril Golem 1-4; 110 Iron Golem 0-2
+347,2,0,152 Mage Chimera 1-3
+348,2,0,177 Yamatano Orochi 1-2
+349,2,0,177 Yamatano Orochi 2-4
+350,0,0,192 Red Flan 2-5; 166 Gloom Widow 0-5
+351,0,0,192 Red Flan 3-8
+352,0,0,194 Revenant 2-5
+353,0,0,189 Reaper 0-1; 194 Revenant 3-7
+354,0,0,187 Rock Gargoyle 2-4
+355,0,0,187 Rock Gargoyle 2-6
+356,0,0,187 Rock Gargoyle 4-9
+357,0,0,185 Wild Nakk 2-6
+358,0,0,185 Wild Nakk 4-8
+359,2,1,67 Red Dragon 1-1
+360,2,1,66 White Dragon 1-1
+361,2,1,106 Green Dragon 1-1
+362,2,1,107 Blue Dragon 1-1
+363,2,1,68 Dragon Zombie 1-1
+364,2,1,153 Yellow Dragon 1-1
+365,2,1,154 Holy Dragon 1-1
+366,2,1,172 Black Dragon 1-1
+367,2,1,171 Silver Dragon 1-1
+368,0,0,169 Pharaoh 1-1

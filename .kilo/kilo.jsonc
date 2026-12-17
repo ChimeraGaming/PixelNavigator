@@ -1,0 +1,16 @@
+{
+  "instructions": [
+    ".kilo/rules/deny-ai.md"
+  ],
+  "permission": {
+    "*": "deny"
+  },
+  "indexing": {
+    "enabled": false
+  },
+  "watcher": {
+    "ignore": [
+      "**"
+    ]
+  }
+}

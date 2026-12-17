@@ -1,0 +1,65 @@
+{
+  "081A95F0": [
+    { "kind": "chest", "x": 256, "y": 264, "itemId": 0, "name": "Chest", "flag": 215, "record": "0808C5CC" }
+  ],
+  "081AACD4": [
+    { "kind": "chest", "x": 536, "y": 72, "itemId": 0, "name": "Chest", "flag": 214, "record": "0808C4A4" }
+  ],
+  "081AF874": [
+    { "kind": "chest", "x": 176, "y": 48, "itemId": 0, "name": "Chest", "flag": 213, "record": "0808C178" }
+  ],
+  "081BE298": [
+    { "kind": "chest", "x": 88, "y": 448, "itemId": 0, "name": "Chest", "flag": 210, "record": "0808AF3C" },
+    { "kind": "chest", "x": 412, "y": 404, "itemId": 0, "name": "Chest", "flag": 211, "record": "0808AF28" },
+    { "kind": "chest", "x": 512, "y": 80, "itemId": 0, "name": "Chest", "flag": 212, "record": "0808AF14" }
+  ],
+  "081CEDA8": [
+    { "kind": "chest", "x": 72, "y": 80, "itemId": 0, "name": "Chest", "flag": 206, "record": "080897FC" },
+    { "kind": "chest", "x": 152, "y": 80, "itemId": 0, "name": "Chest", "flag": 207, "record": "08089810" },
+    { "kind": "chest", "x": 232, "y": 80, "itemId": 0, "name": "Chest", "flag": 208, "record": "08089824" },
+    { "kind": "chest", "x": 312, "y": 80, "itemId": 0, "name": "Chest", "flag": 209, "record": "08089838" }
+  ],
+  "08201B10": [
+    { "kind": "chest", "x": 392, "y": 126, "itemId": 0, "name": "Chest", "flag": 204, "record": "080831BC" }
+  ],
+  "08207A3C": [
+    { "kind": "chest", "x": 80, "y": 248, "itemId": 0, "name": "Chest", "flag": 203, "record": "080823FC" }
+  ],
+  "082190B4": [
+    { "kind": "chest", "x": 96, "y": 44, "itemId": 0, "name": "Chest", "flag": 202, "record": "0807F860" }
+  ],
+  "08232334": [
+    { "kind": "chest", "x": 440, "y": 76, "itemId": 0, "name": "Chest", "flag": 201, "record": "0807C3B4" }
+  ],
+  "08239474": [
+    { "kind": "chest", "x": 184, "y": 56, "itemId": 0, "name": "Chest", "flag": 200, "record": "0807BA24" }
+  ],
+  "0823D894": [
+    { "kind": "chest", "x": 112, "y": 384, "itemId": 0, "name": "Chest", "flag": 199, "record": "0807B1AC" }
+  ],
+  "0824E184": [
+    { "kind": "chest", "x": 44, "y": 288, "itemId": 0, "name": "Chest", "flag": 198, "record": "08079A7C" }
+  ],
+  "0826A778": [
+    { "kind": "chest", "x": 48, "y": 108, "itemId": 0, "name": "Chest", "flag": 197, "record": "0807850C" }
+  ],
+  "08271F10": [
+    { "kind": "chest", "x": 28, "y": 96, "itemId": 0, "name": "Chest", "flag": 196, "record": "080775B4" }
+  ],
+  "08278258": [
+    { "kind": "chest", "x": 48, "y": 104, "itemId": 0, "name": "Chest", "flag": 193, "record": "08076AE0" }
+  ],
+  "08280668": [
+    { "kind": "chest", "x": 112, "y": 288, "itemId": 0, "name": "Chest", "flag": 195, "record": "08076678" }
+  ],
+  "0828196C": [
+    { "kind": "chest", "x": 216, "y": 192, "itemId": 0, "name": "Chest", "flag": 194, "record": "0807656C" }
+  ],
+  "0828A1E4": [
+    { "kind": "chest", "x": 32, "y": 104, "itemId": 0, "name": "Chest", "flag": 192, "record": "08075FE8" }
+  ],
+  "08294968": [
+    { "kind": "chest", "x": 416, "y": 320, "itemId": 49, "name": "1 Ton Armbands", "flag": 4, "record": "080755D4" },
+    { "kind": "chest", "x": 472, "y": 320, "itemId": 83, "name": "1 Ton Boots", "flag": 5, "record": "080755E8" }
+  ]
+}

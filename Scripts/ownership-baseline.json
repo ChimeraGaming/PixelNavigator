@@ -1,0 +1,14 @@
+{
+  "copyright": "Copyright \u00a9 2026 ChimeraGaming. All rights reserved.",
+  "identifier": "ChimeraGaming:PixelNavigator:2026:db15ff38-603f-4a51-8a8e-51425225cb20",
+  "protectedFiles": [
+    {
+      "path": "Android/source/com/chimeragaming/pixelnavigator/ui/Ownership.java",
+      "sha256": "1da8012932f6e4fcd2666099cf4e5f7259a03f868338b3bbf9a204d0846ff719"
+    },
+    {
+      "path": "Assets/app-assets/ownership.json",
+      "sha256": "f45db3533134edcac8d91f5a74fae6a23ae95ad437b524d0c6820f261c13d894"
+    }
+  ]
+}

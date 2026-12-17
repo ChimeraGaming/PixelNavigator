@@ -1,0 +1,358 @@
+{
+  "scope": "Source records and counts; the maintainer confirms existing third-party approvals and attributions are handled. Existing assets, map paths and separate licenses remain unchanged.",
+  "game_asset_groups": [
+    {
+      "game_id": "breath_of_fire_dragon_quarter",
+      "directory": "Assets/app-assets/games/breath_of_fire_dragon_quarter",
+      "files": 1,
+      "bytes": 9558,
+      "rights_status": "Game-derived material; maintainer confirms existing approvals and attributions are handled; separate rights retained."
+    },
+    {
+      "game_id": "breath_of_fire_ii_gba",
+      "directory": "Assets/app-assets/games/breath_of_fire_ii_gba",
+      "files": 5,
+      "bytes": 239617,
+      "rights_status": "Game-derived material; maintainer confirms existing approvals and attributions are handled; separate rights retained."
+    },
+    {
+      "game_id": "breath_of_fire_iii",
+      "directory": "Assets/app-assets/games/breath_of_fire_iii",
+      "files": 184,
+      "bytes": 2943199,
+      "rights_status": "Game-derived material; maintainer confirms existing approvals and attributions are handled; separate rights retained."
+    },
+    {
+      "game_id": "breath_of_fire_iv",
+      "directory": "Assets/app-assets/games/breath_of_fire_iv",
+      "files": 217,
+      "bytes": 2924368,
+      "rights_status": "Game-derived material; maintainer confirms existing approvals and attributions are handled; separate rights retained."
+    },
+    {
+      "game_id": "castlevania_aria_of_sorrow",
+      "directory": "Assets/app-assets/games/castlevania_aria_of_sorrow",
+      "files": 116,
+      "bytes": 104077,
+      "rights_status": "Game-derived material; maintainer confirms existing approvals and attributions are handled; separate rights retained."
+    },
+    {
+      "game_id": "castlevania_circle_of_the_moon",
+      "directory": "Assets/app-assets/games/castlevania_circle_of_the_moon",
+      "files": 258,
+      "bytes": 3304877,
+      "rights_status": "Game-derived material; maintainer confirms existing approvals and attributions are handled; separate rights retained."
+    },
+    {
+      "game_id": "castlevania_harmony_of_dissonance",
+      "directory": "Assets/app-assets/games/castlevania_harmony_of_dissonance",
+      "files": 234,
+      "bytes": 222693,
+      "rights_status": "Game-derived material; maintainer confirms existing approvals and attributions are handled; separate rights retained."
+    },
+    {
+      "game_id": "dragon_ball_z_buus_fury",
+      "directory": "Assets/app-assets/games/dragon_ball_z_buus_fury",
+      "files": 5,
+      "bytes": 5764,
+      "rights_status": "Game-derived material; maintainer confirms existing approvals and attributions are handled; separate rights retained."
+    },
+    {
+      "game_id": "dragon_ball_z_legacy_of_goku",
+      "directory": "Assets/app-assets/games/dragon_ball_z_legacy_of_goku",
+      "files": 3640,
+      "bytes": 3196334,
+      "rights_status": "Game-derived material; maintainer confirms existing approvals and attributions are handled; separate rights retained."
+    },
+    {
+      "game_id": "dragon_ball_z_legacy_of_goku_ii",
+      "directory": "Assets/app-assets/games/dragon_ball_z_legacy_of_goku_ii",
+      "files": 8258,
+      "bytes": 7027583,
+      "rights_status": "Game-derived material; maintainer confirms existing approvals and attributions are handled; separate rights retained."
+    },
+    {
+      "game_id": "golden_sun",
+      "directory": "Assets/app-assets/games/golden_sun",
+      "files": 7,
+      "bytes": 11061306,
+      "rights_status": "Game-derived material; maintainer confirms existing approvals and attributions are handled; separate rights retained."
+    },
+    {
+      "game_id": "mariomon",
+      "directory": "Assets/app-assets/games/mariomon",
+      "files": 3,
+      "bytes": 1043,
+      "rights_status": "Game-derived material; maintainer confirms existing approvals and attributions are handled; separate rights retained."
+    },
+    {
+      "game_id": "mega_man_battle_network",
+      "directory": "Assets/app-assets/games/mega_man_battle_network",
+      "files": 0,
+      "bytes": 0,
+      "rights_status": "Game-derived material; maintainer confirms existing approvals and attributions are handled; separate rights retained."
+    },
+    {
+      "game_id": "mega_man_battle_network_2",
+      "directory": "Assets/app-assets/games/mega_man_battle_network_2",
+      "files": 1,
+      "bytes": 1022,
+      "rights_status": "Game-derived material; maintainer confirms existing approvals and attributions are handled; separate rights retained."
+    },
+    {
+      "game_id": "mega_man_battle_network_5_team_colonel",
+      "directory": "Assets/app-assets/games/mega_man_battle_network_5_team_colonel",
+      "files": 1,
+      "bytes": 920,
+      "rights_status": "Game-derived material; maintainer confirms existing approvals and attributions are handled; separate rights retained."
+    },
+    {
+      "game_id": "metroid_fusion",
+      "directory": "Assets/app-assets/games/metroid_fusion",
+      "files": 2,
+      "bytes": 1228799,
+      "rights_status": "Game-derived material; maintainer confirms existing approvals and attributions are handled; separate rights retained."
+    },
+    {
+      "game_id": "pokemon_clover",
+      "directory": "Assets/app-assets/games/pokemon_clover",
+      "files": 1241,
+      "bytes": 2464016,
+      "rights_status": "Game-derived material; maintainer confirms existing approvals and attributions are handled; separate rights retained."
+    },
+    {
+      "game_id": "pokemon_crown",
+      "directory": "Assets/app-assets/games/pokemon_crown",
+      "files": 302,
+      "bytes": 1365008,
+      "rights_status": "Game-derived material; maintainer confirms existing approvals and attributions are handled; separate rights retained."
+    },
+    {
+      "game_id": "pokemon_dark_rising_1",
+      "directory": "Assets/app-assets/games/pokemon_dark_rising_1",
+      "files": 2,
+      "bytes": 110583,
+      "rights_status": "Game-derived material; maintainer confirms existing approvals and attributions are handled; separate rights retained."
+    },
+    {
+      "game_id": "pokemon_elysium_part_a",
+      "directory": "Assets/app-assets/games/pokemon_elysium_part_a",
+      "files": 413,
+      "bytes": 518247,
+      "rights_status": "Game-derived material; maintainer confirms existing approvals and attributions are handled; separate rights retained."
+    },
+    {
+      "game_id": "pokemon_elysium_part_b",
+      "directory": "Assets/app-assets/games/pokemon_elysium_part_b",
+      "files": 517,
+      "bytes": 667231,
+      "rights_status": "Game-derived material; maintainer confirms existing approvals and attributions are handled; separate rights retained."
+    },
+    {
+      "game_id": "pokemon_evolved",
+      "directory": "Assets/app-assets/games/pokemon_evolved",
+      "files": 824,
+      "bytes": 1061626,
+      "rights_status": "Game-derived material; maintainer confirms existing approvals and attributions are handled; separate rights retained."
+    },
+    {
+      "game_id": "pokemon_gaia",
+      "directory": "Assets/app-assets/games/pokemon_gaia",
+      "files": 2,
+      "bytes": 239000,
+      "rights_status": "Game-derived material; maintainer confirms existing approvals and attributions are handled; separate rights retained."
+    },
+    {
+      "game_id": "pokemon_glazed",
+      "directory": "Assets/app-assets/games/pokemon_glazed",
+      "files": 824,
+      "bytes": 881762,
+      "rights_status": "Game-derived material; maintainer confirms existing approvals and attributions are handled; separate rights retained."
+    },
+    {
+      "game_id": "pokemon_heart_and_soul",
+      "directory": "Assets/app-assets/games/pokemon_heart_and_soul",
+      "files": 4910,
+      "bytes": 7596053,
+      "rights_status": "Game-derived material; maintainer confirms existing approvals and attributions are handled; separate rights retained."
+    },
+    {
+      "game_id": "pokemon_hlw",
+      "directory": "Assets/app-assets/games/pokemon_hlw",
+      "files": 1928,
+      "bytes": 2022517,
+      "rights_status": "Game-derived material; maintainer confirms existing approvals and attributions are handled; separate rights retained."
+    },
+    {
+      "game_id": "pokemon_lazarus",
+      "directory": "Assets/app-assets/games/pokemon_lazarus",
+      "files": 105,
+      "bytes": 40580,
+      "rights_status": "Game-derived material; maintainer confirms existing approvals and attributions are handled; separate rights retained."
+    },
+    {
+      "game_id": "pokemon_odyssey",
+      "directory": "Assets/app-assets/games/pokemon_odyssey",
+      "files": 1377,
+      "bytes": 2185827,
+      "rights_status": "Game-derived material; maintainer confirms existing approvals and attributions are handled; separate rights retained."
+    },
+    {
+      "game_id": "pokemon_odyssey_ii_demo",
+      "directory": "Assets/app-assets/games/pokemon_odyssey_ii_demo",
+      "files": 1152,
+      "bytes": 1452514,
+      "rights_status": "Game-derived material; maintainer confirms existing approvals and attributions are handled; separate rights retained."
+    },
+    {
+      "game_id": "pokemon_palimpsest",
+      "directory": "Assets/app-assets/games/pokemon_palimpsest",
+      "files": 2,
+      "bytes": 87581,
+      "rights_status": "Game-derived material; maintainer confirms existing approvals and attributions are handled; separate rights retained."
+    },
+    {
+      "game_id": "pokemon_radical_red",
+      "directory": "Assets/app-assets/games/pokemon_radical_red",
+      "files": 1228,
+      "bytes": 1505027,
+      "rights_status": "Game-derived material; maintainer confirms existing approvals and attributions are handled; separate rights retained."
+    },
+    {
+      "game_id": "pokemon_soulgold",
+      "directory": "Assets/app-assets/games/pokemon_soulgold",
+      "files": 3974,
+      "bytes": 6219185,
+      "rights_status": "Game-derived material; maintainer confirms existing approvals and attributions are handled; separate rights retained."
+    },
+    {
+      "game_id": "pokemon_unbound",
+      "directory": "Assets/app-assets/games/pokemon_unbound",
+      "files": 9520,
+      "bytes": 10877927,
+      "rights_status": "Game-derived material; maintainer confirms existing approvals and attributions are handled; separate rights retained."
+    },
+    {
+      "game_id": "pokemon_wishes_of_tomorrow",
+      "directory": "Assets/app-assets/games/pokemon_wishes_of_tomorrow",
+      "files": 11475,
+      "bytes": 8132426,
+      "rights_status": "Game-derived material; maintainer confirms existing approvals and attributions are handled; separate rights retained."
+    },
+    {
+      "game_id": "super_mario_bros_deluxe",
+      "directory": "Assets/app-assets/games/super_mario_bros_deluxe",
+      "files": 1,
+      "bytes": 3334024,
+      "rights_status": "Game-derived material; maintainer confirms existing approvals and attributions are handled; separate rights retained."
+    },
+    {
+      "game_id": "zelda_a_link_to_the_past_gba",
+      "directory": "Assets/app-assets/games/zelda_a_link_to_the_past_gba",
+      "files": 1,
+      "bytes": 25772209,
+      "rights_status": "Game-derived material; maintainer confirms existing approvals and attributions are handled; separate rights retained."
+    }
+  ],
+  "boxart_source_records": [
+    {
+      "id": "game_breath_of_fire_gba",
+      "game": "Breath of Fire",
+      "platform": "Game Boy Advance",
+      "region": "North America",
+      "type": "Original box front scan",
+      "sourcePage": "https://gamesdb.launchbox-app.com/games/images/3174-breath-of-fire",
+      "sourceImage": "https://images.launchbox-app.com/690fa41a-53c5-4f72-adee-cb0c9e60bc1c.jpg",
+      "referencePage": "https://gamefaqs.gamespot.com/gba/472722-breath-of-fire/boxes/50849",
+      "resource": "Assets/android-res/drawable-nodpi/game_breath_of_fire_gba.png",
+      "conversion": "JPEG decoded to PNG without resizing or artwork changes",
+      "permission_status": "Maintainer confirms existing approvals and attributions are handled; the source record does not replace separate license terms."
+    },
+    {
+      "id": "game_breath_of_fire_ii_gba",
+      "game": "Breath of Fire II",
+      "platform": "Game Boy Advance",
+      "type": "Owner-supplied box art",
+      "resource": "Assets/android-res/drawable-nodpi/game_breath_of_fire_ii_gba.png",
+      "conversion": "Original PNG, unchanged",
+      "permission_status": "Maintainer confirms existing approvals and attributions are handled; the source record does not replace separate license terms."
+    },
+    {
+      "id": "game_breath_of_fire_dragon_quarter",
+      "game": "Breath of Fire: Dragon Quarter",
+      "platform": "PlayStation 2",
+      "region": "North America",
+      "type": "Original box front scan",
+      "sourcePage": "https://gamesdb.launchbox-app.com/games/images/9265-breath-of-fire-dragon-quarter",
+      "sourceImage": "https://images.launchbox-app.com/ce0fde51-3510-4682-85d9-91fd0769d5f7.jpg",
+      "resource": "Assets/android-res/drawable-nodpi/game_breath_of_fire_dragon_quarter.jpg",
+      "conversion": "Original JPEG, unchanged",
+      "permission_status": "Maintainer confirms existing approvals and attributions are handled; the source record does not replace separate license terms."
+    },
+    {
+      "id": "game_pokemon_crystal_awakening",
+      "game": "Pokémon Crystal Awakening",
+      "type": "Owner-supplied box art",
+      "resource": "Assets/android-res/drawable-nodpi/game_pokemon_crystal_awakening.png",
+      "conversion": "Original PNG, unchanged",
+      "permission_status": "Maintainer confirms existing approvals and attributions are handled; the source record does not replace separate license terms."
+    },
+    {
+      "id": "game_breath_of_fire_iv",
+      "game": "Breath of Fire IV",
+      "type": "Owner-supplied box art",
+      "resource": "Assets/android-res/drawable-nodpi/game_breath_of_fire_iv.png",
+      "conversion": "Original PNG, unchanged",
+      "permission_status": "Maintainer confirms existing approvals and attributions are handled; the source record does not replace separate license terms."
+    },
+    {
+      "id": "game_breath_of_fire_iii",
+      "game": "Breath of Fire III",
+      "type": "Owner-supplied box art",
+      "resource": "Assets/android-res/drawable-nodpi/game_breath_of_fire_iii.png",
+      "conversion": "Original PNG, unchanged",
+      "permission_status": "Maintainer confirms existing approvals and attributions are handled; the source record does not replace separate license terms."
+    },
+    {
+      "id": "game_zelda_oracle_of_seasons",
+      "game": "The Legend of Zelda: Oracle of Seasons",
+      "platform": "Game Boy Color",
+      "region": "North America",
+      "type": "Original box front scan",
+      "sourcePage": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Boxarts/",
+      "sourceImage": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20Oracle%20of%20Seasons%20%28USA%2C%20Australia%29.png",
+      "resource": "Assets/android-res/drawable-nodpi/game_zelda_oracle_of_seasons.png",
+      "conversion": "Original PNG, unchanged",
+      "permission_status": "Maintainer confirms existing approvals and attributions are handled; the source record does not replace separate license terms."
+    },
+    {
+      "id": "game_zelda_oracle_of_ages",
+      "game": "The Legend of Zelda: Oracle of Ages",
+      "platform": "Game Boy Color",
+      "region": "North America",
+      "type": "Original box front scan",
+      "sourcePage": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Boxarts/",
+      "sourceImage": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20Oracle%20of%20Ages%20%28USA%2C%20Australia%29.png",
+      "resource": "Assets/android-res/drawable-nodpi/game_zelda_oracle_of_ages.png",
+      "conversion": "Original PNG, unchanged",
+      "permission_status": "Maintainer confirms existing approvals and attributions are handled; the source record does not replace separate license terms."
+    },
+    {
+      "id": "game_final_fantasy_i_ii_dawn_of_souls_mob22",
+      "game": "Final Fantasy I & II: Dawn of Souls",
+      "platform": "Game Boy Advance",
+      "type": "Owner-supplied box art",
+      "resource": "Assets/app-assets/shared/gba_box_art/final_fantasy_i_ii_dawn_of_souls_mob22.png",
+      "conversion": "Lossless crop [0,23,447,424] removes only blank white outer bands; no resizing; full cover and GBA spine retained",
+      "sha256": "00f35bfb4d60f27bd3c7a6624a8bd73ef337c767a3596d8d55133f73375a02cc",
+      "original": "Assets/source-art/final_fantasy_i_ii_dawn_of_souls_supplied.png",
+      "permission_status": "Maintainer confirms existing approvals and attributions are handled; the source record does not replace separate license terms."
+    }
+  ],
+  "maintainer_confirmation": {
+    "date": "2026-12-06",
+    "confirmed_by": "ChimeraGaming",
+    "statement": "Existing third-party material has been preapproved or its attribution has already been addressed.",
+    "scope": "Existing material; separate upstream licenses and copyright notices remain in effect."
+  }
+}

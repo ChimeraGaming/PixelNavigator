@@ -1,0 +1,14 @@
+.class synthetic Lcom/chimeragaming/pixelnavigator/games/legacy2/Legacy2State$1;
+.super Ljava/lang/Object;
+.source "Legacy2State.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/chimeragaming/pixelnavigator/games/legacy2/Legacy2State;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1008
+    name = null
+.end annotation

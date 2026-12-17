@@ -1,0 +1,9 @@
+{
+  "sessionDefaultSettings": {
+    "autonomyLevel": "off"
+  },
+  "cloudSessionSync": false,
+  "hooks": {
+    "hooksDisabled": true
+  }
+}

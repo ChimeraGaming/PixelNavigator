@@ -1,0 +1,79 @@
+{
+  "romMd5": "2f344190e3c288fea360fa3e13f2c614",
+  "table": 29159620,
+  "palette": 28869032,
+  "width": 32,
+  "height": 32,
+  "records": [
+    {
+      "id": 0,
+      "flag": 2080,
+      "spriteTag": 65520,
+      "graphics": 28869056,
+      "graphicsSha256": "de842d64490039e59e9e3446e76e9a8dd8bf74cf0a11dc74c461d824ec5e2449"
+    },
+    {
+      "id": 1,
+      "flag": 2081,
+      "spriteTag": 65521,
+      "graphics": 28869264,
+      "graphicsSha256": "4a2a4687a22b31663329ccda1e845eaab51afda24013239b750c8fcd93fa6632"
+    },
+    {
+      "id": 2,
+      "flag": 2082,
+      "spriteTag": 65522,
+      "graphics": 28869440,
+      "graphicsSha256": "607d90b6fc257892244fcaab84ea9841dc9c3a81af2ee9dd9ecb45d435e29b76"
+    },
+    {
+      "id": 3,
+      "flag": 2083,
+      "spriteTag": 65523,
+      "graphics": 28869636,
+      "graphicsSha256": "b6b0f9d1bf883cbd1e287b80e72385cc4b8e3fccf9b11f6244226dcbab4c4800"
+    },
+    {
+      "id": 4,
+      "flag": 2084,
+      "spriteTag": 65524,
+      "graphics": 28869828,
+      "graphicsSha256": "a80c64ee2535553aa2d2b71d4c65ab1e016aa13c51a511654bf104e3382cf84c"
+    },
+    {
+      "id": 5,
+      "flag": 2085,
+      "spriteTag": 65525,
+      "graphics": 28870208,
+      "graphicsSha256": "012798e53842b6c5f9f2ddb29e93e885f9e7e67279577d4f6bbef9b4409731e1"
+    },
+    {
+      "id": 6,
+      "flag": 2086,
+      "spriteTag": 65526,
+      "graphics": 28870408,
+      "graphicsSha256": "655e07f07c24502ac2c111367fcea6dfbee730d426a4bf52f70e2c78dbb53788"
+    },
+    {
+      "id": 7,
+      "flag": 2087,
+      "spriteTag": 65527,
+      "graphics": 28870628,
+      "graphicsSha256": "28a4552b576bf8016cb92355736f72d659ae49e029f9cbff5ad60f374b041ba0"
+    },
+    {
+      "id": 8,
+      "flag": 2409,
+      "spriteTag": 65528,
+      "graphics": 28870828,
+      "graphicsSha256": "eb05443a471578aede5737e516e0d1af5f1e4854e8466546f601a447f67498ec"
+    },
+    {
+      "id": 9,
+      "flag": 2410,
+      "spriteTag": 65529,
+      "graphics": 28871044,
+      "graphicsSha256": "5d95b9bf84fb8890ee2d49cfb71528fb832478b9c206d0acf3110846193a95ec"
+    }
+  ]
+}

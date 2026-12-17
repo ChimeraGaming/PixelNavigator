@@ -1,0 +1,590 @@
+{
+  "schema": 1,
+  "source": "IMAGE/SYSTEM/INIT.EMI",
+  "sha256": "20746f89b7c641ca4468c9b663e0f755c509713f892748f812d312447f5fd456",
+  "recordSize": 248,
+  "enemies": [
+    {
+      "id": 0,
+      "name": "Goo Element",
+      "level": 10,
+      "hp": 150
+    },
+    {
+      "id": 1,
+      "name": "Nugget",
+      "level": 2,
+      "hp": 90
+    },
+    {
+      "id": 2,
+      "name": "Rustphage",
+      "level": 12,
+      "hp": 190
+    },
+    {
+      "id": 3,
+      "name": "Duke",
+      "level": 4,
+      "hp": 140
+    },
+    {
+      "id": 4,
+      "name": "Duke Leader",
+      "level": 8,
+      "hp": 200
+    },
+    {
+      "id": 5,
+      "name": "Hychee",
+      "level": 11,
+      "hp": 10
+    },
+    {
+      "id": 6,
+      "name": "Brokenheart",
+      "level": 30,
+      "hp": 200
+    },
+    {
+      "id": 7,
+      "name": "Worker Ant",
+      "level": 8,
+      "hp": 120
+    },
+    {
+      "id": 8,
+      "name": "Worm-Man",
+      "level": 42,
+      "hp": 800
+    },
+    {
+      "id": 9,
+      "name": "Trilizard",
+      "level": 41,
+      "hp": 1200
+    },
+    {
+      "id": 10,
+      "name": "Jack-Box",
+      "level": 17,
+      "hp": 333
+    },
+    {
+      "id": 11,
+      "name": "Bind Spider",
+      "level": 7,
+      "hp": 210
+    },
+    {
+      "id": 12,
+      "name": "Rafflesia",
+      "level": 32,
+      "hp": 400
+    },
+    {
+      "id": 13,
+      "name": "Wonderbox",
+      "level": 7,
+      "hp": 1000
+    },
+    {
+      "id": 14,
+      "name": "Hermit",
+      "level": 9,
+      "hp": 110
+    },
+    {
+      "id": 15,
+      "name": "Zombie",
+      "level": 30,
+      "hp": 1100
+    },
+    {
+      "id": 16,
+      "name": "Buzz",
+      "level": 14,
+      "hp": 240
+    },
+    {
+      "id": 17,
+      "name": "Pandora Box",
+      "level": 7,
+      "hp": 100
+    },
+    {
+      "id": 18,
+      "name": "Petrophage",
+      "level": 24,
+      "hp": 500
+    },
+    {
+      "id": 19,
+      "name": "Skeleton",
+      "level": 30,
+      "hp": 800
+    },
+    {
+      "id": 20,
+      "name": "Guard Ant",
+      "level": 11,
+      "hp": 175
+    },
+    {
+      "id": 21,
+      "name": "FroGressor",
+      "level": 24,
+      "hp": 380
+    },
+    {
+      "id": 22,
+      "name": "Duke Hunter",
+      "level": 7,
+      "hp": 165
+    },
+    {
+      "id": 23,
+      "name": "Duke Magi",
+      "level": 12,
+      "hp": 200
+    },
+    {
+      "id": 24,
+      "name": "Duke Battler",
+      "level": 30,
+      "hp": 380
+    },
+    {
+      "id": 25,
+      "name": "BabyRustphage",
+      "level": 6,
+      "hp": 100
+    },
+    {
+      "id": 26,
+      "name": "Queen Buzz",
+      "level": 24,
+      "hp": 360
+    },
+    {
+      "id": 27,
+      "name": "Deathcow",
+      "level": 22,
+      "hp": 530
+    },
+    {
+      "id": 28,
+      "name": "Capek",
+      "level": 31,
+      "hp": 580
+    },
+    {
+      "id": 29,
+      "name": "Gigantis",
+      "level": 38,
+      "hp": 820
+    },
+    {
+      "id": 30,
+      "name": "Kanaphage",
+      "level": 7,
+      "hp": 120
+    },
+    {
+      "id": 31,
+      "name": "Baphomet",
+      "level": 42,
+      "hp": 900
+    },
+    {
+      "id": 32,
+      "name": "Drillbug",
+      "level": 18,
+      "hp": 310
+    },
+    {
+      "id": 33,
+      "name": "GooPrism",
+      "level": 20,
+      "hp": 200
+    },
+    {
+      "id": 34,
+      "name": "Karel",
+      "level": 41,
+      "hp": 800
+    },
+    {
+      "id": 35,
+      "name": "Buzz Militant",
+      "level": 42,
+      "hp": 600
+    },
+    {
+      "id": 36,
+      "name": "Gargantua",
+      "level": 77,
+      "hp": 1000
+    },
+    {
+      "id": 37,
+      "name": "Pantagruel",
+      "level": 66,
+      "hp": 1000
+    },
+    {
+      "id": 38,
+      "name": "Geegagis",
+      "level": 55,
+      "hp": 1300
+    },
+    {
+      "id": 39,
+      "name": "Deegon",
+      "level": 55,
+      "hp": 1600
+    },
+    {
+      "id": 40,
+      "name": "GarSniper",
+      "level": 22,
+      "hp": 460
+    },
+    {
+      "id": 41,
+      "name": "GarPike",
+      "level": 20,
+      "hp": 480
+    },
+    {
+      "id": 42,
+      "name": "Black Widow",
+      "level": 13,
+      "hp": 280
+    },
+    {
+      "id": 43,
+      "name": "Mahadevan",
+      "level": 66,
+      "hp": 1600
+    },
+    {
+      "id": 44,
+      "name": "Cerebus",
+      "level": 60,
+      "hp": 600
+    },
+    {
+      "id": 45,
+      "name": "SkullDigger",
+      "level": 13,
+      "hp": 450
+    },
+    {
+      "id": 46,
+      "name": "Crushedheart",
+      "level": 38,
+      "hp": 300
+    },
+    {
+      "id": 47,
+      "name": "Nerveman",
+      "level": 58,
+      "hp": 1300
+    },
+    {
+      "id": 48,
+      "name": "GooSapphire",
+      "level": 17,
+      "hp": 280
+    },
+    {
+      "id": 49,
+      "name": "GooRuby",
+      "level": 17,
+      "hp": 280
+    },
+    {
+      "id": 50,
+      "name": "GooKing",
+      "level": 70,
+      "hp": 1200
+    },
+    {
+      "id": 51,
+      "name": "GooPlasma",
+      "level": 17,
+      "hp": 280
+    },
+    {
+      "id": 52,
+      "name": "Bon Appetit",
+      "level": 21,
+      "hp": 40
+    },
+    {
+      "id": 53,
+      "name": "Prima",
+      "level": 31,
+      "hp": 30
+    },
+    {
+      "id": 54,
+      "name": "Lesser Karon",
+      "level": 13,
+      "hp": 300
+    },
+    {
+      "id": 55,
+      "name": "Odd Hychee",
+      "level": 13,
+      "hp": 300
+    },
+    {
+      "id": 56,
+      "name": "Darkstalker",
+      "level": 44,
+      "hp": 500
+    },
+    {
+      "id": 57,
+      "name": "Creepstalker",
+      "level": 33,
+      "hp": 400
+    },
+    {
+      "id": 58,
+      "name": "Aggrosser",
+      "level": 16,
+      "hp": 260
+    },
+    {
+      "id": 59,
+      "name": "Trickster",
+      "level": 16,
+      "hp": 200
+    },
+    {
+      "id": 60,
+      "name": "Duke Lancer",
+      "level": 14,
+      "hp": 220
+    },
+    {
+      "id": 61,
+      "name": "Duke Knight",
+      "level": 60,
+      "hp": 800
+    },
+    {
+      "id": 62,
+      "name": "Duke Battler",
+      "level": 30,
+      "hp": 380
+    },
+    {
+      "id": 63,
+      "name": "LilLanternBat",
+      "level": 3,
+      "hp": 80
+    },
+    {
+      "id": 64,
+      "name": "Lantern Bat",
+      "level": 6,
+      "hp": 120
+    },
+    {
+      "id": 65,
+      "name": "Mama Nugget",
+      "level": 18,
+      "hp": 400
+    },
+    {
+      "id": 66,
+      "name": "DeVolve",
+      "level": 26,
+      "hp": 600
+    },
+    {
+      "id": 67,
+      "name": "Boss Ant",
+      "level": 24,
+      "hp": 520
+    },
+    {
+      "id": 68,
+      "name": "Bandit",
+      "level": 29,
+      "hp": 380
+    },
+    {
+      "id": 69,
+      "name": "RescueMech",
+      "level": 25,
+      "hp": 400
+    },
+    {
+      "id": 70,
+      "name": "Armstrong",
+      "level": 44,
+      "hp": 1000
+    },
+    {
+      "id": 71,
+      "name": "Patroller",
+      "level": 9,
+      "hp": 120
+    },
+    {
+      "id": 72,
+      "name": "Bouncer",
+      "level": 18,
+      "hp": 280
+    },
+    {
+      "id": 73,
+      "name": "Dover",
+      "level": 2,
+      "hp": 16000
+    },
+    {
+      "id": 74,
+      "name": "Beak",
+      "level": 30,
+      "hp": 580
+    },
+    {
+      "id": 75,
+      "name": "Duke Lord",
+      "level": 75,
+      "hp": 1200
+    },
+    {
+      "id": 76,
+      "name": "KanaphageDX",
+      "level": 21,
+      "hp": 360
+    },
+    {
+      "id": 77,
+      "name": "Dummy",
+      "level": 2,
+      "hp": 1000
+    },
+    {
+      "id": 78,
+      "name": "Big Jack-Box",
+      "level": 21,
+      "hp": 777
+    },
+    {
+      "id": 79,
+      "name": "Karon",
+      "level": 49,
+      "hp": 1300
+    },
+    {
+      "id": 80,
+      "name": "BugLeader",
+      "level": 30,
+      "hp": 500
+    },
+    {
+      "id": 81,
+      "name": "Ebonfire",
+      "level": 23,
+      "hp": 420
+    },
+    {
+      "id": 82,
+      "name": "Shadowplayer",
+      "level": 40,
+      "hp": 800
+    },
+    {
+      "id": 83,
+      "name": "DeVogue",
+      "level": 35,
+      "hp": 600
+    },
+    {
+      "id": 84,
+      "name": "Dummy",
+      "level": 20,
+      "hp": 360
+    },
+    {
+      "id": 85,
+      "name": "HighwayStar",
+      "level": 29,
+      "hp": 450
+    },
+    {
+      "id": 86,
+      "name": "Mage Capn",
+      "level": 31,
+      "hp": 580
+    },
+    {
+      "id": 87,
+      "name": "IceGoo",
+      "level": 28,
+      "hp": 420
+    },
+    {
+      "id": 88,
+      "name": "FireGoo",
+      "level": 33,
+      "hp": 560
+    },
+    {
+      "id": 89,
+      "name": "ThunderGoo",
+      "level": 38,
+      "hp": 710
+    },
+    {
+      "id": 90,
+      "name": "GooCrystal",
+      "level": 30,
+      "hp": 600
+    },
+    {
+      "id": 91,
+      "name": "Sebon",
+      "level": 23,
+      "hp": 120
+    },
+    {
+      "id": 92,
+      "name": "Zombie",
+      "level": 30,
+      "hp": 1100
+    },
+    {
+      "id": 93,
+      "name": "Armstrong",
+      "level": 44,
+      "hp": 1000
+    },
+    {
+      "id": 94,
+      "name": "Dummy",
+      "level": 30,
+      "hp": 400
+    },
+    {
+      "id": 95,
+      "name": "Papa Nugget",
+      "level": 46,
+      "hp": 1100
+    },
+    {
+      "id": 96,
+      "name": "Proto-Karel",
+      "level": 48,
+      "hp": 1200
+    }
+  ]
+}

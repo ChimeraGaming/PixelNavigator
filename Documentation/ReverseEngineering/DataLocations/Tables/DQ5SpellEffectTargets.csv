@@ -1,0 +1,121 @@
+spell_effect_id,stored_name,effect_word,resistance_category,category_name,target_shape_value,target_shape,side_mask,side_rule
+0,Nothing,0xf,0,None,15,separate dispatch,0x0,group-zero fallback in whole-side branch
+1,Heal,0x11,0,None,1,one actor,0x10,same side
+2,Midheal,0x11,0,None,1,one actor,0x10,same side
+3,Fullheal,0x11,0,None,1,one actor,0x10,same side
+4,Multiheal,0x13,0,None,3,whole sides,0x10,same side
+5,Omniheal,0x13,0,None,3,whole sides,0x10,same side
+6,Squelch,0x11,0,None,1,one actor,0x10,same side
+7,Tingle,0x12,0,None,2,one group,0x10,same side
+8,Curseoff,0x11,0,None,1,one actor,0x10,same side
+9,Zing,0x11,0,None,1,one actor,0x10,same side
+10,Kazing,0x11,0,None,1,one actor,0x10,same side
+11,Kerplunk,0x13,0,None,3,whole sides,0x10,same side
+12,Frizz,0x121,1,Frizz,1,one actor,0x20,opposing side
+13,Frizzle,0x121,1,Frizz,1,one actor,0x20,opposing side
+14,Kafrizzle,0x121,1,Frizz,1,one actor,0x20,opposing side
+15,Sizz,0x222,2,Sizz,2,one group,0x20,opposing side
+16,Sizzle,0x222,2,Sizz,2,one group,0x20,opposing side
+17,Kasizzle,0x222,2,Sizz,2,one group,0x20,opposing side
+18,Bang,0x323,3,Bang,3,whole sides,0x20,opposing side
+19,Boom,0x323,3,Bang,3,whole sides,0x20,opposing side
+20,Kaboom,0x323,3,Bang,3,whole sides,0x20,opposing side
+21,Crack,0x421,4,Crack,1,one actor,0x20,opposing side
+22,Crackle,0x422,4,Crack,2,one group,0x20,opposing side
+23,Kacrackle,0x423,4,Crack,3,whole sides,0x20,opposing side
+24,Whoosh,0x522,5,Whoosh,2,one group,0x20,opposing side
+25,Swoosh,0x522,5,Whoosh,2,one group,0x20,opposing side
+26,Kaswoosh,0x522,5,Whoosh,2,one group,0x20,opposing side
+27,Zap,0x623,6,Zap,3,whole sides,0x20,opposing side
+28,Kazap,0x622,6,Zap,2,one group,0x20,opposing side
+29,Kajolt,0x621,6,Zap,1,one actor,0x20,opposing side
+30,Whack,0x921,9,Whack,1,one actor,0x20,opposing side
+31,Thwack,0x922,9,Whack,2,one group,0x20,opposing side
+32,Kamikaze,0xf23,15,Kamikaze,3,whole sides,0x20,opposing side
+33,Sap,0xe21,14,Sap,1,one actor,0x20,opposing side
+34,Kasap,0xe22,14,Sap,2,one group,0x20,opposing side
+35,Snooze,0x822,8,Snooze,2,one group,0x20,opposing side
+36,Kasnooze,0x2822,8,Snooze,2,one group,0x20,opposing side
+37,Fizzle,0xc22,12,Fizzle,2,one group,0x20,opposing side
+38,DrainMagic,0xb21,11,DrainMagic,1,one actor,0x20,opposing side
+39,Absorb,0x11,0,None,1,one actor,0x10,same side
+40,Expel,0xa22,10,Expel,2,one group,0x20,opposing side
+41,Fuddle,0xd22,13,Fuddle,2,one group,0x20,opposing side
+42,Oomph,0x11,0,None,1,one actor,0x10,same side
+43,Bedragon,0x10,0,None,0,user,0x10,same side
+44,Kabuff,0x12,0,None,2,one group,0x10,same side
+45,Buff,0x11,0,None,1,one actor,0x10,same side
+46,Bounce,0x11,0,None,1,one actor,0x10,same side
+47,Insulate,0x10,0,None,0,user,0x10,same side
+48,Dazzle,0x722,7,Dazzle,2,one group,0x20,opposing side
+49,Zoom,0x32,0,None,2,one group,0x30,both sides
+50,Evac,0x32,0,None,2,one group,0x30,both sides
+51,Holy Protection,0x32,0,None,2,one group,0x30,both sides
+52,Stepguard,0x32,0,None,2,one group,0x30,both sides
+53,Identify,0x32,0,None,2,one group,0x30,both sides
+54,Timeswitch,0x32,0,None,2,one group,0x30,both sides
+55,Chance,0x33,0,None,3,whole sides,0x30,both sides
+56,Clang,0x21,0,None,1,one actor,0x20,opposing side
+57,Transform,0x21,0,None,1,one actor,0x20,opposing side
+58,Store Strength,0x10,0,None,0,user,0x10,same side
+59,Battle Cry,0x10,0,None,0,user,0x10,same side
+60,Meditate,0x10,0,None,0,user,0x10,same side
+61,Curious Dance,0xb21,11,DrainMagic,1,one actor,0x20,opposing side
+62,Curious Dance,0xb21,11,DrainMagic,1,one actor,0x20,opposing side
+63,Curious Dance,0xb21,11,DrainMagic,1,one actor,0x20,opposing side
+64,Searing Breath,0x223,2,Sizz,3,whole sides,0x20,opposing side
+65,Flame Breath,0x223,2,Sizz,3,whole sides,0x20,opposing side
+66,Hot Wind,0x223,2,Sizz,3,whole sides,0x20,opposing side
+67,Cold Breath,0x423,4,Crack,3,whole sides,0x20,opposing side
+68,Freezing Wind,0x423,4,Crack,3,whole sides,0x20,opposing side
+69,Shining Breath,0x423,4,Crack,3,whole sides,0x20,opposing side
+70,Sweet Breath,0x822,8,Snooze,2,one group,0x20,opposing side
+71,Poison Breath,0x1122,17,Poison,2,one group,0x20,opposing side
+72,Burning Breath,0x922,9,Whack,2,one group,0x20,opposing side
+73,Eerie Light,0x922,9,Whack,2,one group,0x20,opposing side
+74,Envenom Breath,0x1121,17,Poison,1,one actor,0x20,opposing side
+75,Lushlicks,0x1221,18,Goodnight,1,one actor,0x20,opposing side
+76,Dance,0x1221,18,Goodnight,1,one actor,0x20,opposing side
+77,Roar,0x1223,18,Goodnight,3,whole sides,0x20,opposing side
+78,Bright Light,0x723,7,Dazzle,3,whole sides,0x20,opposing side
+79,Lightning,0x323,3,Bang,3,whole sides,0x20,opposing side
+80,Icy Pulse,0x23,0,None,3,whole sides,0x20,opposing side
+81,Suicide,0xf21,15,Kamikaze,1,one actor,0x20,opposing side
+82,Poison Attack,0x1121,17,Poison,1,one actor,0x20,opposing side
+83,Sleep Attack,0x821,8,Snooze,1,one actor,0x20,opposing side
+84,Paralyze Attack,0x921,9,Whack,1,one actor,0x20,opposing side
+85,Killall,0x10,0,None,0,user,0x10,same side
+86,Scorching Heat,0x223,2,Sizz,3,whole sides,0x20,opposing side
+87,Sand,0x722,7,Dazzle,2,one group,0x20,opposing side
+88,Dubious Mist,0x33,0,None,3,whole sides,0x30,both sides
+89,Smoke,0x722,7,Dazzle,2,one group,0x20,opposing side
+90,Curse,0x21,0,None,1,one actor,0x20,opposing side
+91,Curse,0x21,0,None,1,one actor,0x20,opposing side
+92,Curse,0x21,0,None,1,one actor,0x20,opposing side
+93,Curse,0x21,0,None,1,one actor,0x20,opposing side
+94,Curse,0x21,0,None,1,one actor,0x20,opposing side
+95,Location,0x0,0,None,0,user,0x0,group-zero fallback in whole-side branch
+96,Whistle,0x0,0,None,0,user,0x0,group-zero fallback in whole-side branch
+97,Tiptoe,0x32,0,None,2,one group,0x30,both sides
+98,Thief's Nose,0x0,0,None,0,user,0x0,group-zero fallback in whole-side branch
+99,MapMagic,0x0,0,None,0,user,0x0,group-zero fallback in whole-side branch
+100,Call-a-Friend,0x11,0,None,1,one actor,0x10,same side
+101,Call-a-Friend,0x11,0,None,1,one actor,0x10,same side
+102,Call-a-Friend,0x11,0,None,1,one actor,0x10,same side
+103,Call-a-Friend,0x11,0,None,1,one actor,0x10,same side
+104,Call-a-Friend,0x11,0,None,1,one actor,0x10,same side
+105,Call-a-Friend,0x11,0,None,1,one actor,0x10,same side
+106,Call-a-Friend,0x11,0,None,1,one actor,0x10,same side
+107,Call-a-Friend,0x11,0,None,1,one actor,0x10,same side
+108,Call-a-Friend,0x11,0,None,1,one actor,0x10,same side
+109,Call-a-Friend,0x11,0,None,1,one actor,0x10,same side
+110,Call-a-Friend,0x11,0,None,1,one actor,0x10,same side
+111,Call-a-Friend,0x11,0,None,1,one actor,0x10,same side
+112,Call-a-Friend,0x11,0,None,1,one actor,0x10,same side
+113,Yell,0x11,0,None,1,one actor,0x10,same side
+114,Yell,0x11,0,None,1,one actor,0x10,same side
+115,Yell,0x11,0,None,1,one actor,0x10,same side
+116,Regretful 2,0x10,0,None,0,user,0x10,same side
+117,Small Explode,0x11,0,None,1,one actor,0x10,same side
+118,Li'l Spark,0x623,6,Zap,3,whole sides,0x20,opposing side
+119,Li'l Slash,0x622,6,Zap,2,one group,0x20,opposing side

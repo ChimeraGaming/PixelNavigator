@@ -1,0 +1,1171 @@
+{
+  "areas": [
+    {
+      "id": 0,
+      "name": "School",
+      "slots": 15
+    },
+    {
+      "id": 1,
+      "name": "ACDC",
+      "slots": 14
+    },
+    {
+      "id": 2,
+      "name": "Govt",
+      "slots": 12
+    },
+    {
+      "id": 3,
+      "name": "DenTown",
+      "slots": 8
+    },
+    {
+      "id": 4,
+      "name": "SciLab",
+      "slots": 6
+    },
+    {
+      "id": 5,
+      "name": "WWW",
+      "slots": 6
+    },
+    {
+      "id": 128,
+      "name": "School Comp",
+      "slots": 5
+    },
+    {
+      "id": 129,
+      "name": "Oven Comp",
+      "slots": 2
+    },
+    {
+      "id": 130,
+      "name": "Waterworks Comp",
+      "slots": 6
+    },
+    {
+      "id": 131,
+      "name": "Traffic Light Comp",
+      "slots": 5
+    },
+    {
+      "id": 132,
+      "name": "Power Plant Comp",
+      "slots": 4
+    },
+    {
+      "id": 133,
+      "name": "WWW Comp",
+      "slots": 6
+    },
+    {
+      "id": 136,
+      "name": "ACDC HP",
+      "slots": 4
+    },
+    {
+      "id": 137,
+      "name": "Govt HP",
+      "slots": 2
+    },
+    {
+      "id": 138,
+      "name": "DenTown HP",
+      "slots": 1
+    },
+    {
+      "id": 139,
+      "name": "SciLab HP",
+      "slots": 1
+    },
+    {
+      "id": 140,
+      "name": "Other Comp",
+      "slots": 13
+    },
+    {
+      "id": 144,
+      "name": "Internet",
+      "slots": 16
+    }
+  ],
+  "maps": [
+    {
+      "id": 0,
+      "name": "School Class 5A",
+      "archives": [
+        3867288,
+        3879472,
+        3879892
+      ]
+    },
+    {
+      "id": 1,
+      "name": "ACDC Town",
+      "archives": [
+        4006640,
+        4030724,
+        4031144
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Govt Complex Front",
+      "archives": [
+        4201148,
+        4215668,
+        4216088
+      ]
+    },
+    {
+      "id": 3,
+      "name": "DenTown Center",
+      "archives": [
+        4373944,
+        4386140,
+        4386560
+      ]
+    },
+    {
+      "id": 4,
+      "name": "SciLab Restaurant Hallway",
+      "archives": [
+        4480920,
+        4488120,
+        4488540
+      ]
+    },
+    {
+      "id": 5,
+      "name": "WWW Base",
+      "archives": [
+        4558108,
+        4572140,
+        4572560
+      ]
+    },
+    {
+      "id": 128,
+      "name": "School Comp 1",
+      "archives": [
+        4651176,
+        4664196,
+        4664616
+      ]
+    },
+    {
+      "id": 129,
+      "name": "Oven Comp 1",
+      "archives": [
+        4734840,
+        4749080,
+        4749500
+      ]
+    },
+    {
+      "id": 130,
+      "name": "Waterworks Comp 1",
+      "archives": [
+        4779624,
+        4806084,
+        4806504
+      ]
+    },
+    {
+      "id": 131,
+      "name": "Traffic Light Comp 1",
+      "archives": [
+        4964272,
+        4971312,
+        4971732
+      ]
+    },
+    {
+      "id": 132,
+      "name": "Power Plant Comp 1",
+      "archives": [
+        5052156,
+        5060712,
+        5061132
+      ]
+    },
+    {
+      "id": 133,
+      "name": "WWW Comp 1",
+      "archives": [
+        4734840,
+        4749080,
+        5137324
+      ]
+    },
+    {
+      "id": 136,
+      "name": "ACDC Lan PC",
+      "archives": [
+        5246932,
+        5254240,
+        5254660
+      ]
+    },
+    {
+      "id": 137,
+      "name": "Govt Yuichiro PC",
+      "archives": [
+        5294756,
+        5299308,
+        5299728
+      ]
+    },
+    {
+      "id": 138,
+      "name": "DenTown Antique Comp",
+      "archives": [
+        5294756,
+        5323148,
+        5314340
+      ]
+    },
+    {
+      "id": 139,
+      "name": "SciLab Fish Stand Comp",
+      "archives": [
+        5294756,
+        5340280,
+        5323568
+      ]
+    },
+    {
+      "id": 140,
+      "name": "Other Doghouse Comp",
+      "archives": [
+        5294756,
+        5349828,
+        5340700
+      ]
+    },
+    {
+      "id": 144,
+      "name": "Internet 1",
+      "archives": [
+        5350248,
+        5366332,
+        5366752
+      ]
+    },
+    {
+      "id": 256,
+      "name": "School Class 5B",
+      "archives": [
+        3867288,
+        3879472,
+        3883092
+      ]
+    },
+    {
+      "id": 257,
+      "name": "ACDC School Gate",
+      "archives": [
+        4053244,
+        4071360,
+        4071780
+      ]
+    },
+    {
+      "id": 258,
+      "name": "Govt Complex Station",
+      "archives": [
+        4173028,
+        4236448,
+        4236868
+      ]
+    },
+    {
+      "id": 259,
+      "name": "DenTown Station",
+      "archives": [
+        4173028,
+        4401520,
+        4401940
+      ]
+    },
+    {
+      "id": 260,
+      "name": "SciLab Restaurant",
+      "archives": [
+        4497860,
+        4508492,
+        4508912
+      ]
+    },
+    {
+      "id": 261,
+      "name": "WWW Wily Lab",
+      "archives": [
+        4581692,
+        4598980,
+        4599400
+      ]
+    },
+    {
+      "id": 384,
+      "name": "School Comp 2",
+      "archives": [
+        4676212,
+        4687904,
+        4688324
+      ]
+    },
+    {
+      "id": 385,
+      "name": "Oven Comp 2",
+      "archives": [
+        4734840,
+        4749080,
+        4766572
+      ]
+    },
+    {
+      "id": 386,
+      "name": "Waterworks Comp 2",
+      "archives": [
+        4779624,
+        4806084,
+        4827420
+      ]
+    },
+    {
+      "id": 387,
+      "name": "Traffic Light Comp 2",
+      "archives": [
+        4964272,
+        4971312,
+        4986608
+      ]
+    },
+    {
+      "id": 388,
+      "name": "Power Plant Comp 2",
+      "archives": [
+        5052156,
+        5060712,
+        5080368
+      ]
+    },
+    {
+      "id": 389,
+      "name": "WWW Comp 2",
+      "archives": [
+        4676212,
+        5156796,
+        5157216
+      ]
+    },
+    {
+      "id": 392,
+      "name": "ACDC Mayl PC",
+      "archives": [
+        5246932,
+        5268356,
+        5257524
+      ]
+    },
+    {
+      "id": 393,
+      "name": "Govt Lunch Cart Comp",
+      "archives": [
+        5294756,
+        5313920,
+        5305496
+      ]
+    },
+    {
+      "id": 396,
+      "name": "Other Servbot Comp",
+      "archives": [
+        5294756,
+        5349828,
+        5340700
+      ]
+    },
+    {
+      "id": 400,
+      "name": "Internet 2",
+      "archives": [
+        5350248,
+        5366332,
+        5387624
+      ]
+    },
+    {
+      "id": 512,
+      "name": "School Library",
+      "archives": [
+        3886744,
+        3886324,
+        3897728
+      ]
+    },
+    {
+      "id": 513,
+      "name": "ACDC Lan Living Room",
+      "archives": [
+        4078788,
+        4089464,
+        4089884
+      ]
+    },
+    {
+      "id": 514,
+      "name": "Govt Waterworks Lobby",
+      "archives": [
+        4242896,
+        4252960,
+        4253380
+      ]
+    },
+    {
+      "id": 515,
+      "name": "DenTown Block 1",
+      "archives": [
+        4407868,
+        4424752,
+        4425172
+      ]
+    },
+    {
+      "id": 516,
+      "name": "SciLab Power Plant Hallway",
+      "archives": [
+        4480920,
+        4519300,
+        4519720
+      ]
+    },
+    {
+      "id": 517,
+      "name": "WWW Rocket Hangar",
+      "archives": [
+        4608608,
+        4623924,
+        4624344
+      ]
+    },
+    {
+      "id": 640,
+      "name": "School Comp 3",
+      "archives": [
+        4651176,
+        4699700,
+        4700120
+      ]
+    },
+    {
+      "id": 642,
+      "name": "Waterworks Comp 3",
+      "archives": [
+        4779624,
+        4806084,
+        4844668
+      ]
+    },
+    {
+      "id": 643,
+      "name": "Traffic Light Comp 3",
+      "archives": [
+        4964272,
+        4971312,
+        5001860
+      ]
+    },
+    {
+      "id": 644,
+      "name": "Power Plant Comp 3",
+      "archives": [
+        5052156,
+        5060712,
+        5099336
+      ]
+    },
+    {
+      "id": 645,
+      "name": "WWW Comp 3",
+      "archives": [
+        4779624,
+        4806084,
+        5173184
+      ]
+    },
+    {
+      "id": 648,
+      "name": "ACDC Yai PC",
+      "archives": [
+        5246932,
+        5277652,
+        5268776
+      ]
+    },
+    {
+      "id": 652,
+      "name": "Other New Game Machine Comp",
+      "archives": [
+        5294756,
+        5349828,
+        5340700
+      ]
+    },
+    {
+      "id": 656,
+      "name": "Internet 3",
+      "archives": [
+        5350248,
+        5366332,
+        5409512
+      ]
+    },
+    {
+      "id": 768,
+      "name": "School 2F Hallway",
+      "archives": [
+        3903816,
+        3915456,
+        3915876
+      ]
+    },
+    {
+      "id": 769,
+      "name": "ACDC Lan Room",
+      "archives": [
+        4093720,
+        4101376,
+        4101796
+      ],
+      "direct_tasks": [
+        134390252,
+        134390276
+      ]
+    },
+    {
+      "id": 770,
+      "name": "Govt SciLab Lobby",
+      "archives": [
+        4263844,
+        4273036,
+        4273456
+      ]
+    },
+    {
+      "id": 771,
+      "name": "DenTown Block 2",
+      "archives": [
+        4407868,
+        4434308,
+        4434728
+      ]
+    },
+    {
+      "id": 772,
+      "name": "SciLab Power Plant",
+      "archives": [
+        4480920,
+        4528892,
+        4529312
+      ]
+    },
+    {
+      "id": 773,
+      "name": "WWW Passage 1",
+      "archives": [
+        4633088,
+        4637712,
+        4638132
+      ]
+    },
+    {
+      "id": 896,
+      "name": "School Comp 4",
+      "archives": [
+        4651176,
+        4711056,
+        4711476
+      ]
+    },
+    {
+      "id": 898,
+      "name": "Waterworks Comp 4",
+      "archives": [
+        4866660,
+        4889040,
+        4889460
+      ]
+    },
+    {
+      "id": 899,
+      "name": "Traffic Light Comp 4",
+      "archives": [
+        4964272,
+        4971312,
+        5018680
+      ]
+    },
+    {
+      "id": 900,
+      "name": "Power Plant Comp 4",
+      "archives": [
+        5052156,
+        5060712,
+        5118696
+      ]
+    },
+    {
+      "id": 901,
+      "name": "WWW Comp 4",
+      "archives": [
+        4964272,
+        4971312,
+        5193184
+      ]
+    },
+    {
+      "id": 904,
+      "name": "ACDC Dex PC",
+      "archives": [
+        5246932,
+        5294336,
+        5278072
+      ]
+    },
+    {
+      "id": 908,
+      "name": "Other Telephone Comp",
+      "archives": [
+        5294756,
+        5349828,
+        5340700
+      ]
+    },
+    {
+      "id": 912,
+      "name": "Internet 4",
+      "archives": [
+        5350248,
+        5366332,
+        5428604
+      ]
+    },
+    {
+      "id": 1026,
+      "name": "Govt Complex Hallway",
+      "archives": [
+        4283764,
+        4285452,
+        4285872
+      ]
+    },
+    {
+      "id": 1027,
+      "name": "DenTown Block 3",
+      "archives": [
+        4407868,
+        4443760,
+        4444180
+      ]
+    },
+    {
+      "id": 1028,
+      "name": "SciLab Power Plant Control Room",
+      "archives": [
+        4322192,
+        4536280,
+        4536700
+      ]
+    },
+    {
+      "id": 1029,
+      "name": "WWW Passage 2",
+      "archives": [
+        4633088,
+        4642168,
+        4642588
+      ]
+    },
+    {
+      "id": 1152,
+      "name": "School Comp 5",
+      "archives": [
+        4651176,
+        4723792,
+        4724212
+      ]
+    },
+    {
+      "id": 1154,
+      "name": "Waterworks Comp 5",
+      "archives": [
+        4911184,
+        4925124,
+        4925544
+      ]
+    },
+    {
+      "id": 1155,
+      "name": "Traffic Light Comp 5",
+      "archives": [
+        4964272,
+        4971312,
+        5033072
+      ]
+    },
+    {
+      "id": 1157,
+      "name": "WWW Comp 5",
+      "archives": [
+        5052156,
+        5060712,
+        5211192
+      ]
+    },
+    {
+      "id": 1164,
+      "name": "Other Car Comp",
+      "archives": [
+        5294756,
+        5349828,
+        5340700
+      ]
+    },
+    {
+      "id": 1168,
+      "name": "Undernet 1",
+      "archives": [
+        5350248,
+        5366332,
+        5447380
+      ]
+    },
+    {
+      "id": 1280,
+      "name": "School Class 1A",
+      "archives": [
+        3867288,
+        3928244,
+        3928664
+      ]
+    },
+    {
+      "id": 1281,
+      "name": "ACDC Mayl Living Room",
+      "archives": [
+        4104576,
+        4113904,
+        4114324
+      ]
+    },
+    {
+      "id": 1282,
+      "name": "Govt Yuichiro Lab",
+      "archives": [
+        4290232,
+        4300036,
+        4300456
+      ]
+    },
+    {
+      "id": 1283,
+      "name": "DenTown Block 4",
+      "archives": [
+        4407868,
+        4453684,
+        4454104
+      ]
+    },
+    {
+      "id": 1284,
+      "name": "SciLab Generator Room",
+      "archives": [
+        4542188,
+        4548412,
+        4548832
+      ]
+    },
+    {
+      "id": 1285,
+      "name": "WWW Passage 3",
+      "archives": [
+        4633088,
+        4646576,
+        4646996
+      ]
+    },
+    {
+      "id": 1410,
+      "name": "Waterworks Comp 6",
+      "archives": [
+        4866660,
+        4943584,
+        4944004
+      ]
+    },
+    {
+      "id": 1413,
+      "name": "Rocket Comp",
+      "archives": [
+        5229476,
+        5233916,
+        5234336
+      ]
+    },
+    {
+      "id": 1420,
+      "name": "Other Waterworks Vending Machine Comp",
+      "archives": [
+        5294756,
+        5349828,
+        5340700
+      ]
+    },
+    {
+      "id": 1424,
+      "name": "Undernet 2",
+      "archives": [
+        5350248,
+        5366332,
+        5464396
+      ]
+    },
+    {
+      "id": 1536,
+      "name": "School Class 1B",
+      "archives": [
+        3867288,
+        3931888,
+        3932308
+      ]
+    },
+    {
+      "id": 1537,
+      "name": "ACDC Mayl Room",
+      "archives": [
+        4118380,
+        4124676,
+        4125096
+      ]
+    },
+    {
+      "id": 1538,
+      "name": "Govt Waterworks Office",
+      "archives": [
+        4309628,
+        4315376,
+        4315796
+      ]
+    },
+    {
+      "id": 1539,
+      "name": "DenTown Miyu Antiques",
+      "archives": [
+        4462608,
+        4470296,
+        4470716
+      ]
+    },
+    {
+      "id": 1676,
+      "name": "Other Lobby TV Comp",
+      "archives": [
+        5294756,
+        5349828,
+        5340700
+      ]
+    },
+    {
+      "id": 1680,
+      "name": "Undernet 3",
+      "archives": [
+        5350248,
+        5366332,
+        5481672
+      ]
+    },
+    {
+      "id": 1792,
+      "name": "School AV Room",
+      "archives": [
+        3867288,
+        3935492,
+        3935912
+      ]
+    },
+    {
+      "id": 1793,
+      "name": "ACDC Dex Room",
+      "archives": [
+        4127700,
+        4137744,
+        4138164
+      ]
+    },
+    {
+      "id": 1794,
+      "name": "Govt Waterworks Control Room",
+      "archives": [
+        4322192,
+        4328272,
+        4328692
+      ]
+    },
+    {
+      "id": 1795,
+      "name": "DenTown Summer School",
+      "archives": [
+        4473520,
+        4477724,
+        4478144
+      ]
+    },
+    {
+      "id": 1932,
+      "name": "Other Large Monitor Comp",
+      "archives": [
+        5294756,
+        5349828,
+        5340700
+      ]
+    },
+    {
+      "id": 1936,
+      "name": "Undernet 4",
+      "archives": [
+        5350248,
+        5366332,
+        5497988
+      ]
+    },
+    {
+      "id": 2048,
+      "name": "School Infirmary",
+      "archives": [
+        3939496,
+        3949388,
+        3949808
+      ]
+    },
+    {
+      "id": 2188,
+      "name": "Other Control Equipment Comp",
+      "archives": [
+        5294756,
+        5349828,
+        5340700
+      ]
+    },
+    {
+      "id": 2192,
+      "name": "Undernet 5",
+      "archives": [
+        5350248,
+        5366332,
+        5513732
+      ]
+    },
+    {
+      "id": 2304,
+      "name": "School 1F Hallway",
+      "archives": [
+        3903816,
+        3915456,
+        3953108
+      ]
+    },
+    {
+      "id": 2305,
+      "name": "ACDC Yai Room",
+      "archives": [
+        4141196,
+        4153356,
+        4153776
+      ]
+    },
+    {
+      "id": 2306,
+      "name": "Govt Waterworks Pump Room",
+      "archives": [
+        4338764,
+        4350756,
+        4351176
+      ]
+    },
+    {
+      "id": 2444,
+      "name": "Other SciLab Vending Machine Comp",
+      "archives": [
+        5294756,
+        5349828,
+        5340700
+      ]
+    },
+    {
+      "id": 2448,
+      "name": "Undernet 6",
+      "archives": [
+        5350248,
+        5366332,
+        5528636
+      ]
+    },
+    {
+      "id": 2700,
+      "name": "Other Recycled PET Comp",
+      "archives": [
+        5294756,
+        5349828,
+        5340700
+      ]
+    },
+    {
+      "id": 2704,
+      "name": "Undernet 7",
+      "archives": [
+        5350248,
+        5366332,
+        5544544
+      ]
+    },
+    {
+      "id": 2816,
+      "name": "School Cross Hallway",
+      "archives": [
+        3903816,
+        3965568,
+        3965988
+      ]
+    },
+    {
+      "id": 2817,
+      "name": "ACDC Higsbys",
+      "archives": [
+        4157788,
+        4168964,
+        4169384
+      ]
+    },
+    {
+      "id": 2818,
+      "name": "Govt Waterworks Purification Room",
+      "archives": [
+        4338764,
+        4359320,
+        4359740
+      ]
+    },
+    {
+      "id": 2956,
+      "name": "Other Big Vase Comp",
+      "archives": [
+        5294756,
+        5349828,
+        5340700
+      ]
+    },
+    {
+      "id": 2960,
+      "name": "Undernet 8",
+      "archives": [
+        5350248,
+        5366332,
+        5562148
+      ]
+    },
+    {
+      "id": 3072,
+      "name": "School Storage",
+      "archives": [
+        3968916,
+        3981080,
+        3981500
+      ]
+    },
+    {
+      "id": 3073,
+      "name": "ACDC Station",
+      "archives": [
+        4173028,
+        4189828,
+        4190248
+      ]
+    },
+    {
+      "id": 3212,
+      "name": "Other Blackboard Comp",
+      "archives": [
+        5294756,
+        5349828,
+        5340700
+      ]
+    },
+    {
+      "id": 3216,
+      "name": "Undernet 9",
+      "archives": [
+        5350248,
+        5366332,
+        5578116
+      ]
+    },
+    {
+      "id": 3328,
+      "name": "School Staff Lounge",
+      "archives": [
+        3985952,
+        3996624,
+        3997044
+      ]
+    },
+    {
+      "id": 3329,
+      "name": "ACDC Secret Station",
+      "archives": [
+        4173028,
+        4195760,
+        4196180
+      ]
+    },
+    {
+      "id": 3472,
+      "name": "Undernet 10",
+      "archives": [
+        5350248,
+        5366332,
+        5592652
+      ]
+    },
+    {
+      "id": 3584,
+      "name": "School Staff Lounge Hallway",
+      "archives": [
+        3903816,
+        4001996,
+        4002416
+      ]
+    },
+    {
+      "id": 3728,
+      "name": "Undernet 11",
+      "archives": [
+        5350248,
+        5366332,
+        5609108
+      ]
+    },
+    {
+      "id": 3984,
+      "name": "Undernet 12",
+      "archives": [
+        5350248,
+        5366332,
+        5623688
+      ]
+    }
+  ]
+}

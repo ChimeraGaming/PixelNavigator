@@ -1,0 +1,45 @@
+{
+  "model": {
+    "maxToolCalls": 0
+  },
+  "context": {
+    "fileFiltering": {
+      "respectQwenIgnore": true
+    }
+  },
+  "permissions": {
+    "deny": [
+      "Bash",
+      "Read",
+      "Edit",
+      "read_many_files",
+      "WebFetch",
+      "web_search",
+      "Agent",
+      "Skill",
+      "tool_search",
+      "tool_call"
+    ]
+  },
+  "mcp": {
+    "excluded": [
+      "*"
+    ]
+  },
+  "tools": {
+    "approvalMode": "default",
+    "autoAccept": false
+  },
+  "memory": {
+    "enableManagedAutoMemory": false,
+    "enableManagedAutoDream": false,
+    "enableAutoSkill": false,
+    "enableTeamMemory": false,
+    "enableTeamMemorySync": false
+  },
+  "agents": {
+    "crossSessionMessaging": false,
+    "crossSessionInbound": "refuse"
+  },
+  "disableAllHooks": true
+}

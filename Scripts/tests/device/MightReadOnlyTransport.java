@@ -1,0 +1,13 @@
+import java.lang.reflect.*;import java.util.*;import org.json.*;
+/** Strict complete native batches from the preserved current game; no input or writes. */
+public final class MightReadOnlyTransport {
+ public static final class ObservedClient {
+  final Object target;final Method read;int complete,totalBytes;
+  ObservedClient(Object target)throws Exception{this.target=target;read=target.getClass().getMethod("readBatch",List.class,long.class);}
+  @SuppressWarnings("unchecked") public Map<Long,byte[]> readBatch(List<?> plan,long timeout)throws Exception{Map<Long,byte[]> out=(Map<Long,byte[]>)read.invoke(target,plan,timeout);int total=0;boolean full=true;for(Object pair:plan){long at=((Number)pair.getClass().getMethod("getFirst").invoke(pair)).longValue();int n=((Number)pair.getClass().getMethod("getSecond").invoke(pair)).intValue();byte[] bytes=out.get(at);total+=n;if(bytes==null||bytes.length!=n)full=false;}totalBytes=total;if(full)complete++;return out;}
+ }
+ public static void main(String[] args)throws Exception{
+  if(args.length!=0)throw new IllegalArgumentException("No configuration accepted");Class<?> clientType=Class.forName("com.chimeragaming.pixelnavigator.emulation.RetroArchMemoryClient");Object client=clientType.getConstructor().newInstance();JSONObject proof=new JSONObject();
+  try{ObservedClient observed=new ObservedClient(client);Class<?> type=Class.forName("com.chimeragaming.pixelnavigator.games.mightmagic.MightMagicState");Object reader=type.getConstructor(Object.class).newInstance(observed);List<Double> times=new ArrayList<>();Map<String,Integer> statuses=new TreeMap<>();JSONArray poses=new JSONArray();for(int i=0;i<30;i++){long start=System.nanoTime();Object state=type.getMethod("readNative").invoke(reader);times.add((System.nanoTime()-start)/1000000d);String status=String.valueOf(type.getField("status").get(reader));statuses.put(status,statuses.getOrDefault(status,0)+1);if(state!=null)poses.put(new JSONObject().put("x",state.getClass().getField("x").getInt(state)).put("y",state.getClass().getField("y").getInt(state)).put("facing",state.getClass().getField("nativeFacing").getInt(state)));}Collections.sort(times);proof.put("passed",observed.complete==30&&observed.totalBytes==4988).put("completeRealBatches",observed.complete).put("readMedianMs",times.get(15)).put("readP95Ms",times.get(28)).put("readBatchBytes",observed.totalBytes).put("statuses",new JSONObject(statuses)).put("poses",poses).put("gameInputs",0).put("ramWrites",0).put("emulatorLaunches",0);System.out.println(proof.toString(2));}finally{clientType.getMethod("close").invoke(client);}
+ }
+}

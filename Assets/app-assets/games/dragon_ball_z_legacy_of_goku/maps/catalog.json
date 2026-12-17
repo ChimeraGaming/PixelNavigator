@@ -1,0 +1,342 @@
+{
+  "schema": 1,
+  "gameId": "dragon_ball_z_legacy_of_goku",
+  "maps": [
+    {
+      "id": 0,
+      "name": "Map 00",
+      "file": "map_00.png",
+      "width": 480,
+      "height": 320,
+      "descriptor": "081C7C48"
+    },
+    {
+      "id": 1,
+      "name": "Map 01",
+      "file": "map_01.png",
+      "width": 240,
+      "height": 160,
+      "descriptor": "081C7C7C"
+    },
+    {
+      "id": 2,
+      "name": "Map 02",
+      "file": "map_02.png",
+      "width": 1200,
+      "height": 800,
+      "descriptor": "081C7CB0"
+    },
+    {
+      "id": 3,
+      "name": "Map 03",
+      "file": "map_03.png",
+      "width": 480,
+      "height": 1600,
+      "descriptor": "081C7CE4"
+    },
+    {
+      "id": 4,
+      "name": "Map 04",
+      "file": "map_04.png",
+      "width": 1200,
+      "height": 800,
+      "descriptor": "081C7D18"
+    },
+    {
+      "id": 5,
+      "name": "Map 05",
+      "file": "map_05.png",
+      "width": 1200,
+      "height": 800,
+      "descriptor": "081C7D4C"
+    },
+    {
+      "id": 6,
+      "name": "Map 06",
+      "file": "map_06.png",
+      "width": 240,
+      "height": 160,
+      "descriptor": "081C7D80"
+    },
+    {
+      "id": 7,
+      "name": "Map 07",
+      "file": "map_07.png",
+      "width": 240,
+      "height": 160,
+      "descriptor": "081C7DB4"
+    },
+    {
+      "id": 8,
+      "name": "Map 08",
+      "file": "map_08.png",
+      "width": 240,
+      "height": 160,
+      "descriptor": "081C7DE8"
+    },
+    {
+      "id": 9,
+      "name": "Map 09",
+      "file": "map_09.png",
+      "width": 960,
+      "height": 480,
+      "descriptor": "081C7E1C"
+    },
+    {
+      "id": 10,
+      "name": "Map 10",
+      "file": "map_10.png",
+      "width": 240,
+      "height": 160,
+      "descriptor": "081C7E50"
+    },
+    {
+      "id": 11,
+      "name": "Map 11",
+      "file": "map_11.png",
+      "width": 480,
+      "height": 1600,
+      "descriptor": "081C7E84"
+    },
+    {
+      "id": 12,
+      "name": "Map 12",
+      "file": "map_12.png",
+      "width": 1200,
+      "height": 800,
+      "descriptor": "081C7EB8"
+    },
+    {
+      "id": 13,
+      "name": "Map 13",
+      "file": "map_13.png",
+      "width": 720,
+      "height": 480,
+      "descriptor": "081C7EEC"
+    },
+    {
+      "id": 14,
+      "name": "Map 14",
+      "file": "map_14.png",
+      "width": 240,
+      "height": 160,
+      "descriptor": "081C7F20"
+    },
+    {
+      "id": 15,
+      "name": "Map 15",
+      "file": "map_15.png",
+      "width": 720,
+      "height": 480,
+      "descriptor": "081C7F54"
+    },
+    {
+      "id": 16,
+      "name": "Map 16",
+      "file": "map_16.png",
+      "width": 720,
+      "height": 640,
+      "descriptor": "081C7F88"
+    },
+    {
+      "id": 17,
+      "name": "Map 17",
+      "file": "map_17.png",
+      "width": 720,
+      "height": 640,
+      "descriptor": "081C7FBC"
+    },
+    {
+      "id": 18,
+      "name": "Map 18",
+      "file": "map_18.png",
+      "width": 240,
+      "height": 160,
+      "descriptor": "081C7FF0"
+    },
+    {
+      "id": 19,
+      "name": "Map 19",
+      "file": "map_19.png",
+      "width": 240,
+      "height": 160,
+      "descriptor": "081C8024"
+    },
+    {
+      "id": 20,
+      "name": "Map 20",
+      "file": "map_20.png",
+      "width": 240,
+      "height": 160,
+      "descriptor": "081C8058"
+    },
+    {
+      "id": 21,
+      "name": "Map 21",
+      "file": "map_21.png",
+      "width": 240,
+      "height": 160,
+      "descriptor": "081C808C"
+    },
+    {
+      "id": 22,
+      "name": "Map 22",
+      "file": "map_22.png",
+      "width": 720,
+      "height": 320,
+      "descriptor": "081C80C0"
+    },
+    {
+      "id": 23,
+      "name": "Map 23",
+      "file": "map_23.png",
+      "width": 720,
+      "height": 640,
+      "descriptor": "081C80F4"
+    },
+    {
+      "id": 24,
+      "name": "Map 24",
+      "file": "map_24.png",
+      "width": 960,
+      "height": 640,
+      "descriptor": "081C8128"
+    },
+    {
+      "id": 25,
+      "name": "Map 25",
+      "file": "map_25.png",
+      "width": 240,
+      "height": 160,
+      "descriptor": "081C815C"
+    },
+    {
+      "id": 26,
+      "name": "Map 26",
+      "file": "map_26.png",
+      "width": 240,
+      "height": 160,
+      "descriptor": "081C8190"
+    },
+    {
+      "id": 27,
+      "name": "Map 27",
+      "file": "map_27.png",
+      "width": 240,
+      "height": 160,
+      "descriptor": "081C81C4"
+    },
+    {
+      "id": 28,
+      "name": "Map 28",
+      "file": "map_28.png",
+      "width": 960,
+      "height": 640,
+      "descriptor": "081C81F8"
+    },
+    {
+      "id": 29,
+      "name": "Map 29",
+      "file": "map_29.png",
+      "width": 1920,
+      "height": 1920,
+      "descriptor": "081C822C"
+    },
+    {
+      "id": 30,
+      "name": "Map 30",
+      "file": "map_30.png",
+      "width": 960,
+      "height": 640,
+      "descriptor": "081C8260"
+    },
+    {
+      "id": 31,
+      "name": "Map 31",
+      "file": "map_31.png",
+      "width": 960,
+      "height": 640,
+      "descriptor": "081C8294"
+    },
+    {
+      "id": 32,
+      "name": "Map 32",
+      "file": "map_32.png",
+      "width": 240,
+      "height": 160,
+      "descriptor": "081C82C8"
+    },
+    {
+      "id": 33,
+      "name": "Map 33",
+      "file": "map_33.png",
+      "width": 240,
+      "height": 160,
+      "descriptor": "081C82FC"
+    },
+    {
+      "id": 34,
+      "name": "Map 34",
+      "file": "map_34.png",
+      "width": 720,
+      "height": 480,
+      "descriptor": "081C8330"
+    },
+    {
+      "id": 35,
+      "name": "Map 35",
+      "file": "map_35.png",
+      "width": 240,
+      "height": 160,
+      "descriptor": "081C8364"
+    },
+    {
+      "id": 36,
+      "name": "Map 36",
+      "file": "map_36.png",
+      "width": 480,
+      "height": 160,
+      "descriptor": "081C8398"
+    },
+    {
+      "id": 37,
+      "name": "Map 37",
+      "file": "map_37.png",
+      "width": 240,
+      "height": 160,
+      "descriptor": "081C83CC"
+    },
+    {
+      "id": 38,
+      "name": "Map 38",
+      "file": "map_38.png",
+      "width": 240,
+      "height": 160,
+      "descriptor": "081C8400"
+    },
+    {
+      "id": 39,
+      "name": "Map 39",
+      "file": "map_39.png",
+      "width": 240,
+      "height": 160,
+      "descriptor": "081C8434"
+    },
+    {
+      "id": 40,
+      "name": "Map 40",
+      "file": "map_40.png",
+      "width": 960,
+      "height": 640,
+      "descriptor": "081C8468"
+    },
+    {
+      "id": 41,
+      "name": "Map 41",
+      "file": "map_41.png",
+      "width": 960,
+      "height": 640,
+      "descriptor": "081C849C"
+    }
+  ]
+}

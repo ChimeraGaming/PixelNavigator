@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [],
+    "ask": [],
+    "deny": [
+      "read",
+      "edit",
+      "grep",
+      "glob",
+      "exec",
+      "Read(**)",
+      "Write(**)",
+      "Fetch(http://*/*)",
+      "Fetch(https://*/*)",
+      "BrowserTab(*)",
+      "mcp__*"
+    ]
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "054": [
+    {
+      "kind": "gene",
+      "x": 19,
+      "y": 7,
+      "name": "Thorn Gene",
+      "flag": 11306,
+      "container": "gene",
+      "geneId": 10,
+      "source": "native-gene-owned-condition"
+    }
+  ],
+  "067": [
+    {
+      "kind": "gene",
+      "x": 50,
+      "y": 31,
+      "name": "Frost Gene",
+      "flag": 11297,
+      "container": "gene",
+      "geneId": 1,
+      "source": "native-gene-owned-condition"
+    }
+  ],
+  "075": [
+    {
+      "kind": "gene",
+      "x": 22,
+      "y": 6,
+      "name": "Mutant Gene",
+      "flag": 11308,
+      "container": "gene",
+      "geneId": 12,
+      "source": "native-gene-owned-condition"
+    }
+  ],
+  "077": [
+    {
+      "kind": "gene",
+      "x": 108,
+      "y": 12,
+      "name": "Eldritch Gene",
+      "flag": 11303,
+      "container": "gene",
+      "geneId": 7,
+      "source": "native-gene-owned-condition"
+    }
+  ],
+  "093": [
+    {
+      "kind": "gene",
+      "x": 29,
+      "y": 45,
+      "name": "Reverse Gene",
+      "flag": 11307,
+      "container": "gene",
+      "geneId": 11,
+      "source": "native-gene-owned-condition"
+    }
+  ],
+  "100": [
+    {
+      "kind": "gene",
+      "x": 25,
+      "y": 18,
+      "name": "Thunder Gene",
+      "flag": 11298,
+      "container": "gene",
+      "geneId": 2,
+      "source": "native-gene-owned-condition"
+    }
+  ],
+  "103": [
+    {
+      "kind": "gene",
+      "x": 47,
+      "y": 51,
+      "name": "Miracle Gene",
+      "flag": 11304,
+      "container": "gene",
+      "geneId": 8,
+      "source": "native-gene-owned-condition"
+    }
+  ],
+  "105": [
+    {
+      "kind": "gene",
+      "x": 60,
+      "y": 35,
+      "name": "Gross Gene",
+      "flag": 11305,
+      "container": "gene",
+      "geneId": 9,
+      "source": "native-gene-owned-condition"
+    }
+  ],
+  "114": [
+    {
+      "kind": "gene",
+      "x": 69,
+      "y": 2,
+      "name": "??? Gene",
+      "flag": 11309,
+      "container": "gene",
+      "geneId": 13,
+      "source": "native-gene-owned-condition"
+    }
+  ],
+  "117": [
+    {
+      "kind": "gene",
+      "x": 22,
+      "y": 4,
+      "name": "Force Gene",
+      "flag": 11301,
+      "container": "gene",
+      "geneId": 5,
+      "source": "native-gene-owned-condition"
+    }
+  ],
+  "123": [
+    {
+      "kind": "gene",
+      "x": 16,
+      "y": 17,
+      "name": "Trance Gene",
+      "flag": 11310,
+      "container": "gene",
+      "geneId": 14,
+      "source": "native-gene-owned-condition"
+    }
+  ],
+  "145": [
+    {
+      "kind": "gene",
+      "x": 4,
+      "y": 43,
+      "name": "Failure Gene",
+      "flag": 11311,
+      "container": "gene",
+      "geneId": 15,
+      "source": "native-gene-owned-condition"
+    }
+  ],
+  "146": [
+    {
+      "kind": "gene",
+      "x": 75,
+      "y": 37,
+      "name": "Radiance Gene",
+      "flag": 11300,
+      "container": "gene",
+      "geneId": 4,
+      "source": "native-gene-owned-condition"
+    }
+  ]
+}

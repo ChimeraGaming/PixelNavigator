@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:left="64.0dp" android:top="64.0dp" android:right="64.0dp" android:bottom="64.0dp">
+        <bitmap android:gravity="fill" android:src="@drawable/pixelnavigator_app_icon" />
+    </item>
+</layer-list>

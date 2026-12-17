@@ -1,0 +1,47 @@
+{
+  "$schema": "https://charm.land/crush.json",
+  "options": {
+    "disabled_tools": [
+      "agent",
+      "agent_dispatch",
+      "agent_send",
+      "agent_status",
+      "agent_stop",
+      "bash",
+      "crush_info",
+      "crush_logs",
+      "job_output",
+      "job_kill",
+      "job_list",
+      "terminal",
+      "download",
+      "edit",
+      "multiedit",
+      "lsp_diagnostics",
+      "lsp_references",
+      "lsp_restart",
+      "lsp_symbols",
+      "lsp_definition",
+      "lsp_call_hierarchy",
+      "lsp_rename",
+      "lsp_replace_symbol",
+      "fetch",
+      "agentic_fetch",
+      "glob",
+      "grep",
+      "ls",
+      "question",
+      "sourcegraph",
+      "todos",
+      "view",
+      "write",
+      "list_mcp_resources",
+      "read_mcp_resource"
+    ],
+    "disable_subagents": true,
+    "auto_lsp": false
+  },
+  "permissions": {
+    "allowed_tools": []
+  }
+}

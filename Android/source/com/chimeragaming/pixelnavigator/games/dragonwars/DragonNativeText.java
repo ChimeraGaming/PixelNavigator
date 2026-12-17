@@ -1,0 +1,7 @@
+package com.chimeragaming.pixelnavigator.games.dragonwars;
+
+/** Original compressed text, dynamic names and numbers, rendered from a private copy. */
+public final class DragonNativeText {
+ public static String glyph(int v){if(v>=177&&v<=202)return String.valueOf((char)('A'+v-177));if(v>=48&&v<=57)return String.valueOf((char)v);switch(v){case 176:return " ";case 161:return ".";case 138:return "!";case 139:return "?";case 207:return "'";case 213:return "\"";case 205:return ",";case 206:return ":";case 212:case 214:return "-";case 255:return "";default:return String.valueOf((char)(0xe000+(v&255)));}}
+ public static String text(byte[] prg,int[] memory,int bank,int opcode,int id){if(opcode<0||opcode>4||id<0||id>255)throw new IllegalArgumentException("Native text reference");DragonNativeLogic c=new DragonNativeLogic(prg);System.arraycopy(memory,0,c.memory,0,32768);c.bank(bank);StringBuilder out=new StringBuilder();c.hook=cpu->{int pc=cpu.pc;if(pc==0xe464||pc==0xe48c){out.append(glyph(cpu.memory[0x622]));cpu.ret();return true;}if(pc==0xe12b){int control=cpu.memory[0x622];if(control==12||control==13)out.append('\n');return false;}if(pc==0xe429||pc==0xe641||pc==0xed7f||pc==0xed95||pc==0xe622||pc==0xf236||pc==0xe57d){cpu.ret();return true;}return false;};int entry=opcode==0?0xf733:opcode==1?(id>=128?0xf786:0xf774):opcode==2?0xf79b:opcode==3?0xf7ad:id>=128?0xf7d1:0xf7bf;c.execute(entry,id,0,0,0);return out.toString().trim();}
+}

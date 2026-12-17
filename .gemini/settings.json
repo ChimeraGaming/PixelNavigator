@@ -1,0 +1,41 @@
+{
+  "policyPaths": [
+    ".gemini/deny-ai.toml"
+  ],
+  "general": {
+    "defaultApprovalMode": "plan"
+  },
+  "security": {
+    "disableYoloMode": true,
+    "disableAlwaysAllow": true,
+    "enablePermanentToolApproval": false,
+    "autoAddToPolicyByDefault": false
+  },
+  "tools": {
+    "exclude": [
+      "run_shell_command",
+      "glob",
+      "grep_search",
+      "search_file_content",
+      "list_directory",
+      "read_file",
+      "read_many_files",
+      "replace",
+      "write_file",
+      "web_fetch",
+      "google_web_search",
+      "save_memory",
+      "write_todos",
+      "activate_skill",
+      "invoke_agent"
+    ],
+    "sandboxNetworkAccess": false
+  },
+  "context": {
+    "fileName": "GEMINI.md",
+    "fileFiltering": {
+      "respectGeminiIgnore": true
+    }
+  },
+  "useWriteTodos": false
+}

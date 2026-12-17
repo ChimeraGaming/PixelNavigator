@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [],
+    "ask": [],
+    "deny": [
+      "*"
+    ]
+  },
+  "general": {
+    "defaultPermissionMode": "dont_ask"
+  },
+  "autoMemoryEnabled": false
+}

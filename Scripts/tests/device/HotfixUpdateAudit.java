@@ -1,0 +1,52 @@
+package com.chimeragaming.pixelnavigator.hotfixaudit;
+import android.app.Activity;
+import android.app.Instrumentation;
+import android.content.Context;
+import android.content.pm.PackageInfo;
+import android.os.Build;
+import android.os.Bundle;
+import java.io.*;
+import java.lang.reflect.*;
+import java.net.*;
+import java.nio.charset.StandardCharsets;
+import java.util.List;
+import org.json.*;
+
+/** Offline actual-production updater audit. Does not open an Activity. */
+public final class HotfixUpdateAudit extends Instrumentation {
+ static final String UI="com.chimeragaming.pixelnavigator.ui.",UP="com.chimeragaming.pixelnavigator.updates.",VISIBLE="0.5.2.1",APK="PixelNavigator_0.5.2.1_hotfix.apk",NOTES="Hotfix notes. The visible version remains 0.5.2.1.",DIGEST="0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef";
+ final JSONObject report=new JSONObject();final JSONArray stable=new JSONArray(),manual=new JSONArray();Context target;ClassLoader loader;Class<?> identity,catalog;Method configure,fetch;Field installed;Object checker;File folder;int checks,requests,closed,blocked;volatile String fixture="[]";
+ void check(boolean value,String reason){checks++;if(!value)throw new AssertionError(reason);}
+ Object get(Object owner,String name)throws Exception{return owner.getClass().getMethod(name).invoke(owner);}
+ Object field(Object owner,String name)throws Exception{Field f=owner.getClass().getDeclaredField(name);f.setAccessible(true);return f.get(owner);}
+ JSONObject release(String tag,Long code,boolean draft,boolean pre)throws Exception{
+  String body=NOTES+(code==null?"":"\n\n<!-- PixelNavigator versionName="+VISIBLE+" versionCode="+code+" -->"),url="https://github.com/ChimeraGaming/PixelNavigator/releases/download/"+tag+"/"+APK;
+  return new JSONObject().put("tag_name",tag).put("name","PixelNavigator "+VISIBLE+" build "+code).put("draft",draft).put("prerelease",pre).put("body",body).put("html_url","https://github.com/ChimeraGaming/PixelNavigator/releases/tag/"+tag).put("assets",new JSONArray().put(new JSONObject().put("name","README.txt").put("browser_download_url",url+".txt")).put(new JSONObject().put("name",APK).put("browser_download_url",url).put("size",117000000L).put("digest","sha256:"+DIGEST)));
+ }
+ JSONArray array(JSONObject... rows){JSONArray out=new JSONArray();for(JSONObject row:rows)out.put(row);return out;}
+ final class Offline extends HttpURLConnection {
+  final byte[] data;boolean done;Offline(URL url,byte[] data){super(url);this.data=data;}public void connect(){connected=true;}public boolean usingProxy(){return false;}public int getResponseCode(){return 200;}public InputStream getInputStream(){check("GET".equals(getRequestMethod()),"Actual GET");check(getConnectTimeout()==8000&&getReadTimeout()==8000,"Bounded production timeouts");check("application/vnd.github+json".equals(getRequestProperty("Accept")),"GitHub Accept header");return new ByteArrayInputStream(data);}public void disconnect(){if(!done){done=true;closed++;}}
+ }
+ void offline(){URL.setURLStreamHandlerFactory(protocol->{if(!protocol.equals("https")&&!protocol.equals("http"))return null;return new URLStreamHandler(){protected URLConnection openConnection(URL url)throws IOException{if(!url.getProtocol().equals("https")||!url.getHost().equals("api.github.com")||!url.getPath().equals("/repos/ChimeraGaming/PixelNavigator/releases")||!"per_page=20".equals(url.getQuery())){blocked++;throw new IOException("Unexpected network request blocked: "+url);}requests++;return new Offline(url,fixture.getBytes(StandardCharsets.UTF_8));}};});}
+ Object stable(String name,long code,JSONArray rows,boolean update,String version,JSONObject expected)throws Exception{
+  installed.setLong(null,code);fixture=rows.toString();int before=requests;Object result=fetch.invoke(checker,VISIBLE);check(requests==before+1,"One offline production request "+name);check(result.getClass().getSimpleName().equals(update?"UpdateAvailable":"Current"),"Actual stable result "+name);String shown=(String)get(result,update?"getVersion":"getLatestVersion");check(version==null?shown==null:version.equals(shown),"Actual displayed version "+name);
+  if(update){String body=(String)get(result,"getBodyMarkdown");check(NOTES.equals(body)&&!body.contains("<!-- PixelNavigator"),"Clean body "+name);check(expected.getString("name").equals(get(result,"getName")),"Correct release chosen "+name);Object apk=get(result,"getApk");check(apk!=null&&APK.equals(get(apk,"getName")),"Hotfix filename "+name);check(expected.getJSONArray("assets").getJSONObject(1).getString("browser_download_url").equals(get(apk,"getDownloadUrl")),"Correct APK URL "+name);check(DIGEST.equals(get(apk,"getSha256")),"APK digest "+name);List<?> choices=(List<?>)get(result,"getAvailableApks");check(choices.size()==1&&APK.equals(field(choices.get(0),"name")),"Actual APK chooser retains hotfix "+name);}
+  stable.put(new JSONObject().put("id",name).put("installedCode",code).put("result",result.getClass().getSimpleName()).put("displayedVersion",shown==null?JSONObject.NULL:shown));return result;
+ }
+ List<?> manual(String name,long code,JSONArray rows,int count,String version,boolean pre)throws Exception{
+  List<?> choices=(List<?>)catalog.getMethod("newer",JSONArray.class,String.class,long.class).invoke(null,rows,VISIBLE,code);check(choices.size()==count,"Manual count "+name);if(count>0){Object choice=choices.get(0);check(version.equals(get(choice,"versionName")),"Manual displayed version "+name);check(((Boolean)field(choice,"prerelease"))==pre,"Manual channel "+name);check(((String)get(choice,"label")).endsWith("v"+version),"Manual visible label "+name);check(APK.equals(((JSONObject)field(choice,"release")).getJSONArray("assets").getJSONObject(1).getString("name")),"Manual final APK "+name);}manual.put(new JSONObject().put("id",name).put("installedCode",code).put("choices",choices.size()));return choices;
+ }
+ void runAudit()throws Exception{
+  target=getTargetContext();loader=target.getClassLoader();folder=new File(target.getExternalFilesDir(null),"hotfix-update-audit");check(folder.isDirectory()||folder.mkdirs(),"Private report folder");PackageInfo pkg=target.getPackageManager().getPackageInfo(target.getPackageName(),0);long actual=Build.VERSION.SDK_INT>=28?pkg.getLongVersionCode():pkg.versionCode;check("com.chimeragaming.pixelnavigator".equals(target.getPackageName()),"Actual target package");check(actual==426&&VISIBLE.equals(pkg.versionName),"Installed426 and visible0.5.2.1");report.put("actualVersionCode",actual).put("actualVersionName",pkg.versionName);
+  identity=loader.loadClass(UI+"UpdateBuildIdentity");configure=identity.getMethod("configure",Context.class);installed=identity.getDeclaredField("installedCode");installed.setAccessible(true);configure.invoke(null,target);check(((Number)identity.getMethod("installedCode").invoke(null)).longValue()==426,"Configure reads public PackageInfo426");catalog=loader.loadClass(UI+"ReleaseChannelCatalog");Class<?> type=loader.loadClass(UP+"GitHubUpdateChecker");checker=type.getField("INSTANCE").get(null);fetch=type.getDeclaredMethod("fetch",String.class);fetch.setAccessible(true);offline();
+  JSONObject current=release("v0.5.2.2",426L,false,false),future=release("v0.5.2.3",427L,false,false),lower=release("v0.5.2.0",425L,false,false),draft=release("v99.0.0",999L,true,false),pre=release("v0.5.2.4-beta",429L,false,true),legacy=release("v0.5.2.3",null,false,false);
+  stable("425-to426",425,array(current),true,VISIBLE,current);stable("equal426-no-repeat",426,array(current),false,VISIBLE,null);stable("427-reject426",427,array(current),false,VISIBLE,null);stable("426-to427-same-name",426,array(future),true,VISIBLE,future);stable("skip426-find427",426,array(current,future),true,VISIBLE,future);stable("skip425-find427",426,array(lower,future),true,VISIBLE,future);stable("stable-omit-draft-preview",426,array(draft,pre,current),false,VISIBLE,null);stable("only-draft-preview",426,array(draft,pre),false,null,null);stable("legacy-higher-fallback",426,array(legacy),true,"0.5.2.3",legacy);
+  manual("425-to426",425,array(current),1,VISIBLE,false);manual("equal426-no-repeat",426,array(current),0,null,false);manual("427-reject426",427,array(current),0,null,false);manual("426-to427-same-name",426,array(future),1,VISIBLE,false);List<?> next=manual("skip426-find427",426,array(current,future),1,VISIBLE,false);check(((JSONObject)field(next.get(0),"release")).getString("name").equals(future.getString("name")),"Manual selects later427 by build code");manual("draft-omitted",426,array(draft),0,null,false);manual("explicit-preview-retained",426,array(pre),1,VISIBLE,true);manual("legacy-higher-fallback",426,array(legacy),1,"0.5.2.3",false);check(blocked==0,"No unexpected network attempted");check(requests==closed,"All offline connections closed");
+ }
+ public void onCreate(Bundle args){super.onCreate(args);start();}
+ public void onStart(){Bundle result=new Bundle();boolean passed=false;try{runAudit();passed=true;}catch(Throwable error){try{report.put("error",android.util.Log.getStackTraceString(error));}catch(Exception ignored){}}finally{
+  if(configure!=null&&target!=null)try{configure.invoke(null,target);long restored=((Number)identity.getMethod("installedCode").invoke(null)).longValue();check(restored==426,"Actual426 restored");report.put("restoredInstalledCode",restored);}catch(Throwable error){passed=false;try{report.put("restoreError",error.toString());}catch(Exception ignored){}}
+  try{report.put("passed",passed).put("checks",checks).put("stableCases",stable).put("manualCases",manual).put("offlineRequests",requests).put("connectionsClosed",closed).put("unexpectedNetwork",blocked).put("activityLaunches",0).put("realNetwork",false);if(folder!=null)try(FileOutputStream out=new FileOutputStream(new File(folder,"report.json"))){out.write(report.toString(2).getBytes(StandardCharsets.UTF_8));}}catch(Throwable error){passed=false;result.putString("reportError",error.toString());}
+  result.putString("stream",(passed?"PASS":"FAIL")+" offline hotfix updater: "+checks+" checks, "+stable.length()+" stable and "+manual.length()+" manual cases, no UI or real network.\n"+(passed?"":report.optString("error")));finish(passed?Activity.RESULT_OK:Activity.RESULT_CANCELED,result);
+ }}
+}

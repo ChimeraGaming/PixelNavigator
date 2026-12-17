@@ -1,0 +1,1985 @@
+{
+  "romSha256": "85e0a40de22783badbbc95d6bcad68a3a25d0916c4111956213f8281358a61db",
+  "enemies": [
+    {
+      "id": 0,
+      "name": "Bat",
+      "update": 134423861,
+      "hp": 1,
+      "icon": "sprites/enemy_00.png",
+      "boss": false
+    },
+    {
+      "id": 1,
+      "name": "Tiny Slime",
+      "update": 134557457,
+      "hp": 3,
+      "icon": "sprites/enemy_01.png",
+      "boss": false
+    },
+    {
+      "id": 2,
+      "name": "Slime",
+      "update": 134559385,
+      "hp": 32,
+      "icon": "sprites/enemy_02.png",
+      "boss": false
+    },
+    {
+      "id": 3,
+      "name": "Medusa Head",
+      "update": 134918937,
+      "hp": 1,
+      "icon": "sprites/enemy_03.png",
+      "boss": false
+    },
+    {
+      "id": 4,
+      "name": "Zombie",
+      "update": 134915357,
+      "hp": 2,
+      "icon": "sprites/enemy_04.png",
+      "boss": false
+    },
+    {
+      "id": 5,
+      "name": "Skeleton",
+      "update": 134853201,
+      "hp": 3,
+      "icon": "sprites/enemy_05.png",
+      "boss": false
+    },
+    {
+      "id": 6,
+      "name": "Fleaman",
+      "update": 134457209,
+      "hp": 3,
+      "icon": "sprites/enemy_06.png",
+      "boss": false
+    },
+    {
+      "id": 7,
+      "name": "Bone Soldier",
+      "update": 134907141,
+      "hp": 32,
+      "icon": "sprites/enemy_07.png",
+      "boss": false
+    },
+    {
+      "id": 8,
+      "name": "Armor Knight",
+      "update": 134814873,
+      "hp": 32,
+      "icon": "sprites/enemy_08.png",
+      "boss": false
+    },
+    {
+      "id": 9,
+      "name": "Giant Bat",
+      "update": 134431765,
+      "hp": 400,
+      "icon": "sprites/enemy_09.png",
+      "boss": false
+    },
+    {
+      "id": 10,
+      "name": "Ghost",
+      "update": 134425221,
+      "hp": 4,
+      "icon": "sprites/enemy_0a.png",
+      "boss": false
+    },
+    {
+      "id": 11,
+      "name": "Bone Pillar",
+      "update": 134444689,
+      "hp": 48,
+      "icon": "sprites/enemy_0b.png",
+      "boss": false
+    },
+    {
+      "id": 12,
+      "name": "Large Ghost",
+      "update": 134438409,
+      "hp": 33,
+      "icon": "sprites/enemy_0c.png",
+      "boss": false
+    },
+    {
+      "id": 13,
+      "name": "White Dragon",
+      "update": 134428209,
+      "hp": 96,
+      "icon": "sprites/enemy_0d.png",
+      "boss": false
+    },
+    {
+      "id": 14,
+      "name": "Rock Armor",
+      "update": 134818457,
+      "hp": 48,
+      "icon": "sprites/enemy_0e.png",
+      "boss": false
+    },
+    {
+      "id": 15,
+      "name": "White Dragon Lv2",
+      "update": 134567177,
+      "hp": 204,
+      "icon": "sprites/enemy_0f.png",
+      "boss": false
+    },
+    {
+      "id": 16,
+      "name": "Lizard Man",
+      "update": 134568677,
+      "hp": 48,
+      "icon": "sprites/enemy_10.png",
+      "boss": false
+    },
+    {
+      "id": 17,
+      "name": "Living Armor",
+      "update": 134836237,
+      "hp": 900,
+      "icon": "sprites/enemy_11.png",
+      "boss": false
+    },
+    {
+      "id": 18,
+      "name": "Ectoplasm",
+      "update": 134426437,
+      "hp": 9,
+      "icon": "sprites/enemy_12.png",
+      "boss": false
+    },
+    {
+      "id": 19,
+      "name": "Skeleton Blaze",
+      "update": 134496241,
+      "hp": 64,
+      "icon": "sprites/enemy_13.png",
+      "boss": false
+    },
+    {
+      "id": 20,
+      "name": "Big Skeleton",
+      "update": 134440741,
+      "hp": 128,
+      "icon": "sprites/enemy_14.png",
+      "boss": false
+    },
+    {
+      "id": 21,
+      "name": "Flying Bone",
+      "update": 134447797,
+      "hp": 12,
+      "icon": "sprites/enemy_15.png",
+      "boss": false
+    },
+    {
+      "id": 22,
+      "name": "Peeping Eye",
+      "update": 134858361,
+      "hp": 51,
+      "icon": "sprites/enemy_16.png",
+      "boss": false
+    },
+    {
+      "id": 23,
+      "name": "Skeleton Flail",
+      "update": 134884717,
+      "hp": 51,
+      "icon": "sprites/enemy_17.png",
+      "boss": false
+    },
+    {
+      "id": 24,
+      "name": "Skeleton Spear",
+      "update": 134897565,
+      "hp": 51,
+      "icon": "sprites/enemy_18.png",
+      "boss": false
+    },
+    {
+      "id": 25,
+      "name": "Red Skeleton",
+      "update": 134921157,
+      "hp": 6,
+      "icon": "sprites/enemy_19.png",
+      "boss": false
+    },
+    {
+      "id": 26,
+      "name": "Skeleton Rib",
+      "update": 134903901,
+      "hp": 51,
+      "icon": "sprites/enemy_1a.png",
+      "boss": false
+    },
+    {
+      "id": 27,
+      "name": "Bone Thrower",
+      "update": 134900385,
+      "hp": 51,
+      "icon": "sprites/enemy_1b.png",
+      "boss": false
+    },
+    {
+      "id": 28,
+      "name": "Skeleton Ape",
+      "update": 134911685,
+      "hp": 51,
+      "icon": "sprites/enemy_1c.png",
+      "boss": false
+    },
+    {
+      "id": 29,
+      "name": "Gate Guarder",
+      "update": 134852817,
+      "hp": 640,
+      "icon": "sprites/enemy_1d.png",
+      "boss": false
+    },
+    {
+      "id": 30,
+      "name": "Golem",
+      "update": 134500697,
+      "hp": 1408,
+      "icon": "sprites/enemy_1e.png",
+      "boss": false
+    },
+    {
+      "id": 31,
+      "name": "Skull Knight",
+      "update": 134618057,
+      "hp": 1600,
+      "icon": "sprites/enemy_1f.png",
+      "boss": false
+    },
+    {
+      "id": 32,
+      "name": "Tiny Devil",
+      "update": 134584453,
+      "hp": 64,
+      "icon": "sprites/enemy_20.png",
+      "boss": false
+    },
+    {
+      "id": 33,
+      "name": "Scarecrow",
+      "update": 134925205,
+      "hp": 12,
+      "icon": "sprites/enemy_21.png",
+      "boss": false
+    },
+    {
+      "id": 34,
+      "name": "Skeleton Spider",
+      "update": 134862317,
+      "hp": 400,
+      "icon": "sprites/enemy_22.png",
+      "boss": false
+    },
+    {
+      "id": 35,
+      "name": "Man\u00e2\u02c6\u2019eater",
+      "update": 134460061,
+      "hp": 96,
+      "icon": "sprites/enemy_23.png",
+      "boss": false
+    },
+    {
+      "id": 36,
+      "name": "Axe Armor",
+      "update": 134486409,
+      "hp": 80,
+      "icon": "sprites/enemy_24.png",
+      "boss": false
+    },
+    {
+      "id": 37,
+      "name": "Witch",
+      "update": 134506953,
+      "hp": 80,
+      "icon": "sprites/enemy_25.png",
+      "boss": false
+    },
+    {
+      "id": 38,
+      "name": "Siren",
+      "update": 134545281,
+      "hp": 80,
+      "icon": "sprites/enemy_26.png",
+      "boss": false
+    },
+    {
+      "id": 39,
+      "name": "Bomber Armor",
+      "update": 134821533,
+      "hp": 96,
+      "icon": "sprites/enemy_27.png",
+      "boss": false
+    },
+    {
+      "id": 40,
+      "name": "Minotaur",
+      "update": 134888249,
+      "hp": 1920,
+      "icon": "sprites/enemy_28.png",
+      "boss": false
+    },
+    {
+      "id": 41,
+      "name": "Balloon",
+      "update": 134875421,
+      "hp": 12,
+      "icon": "sprites/enemy_29.png",
+      "boss": false
+    },
+    {
+      "id": 42,
+      "name": "Big Balloon",
+      "update": 134877837,
+      "hp": 30,
+      "icon": "sprites/enemy_2a.png",
+      "boss": false
+    },
+    {
+      "id": 43,
+      "name": "Bone Archer",
+      "update": 134483289,
+      "hp": 84,
+      "icon": "sprites/enemy_2b.png",
+      "boss": false
+    },
+    {
+      "id": 44,
+      "name": "Ruler Sword",
+      "update": 134590937,
+      "hp": 240,
+      "icon": "sprites/enemy_2c.png",
+      "boss": false
+    },
+    {
+      "id": 45,
+      "name": "Disc Armor",
+      "update": 134451009,
+      "hp": 156,
+      "icon": "sprites/enemy_2d.png",
+      "boss": false
+    },
+    {
+      "id": 46,
+      "name": "Devil",
+      "update": 134470249,
+      "hp": 2176,
+      "icon": "sprites/enemy_2e.png",
+      "boss": false
+    },
+    {
+      "id": 47,
+      "name": "Merman",
+      "update": 134518129,
+      "hp": 160,
+      "icon": "sprites/enemy_2f.png",
+      "boss": false
+    },
+    {
+      "id": 48,
+      "name": "Fishman",
+      "update": 134521249,
+      "hp": 160,
+      "icon": "sprites/enemy_30.png",
+      "boss": false
+    },
+    {
+      "id": 49,
+      "name": "Arabaki",
+      "update": 134940209,
+      "hp": 13,
+      "icon": "sprites/enemy_31.png",
+      "boss": false
+    },
+    {
+      "id": 50,
+      "name": "Ruler Sword Lv2",
+      "update": 134593249,
+      "hp": 320,
+      "icon": "sprites/enemy_32.png",
+      "boss": false
+    },
+    {
+      "id": 51,
+      "name": "Feather Demon",
+      "update": 134606005,
+      "hp": 272,
+      "icon": "sprites/enemy_33.png",
+      "boss": false
+    },
+    {
+      "id": 52,
+      "name": "Guardian Armor",
+      "update": 134852845,
+      "hp": 4800,
+      "icon": "sprites/enemy_34.png",
+      "boss": false
+    },
+    {
+      "id": 53,
+      "name": "Boomerang Armor",
+      "update": 134852929,
+      "hp": 800,
+      "icon": "sprites/enemy_35.png",
+      "boss": false
+    },
+    {
+      "id": 54,
+      "name": "Giant Merman",
+      "update": 134525489,
+      "hp": 3520,
+      "icon": "sprites/enemy_36.png",
+      "boss": false
+    },
+    {
+      "id": 55,
+      "name": "Max Slimer",
+      "update": 134561725,
+      "hp": 3680,
+      "icon": "sprites/enemy_37.png",
+      "boss": false
+    },
+    {
+      "id": 56,
+      "name": "Fleaman Armor",
+      "update": 134515565,
+      "hp": 20,
+      "icon": "sprites/enemy_38.png",
+      "boss": false
+    },
+    {
+      "id": 57,
+      "name": "Gold Medusa",
+      "update": 134920121,
+      "hp": 13,
+      "icon": "sprites/enemy_39.png",
+      "boss": false
+    },
+    {
+      "id": 58,
+      "name": "Mimic",
+      "update": 134574393,
+      "hp": 112,
+      "icon": "sprites/enemy_3a.png",
+      "boss": false
+    },
+    {
+      "id": 59,
+      "name": "White Dragon Lv3",
+      "update": 134577533,
+      "hp": 160,
+      "icon": "sprites/enemy_3b.png",
+      "boss": false
+    },
+    {
+      "id": 60,
+      "name": "Skeleton Mirror",
+      "update": 134911553,
+      "hp": 160,
+      "icon": "sprites/enemy_3c.png",
+      "boss": false
+    },
+    {
+      "id": 61,
+      "name": "O",
+      "update": 134569085,
+      "hp": 160,
+      "icon": "sprites/enemy_3d.png",
+      "boss": false
+    },
+    {
+      "id": 62,
+      "name": "Harpy",
+      "update": 134480421,
+      "hp": 192,
+      "icon": "sprites/enemy_3e.png",
+      "boss": false
+    },
+    {
+      "id": 63,
+      "name": "Axe Armor Lv2",
+      "update": 134515185,
+      "hp": 192,
+      "icon": "sprites/enemy_3f.png",
+      "boss": false
+    },
+    {
+      "id": 64,
+      "name": "Specter",
+      "update": 134624433,
+      "hp": 96,
+      "icon": "sprites/enemy_40.png",
+      "boss": false
+    },
+    {
+      "id": 65,
+      "name": "Bronze Guarder",
+      "update": 134852789,
+      "hp": 112,
+      "icon": "sprites/enemy_41.png",
+      "boss": false
+    },
+    {
+      "id": 66,
+      "name": "Peeping Big",
+      "update": 134870461,
+      "hp": 2000,
+      "icon": "sprites/enemy_42.png",
+      "boss": false
+    },
+    {
+      "id": 67,
+      "name": "Legion (saint)",
+      "update": 134950485,
+      "hp": 1920,
+      "icon": "sprites/enemy_43.png",
+      "boss": false
+    },
+    {
+      "id": 68,
+      "name": "Shadow",
+      "update": 134807757,
+      "hp": 1600,
+      "icon": "sprites/enemy_44.png",
+      "boss": false
+    },
+    {
+      "id": 69,
+      "name": "Melty Zombie",
+      "update": 134530045,
+      "hp": 192,
+      "icon": "sprites/enemy_45.png",
+      "boss": false
+    },
+    {
+      "id": 70,
+      "name": "Bone Liquid",
+      "update": 134923509,
+      "hp": 38,
+      "icon": "sprites/enemy_46.png",
+      "boss": false
+    },
+    {
+      "id": 71,
+      "name": "Ruler Sword Lv3",
+      "update": 134597529,
+      "hp": 384,
+      "icon": "sprites/enemy_47.png",
+      "boss": false
+    },
+    {
+      "id": 72,
+      "name": "Poison Lizard",
+      "update": 134568649,
+      "hp": 240,
+      "icon": "sprites/enemy_48.png",
+      "boss": false
+    },
+    {
+      "id": 73,
+      "name": "Pazuzu",
+      "update": 134943201,
+      "hp": 4500,
+      "icon": "sprites/enemy_49.png",
+      "boss": false
+    },
+    {
+      "id": 74,
+      "name": "Spriggan",
+      "update": 134930009,
+      "hp": 280,
+      "icon": "sprites/enemy_4a.png",
+      "boss": false
+    },
+    {
+      "id": 75,
+      "name": "Gorgon",
+      "update": 134491685,
+      "hp": 420,
+      "icon": "sprites/enemy_4b.png",
+      "boss": false
+    },
+    {
+      "id": 76,
+      "name": "Blaze Master",
+      "update": 134566597,
+      "hp": 280,
+      "icon": "sprites/enemy_4c.png",
+      "boss": false
+    },
+    {
+      "id": 77,
+      "name": "Arthro Skeleton",
+      "update": 134870245,
+      "hp": 1400,
+      "icon": "sprites/enemy_4d.png",
+      "boss": false
+    },
+    {
+      "id": 78,
+      "name": "Rare Ghost",
+      "update": 134934449,
+      "hp": 2,
+      "icon": "sprites/enemy_4e.png",
+      "boss": false
+    },
+    {
+      "id": 79,
+      "name": "Skeleton Glass",
+      "update": 134858137,
+      "hp": 56,
+      "icon": "sprites/enemy_4f.png",
+      "boss": false
+    },
+    {
+      "id": 80,
+      "name": "Victory Armor",
+      "update": 134465189,
+      "hp": 280,
+      "icon": "sprites/enemy_50.png",
+      "boss": false
+    },
+    {
+      "id": 81,
+      "name": "Hammer\u00e2\u02c6\u2019Hammer",
+      "update": 134852901,
+      "hp": 1400,
+      "icon": "sprites/enemy_51.png",
+      "boss": false
+    },
+    {
+      "id": 82,
+      "name": "Disc Armor Lv2",
+      "update": 134587321,
+      "hp": 280,
+      "icon": "sprites/enemy_52.png",
+      "boss": false
+    },
+    {
+      "id": 83,
+      "name": "Minotaur Lv2",
+      "update": 134897433,
+      "hp": 4200,
+      "icon": "sprites/enemy_53.png",
+      "boss": false
+    },
+    {
+      "id": 84,
+      "name": "Legion (corpse)",
+      "update": 134960893,
+      "hp": 4620,
+      "icon": "sprites/enemy_54.png",
+      "boss": false
+    },
+    {
+      "id": 85,
+      "name": "Talos",
+      "update": 134821793,
+      "hp": 4200,
+      "icon": "sprites/enemy_55.png",
+      "boss": false
+    },
+    {
+      "id": 86,
+      "name": "Death",
+      "update": 134532997,
+      "hp": 3920,
+      "icon": "sprites/enemy_56.png",
+      "boss": false
+    },
+    {
+      "id": 87,
+      "name": "Death",
+      "update": 134544645,
+      "hp": 2800,
+      "icon": "sprites/enemy_57.png",
+      "boss": false
+    },
+    {
+      "id": 88,
+      "name": "Pixie",
+      "update": 134515157,
+      "hp": 320,
+      "icon": "sprites/enemy_58.png",
+      "boss": false
+    },
+    {
+      "id": 89,
+      "name": "Sylph",
+      "update": 134553053,
+      "hp": 320,
+      "icon": "sprites/enemy_59.png",
+      "boss": false
+    },
+    {
+      "id": 90,
+      "name": "Master Lizard",
+      "update": 134553513,
+      "hp": 280,
+      "icon": "sprites/enemy_5a.png",
+      "boss": false
+    },
+    {
+      "id": 91,
+      "name": "Owl",
+      "update": 134477577,
+      "hp": 252,
+      "icon": "sprites/enemy_5b.png",
+      "boss": false
+    },
+    {
+      "id": 92,
+      "name": "Clear Bone",
+      "update": 134858105,
+      "hp": 72,
+      "icon": "sprites/enemy_5c.png",
+      "boss": false
+    },
+    {
+      "id": 93,
+      "name": "Jp Bonepillar",
+      "update": 134929813,
+      "hp": 72,
+      "icon": "sprites/enemy_5d.png",
+      "boss": false
+    },
+    {
+      "id": 94,
+      "name": "Simon Wraith",
+      "update": 134936533,
+      "hp": 360,
+      "icon": "sprites/enemy_5e.png",
+      "boss": false
+    },
+    {
+      "id": 95,
+      "name": "Pike Master",
+      "update": 134852957,
+      "hp": 1800,
+      "icon": "sprites/enemy_5f.png",
+      "boss": false
+    },
+    {
+      "id": 96,
+      "name": "Cyclops",
+      "update": 134879613,
+      "hp": 4680,
+      "icon": "sprites/enemy_60.png",
+      "boss": false
+    },
+    {
+      "id": 97,
+      "name": "Maxim",
+      "update": 134644293,
+      "hp": 4800,
+      "icon": "sprites/enemy_61.png",
+      "boss": false
+    },
+    {
+      "id": 98,
+      "name": "Dracula Wraith",
+      "update": 134976469,
+      "hp": 2250,
+      "icon": "sprites/enemy_62.png",
+      "boss": false
+    },
+    {
+      "id": 99,
+      "name": "Dracula Wraith",
+      "update": 134969757,
+      "hp": 6666,
+      "icon": "sprites/enemy_63.png",
+      "boss": false
+    },
+    {
+      "id": 100,
+      "name": "Fleamen (fall from ceiling)",
+      "update": 134586993,
+      "hp": 2,
+      "icon": "sprites/enemy_64.png",
+      "boss": false
+    },
+    {
+      "id": 101,
+      "name": "Tiny Devil (fly down from ceiling)",
+      "update": 134586653,
+      "hp": 2,
+      "icon": "sprites/enemy_65.png",
+      "boss": false
+    },
+    {
+      "id": 102,
+      "name": "Spawner Timer",
+      "update": 134917289,
+      "hp": 1,
+      "controllerOnly": true
+    },
+    {
+      "id": 103,
+      "name": "Spawner Timer",
+      "update": 134917941,
+      "hp": 1,
+      "controllerOnly": true
+    },
+    {
+      "id": 104,
+      "name": "Unused, nothing",
+      "update": 134918673,
+      "hp": 1,
+      "controllerOnly": true
+    },
+    {
+      "id": 105,
+      "name": "Unused, nothing",
+      "update": 134918681,
+      "hp": 1,
+      "controllerOnly": true
+    },
+    {
+      "id": 106,
+      "name": "Spawner",
+      "update": 134918693,
+      "hp": 1,
+      "controllerOnly": true
+    },
+    {
+      "id": 107,
+      "name": "Floating Corpse",
+      "update": 134920141,
+      "hp": 1,
+      "icon": "sprites/enemy_6b.png",
+      "boss": false
+    },
+    {
+      "id": 108,
+      "name": "Candle",
+      "update": 134980205,
+      "hp": 1,
+      "icon": "sprites/enemy_6c.png",
+      "boss": false
+    },
+    {
+      "id": 109,
+      "name": "Pazuzu (breaks through wall)",
+      "update": 134941801,
+      "hp": 1,
+      "icon": "sprites/enemy_6d.png",
+      "boss": false
+    },
+    {
+      "id": 110,
+      "name": "Skeleton Mirror (in mirror)",
+      "update": 134948521,
+      "hp": 1,
+      "icon": "sprites/enemy_6e.png",
+      "boss": false
+    },
+    {
+      "id": 111,
+      "name": "Revenge Armor (spawns Talos)",
+      "update": 134631389,
+      "hp": 3,
+      "icon": "sprites/enemy_6f.png",
+      "boss": false
+    },
+    {
+      "id": 112,
+      "name": "Slime (comes from pipe)",
+      "update": 134587053,
+      "hp": 1,
+      "icon": "sprites/enemy_70.png",
+      "boss": false
+    },
+    {
+      "id": 113,
+      "name": "Skeleton Glass (in glass)",
+      "update": 134947965,
+      "hp": 2,
+      "icon": "sprites/enemy_71.png",
+      "boss": false
+    },
+    {
+      "id": 114,
+      "name": "Unused, nothing",
+      "update": 134587329,
+      "hp": 3,
+      "controllerOnly": true
+    },
+    {
+      "id": 115,
+      "name": "Unused, nothing",
+      "update": 134587337,
+      "hp": 3,
+      "controllerOnly": true
+    },
+    {
+      "id": 116,
+      "name": "Unused, nothing",
+      "update": 134587345,
+      "hp": 64,
+      "controllerOnly": true
+    },
+    {
+      "id": 117,
+      "name": "Unused, nothing",
+      "update": 134587353,
+      "hp": 136,
+      "controllerOnly": true
+    },
+    {
+      "id": 118,
+      "name": "Unused, nothing",
+      "update": 134587361,
+      "hp": 136,
+      "controllerOnly": true
+    },
+    {
+      "id": 119,
+      "name": "Talos",
+      "update": 134835409,
+      "hp": 800,
+      "icon": "sprites/enemy_77.png",
+      "boss": false
+    },
+    {
+      "id": 120,
+      "name": "Peeping Eye (behind curtain)",
+      "update": 134645377,
+      "hp": 32,
+      "icon": "sprites/enemy_78.png",
+      "boss": false
+    },
+    {
+      "id": 121,
+      "name": "Revenge Armor",
+      "update": 134852873,
+      "hp": 9999,
+      "icon": "sprites/enemy_79.png",
+      "boss": false
+    },
+    {
+      "id": 122,
+      "name": "Red Skeleton (drips down)",
+      "update": 134920673,
+      "hp": 680,
+      "icon": "sprites/enemy_7a.png",
+      "boss": false
+    },
+    {
+      "id": 123,
+      "name": "Unused Slime Man",
+      "update": 134581865,
+      "hp": 32,
+      "icon": "sprites/enemy_7b.png",
+      "boss": false
+    },
+    {
+      "id": 124,
+      "name": "Glitchy Bat?",
+      "update": 134268645,
+      "hp": 1,
+      "icon": "sprites/enemy_7c.png",
+      "boss": false
+    },
+    {
+      "id": 125,
+      "name": "Bat (Maxim Mode)",
+      "update": 134423861,
+      "hp": 9,
+      "icon": "sprites/enemy_7d.png",
+      "boss": false
+    },
+    {
+      "id": 126,
+      "name": "Tiny Slime (Maxim Mode)",
+      "update": 134557457,
+      "hp": 18,
+      "icon": "sprites/enemy_7e.png",
+      "boss": false
+    },
+    {
+      "id": 127,
+      "name": "Slime (Maxim Mode)",
+      "update": 134559385,
+      "hp": 180,
+      "icon": "sprites/enemy_7f.png",
+      "boss": false
+    },
+    {
+      "id": 128,
+      "name": "Medusa Head (Maxim Mode)",
+      "update": 134918937,
+      "hp": 9,
+      "icon": "sprites/enemy_80.png",
+      "boss": false
+    },
+    {
+      "id": 129,
+      "name": "Zombie (Maxim Mode)",
+      "update": 134915357,
+      "hp": 12,
+      "icon": "sprites/enemy_81.png",
+      "boss": false
+    },
+    {
+      "id": 130,
+      "name": "Skeleton (Maxim Mode)",
+      "update": 134853201,
+      "hp": 21,
+      "icon": "sprites/enemy_82.png",
+      "boss": false
+    },
+    {
+      "id": 131,
+      "name": "Fleaman (Maxim Mode)",
+      "update": 134457209,
+      "hp": 18,
+      "icon": "sprites/enemy_83.png",
+      "boss": false
+    },
+    {
+      "id": 132,
+      "name": "Bone Soldier (Maxim Mode)",
+      "update": 134907141,
+      "hp": 180,
+      "icon": "sprites/enemy_84.png",
+      "boss": false
+    },
+    {
+      "id": 133,
+      "name": "Armor Knight (Maxim Mode)",
+      "update": 134814873,
+      "hp": 180,
+      "icon": "sprites/enemy_85.png",
+      "boss": false
+    },
+    {
+      "id": 134,
+      "name": "Giant Bat (Maxim Mode)",
+      "update": 134431765,
+      "hp": 2250,
+      "icon": "sprites/enemy_86.png",
+      "boss": false
+    },
+    {
+      "id": 135,
+      "name": "Ghost (Maxim Mode)",
+      "update": 134425221,
+      "hp": 18,
+      "icon": "sprites/enemy_87.png",
+      "boss": false
+    },
+    {
+      "id": 136,
+      "name": "Bone Pillar (Maxim Mode)",
+      "update": 134444689,
+      "hp": 180,
+      "icon": "sprites/enemy_88.png",
+      "boss": false
+    },
+    {
+      "id": 137,
+      "name": "Large Ghost (Maxim Mode)",
+      "update": 134438409,
+      "hp": 126,
+      "icon": "sprites/enemy_89.png",
+      "boss": false
+    },
+    {
+      "id": 138,
+      "name": "White Dragon (Maxim Mode)",
+      "update": 134428209,
+      "hp": 360,
+      "icon": "sprites/enemy_8a.png",
+      "boss": false
+    },
+    {
+      "id": 139,
+      "name": "Rock Armor (Maxim Mode)",
+      "update": 134818457,
+      "hp": 180,
+      "icon": "sprites/enemy_8b.png",
+      "boss": false
+    },
+    {
+      "id": 140,
+      "name": "White Dragon Lv2 (Maxim Mode)",
+      "update": 134567177,
+      "hp": 270,
+      "icon": "sprites/enemy_8c.png",
+      "boss": false
+    },
+    {
+      "id": 141,
+      "name": "Lizard Man (Maxim Mode)",
+      "update": 134568677,
+      "hp": 180,
+      "icon": "sprites/enemy_8d.png",
+      "boss": false
+    },
+    {
+      "id": 142,
+      "name": "Living Armor (Maxim Mode)",
+      "update": 134836237,
+      "hp": 3375,
+      "icon": "sprites/enemy_8e.png",
+      "boss": false
+    },
+    {
+      "id": 143,
+      "name": "Ectoplasm (Maxim Mode)",
+      "update": 134426437,
+      "hp": 27,
+      "icon": "sprites/enemy_8f.png",
+      "boss": false
+    },
+    {
+      "id": 144,
+      "name": "Skeleton Blaze (Maxim Mode)",
+      "update": 134496241,
+      "hp": 180,
+      "icon": "sprites/enemy_90.png",
+      "boss": false
+    },
+    {
+      "id": 145,
+      "name": "Big Skeleton (Maxim Mode)",
+      "update": 134440741,
+      "hp": 360,
+      "icon": "sprites/enemy_91.png",
+      "boss": false
+    },
+    {
+      "id": 146,
+      "name": "Flying Bone (Maxim Mode)",
+      "update": 134447797,
+      "hp": 36,
+      "icon": "sprites/enemy_92.png",
+      "boss": false
+    },
+    {
+      "id": 147,
+      "name": "Peeping Eye (Maxim Mode)",
+      "update": 134858361,
+      "hp": 144,
+      "icon": "sprites/enemy_93.png",
+      "boss": false
+    },
+    {
+      "id": 148,
+      "name": "Skeleton Flail (Maxim Mode)",
+      "update": 134884717,
+      "hp": 144,
+      "icon": "sprites/enemy_94.png",
+      "boss": false
+    },
+    {
+      "id": 149,
+      "name": "Skeleton Spear (Maxim Mode)",
+      "update": 134897565,
+      "hp": 144,
+      "icon": "sprites/enemy_95.png",
+      "boss": false
+    },
+    {
+      "id": 150,
+      "name": "Red Skeleton (Maxim Mode)",
+      "update": 134921157,
+      "hp": 18,
+      "icon": "sprites/enemy_96.png",
+      "boss": false
+    },
+    {
+      "id": 151,
+      "name": "Skeleton Rib (Maxim Mode)",
+      "update": 134903901,
+      "hp": 144,
+      "icon": "sprites/enemy_97.png",
+      "boss": false
+    },
+    {
+      "id": 152,
+      "name": "Bone Thrower (Maxim Mode)",
+      "update": 134900385,
+      "hp": 144,
+      "icon": "sprites/enemy_98.png",
+      "boss": false
+    },
+    {
+      "id": 153,
+      "name": "Skeleton Ape (Maxim Mode)",
+      "update": 134911685,
+      "hp": 144,
+      "icon": "sprites/enemy_99.png",
+      "boss": false
+    },
+    {
+      "id": 154,
+      "name": "Gate Guarder (Maxim Mode)",
+      "update": 134852817,
+      "hp": 1800,
+      "icon": "sprites/enemy_9a.png",
+      "boss": false
+    },
+    {
+      "id": 155,
+      "name": "Golem (Maxim Mode)",
+      "update": 134500697,
+      "hp": 3960,
+      "icon": "sprites/enemy_9b.png",
+      "boss": false
+    },
+    {
+      "id": 156,
+      "name": "Skull Knight (Maxim Mode)",
+      "update": 134618057,
+      "hp": 3600,
+      "icon": "sprites/enemy_9c.png",
+      "boss": false
+    },
+    {
+      "id": 157,
+      "name": "Tiny Devil (Maxim Mode)",
+      "update": 134584453,
+      "hp": 144,
+      "icon": "sprites/enemy_9d.png",
+      "boss": false
+    },
+    {
+      "id": 158,
+      "name": "Scarecrow (Maxim Mode)",
+      "update": 134925205,
+      "hp": 27,
+      "icon": "sprites/enemy_9e.png",
+      "boss": false
+    },
+    {
+      "id": 159,
+      "name": "Skeleton Spider (Maxim Mode)",
+      "update": 134862317,
+      "hp": 900,
+      "icon": "sprites/enemy_9f.png",
+      "boss": false
+    },
+    {
+      "id": 160,
+      "name": "Man-eater (Maxim Mode)",
+      "update": 134460061,
+      "hp": 216,
+      "icon": "sprites/enemy_a0.png",
+      "boss": false
+    },
+    {
+      "id": 161,
+      "name": "Axe Armor (Maxim Mode)",
+      "update": 134486409,
+      "hp": 180,
+      "icon": "sprites/enemy_a1.png",
+      "boss": false
+    },
+    {
+      "id": 162,
+      "name": "Witch (Maxim Mode)",
+      "update": 134506953,
+      "hp": 180,
+      "icon": "sprites/enemy_a2.png",
+      "boss": false
+    },
+    {
+      "id": 163,
+      "name": "Siren  (Maxim Mode)",
+      "update": 134545281,
+      "hp": 180,
+      "icon": "sprites/enemy_a3.png",
+      "boss": false
+    },
+    {
+      "id": 164,
+      "name": "Bomber Armor (Maxim Mode)",
+      "update": 134821533,
+      "hp": 216,
+      "icon": "sprites/enemy_a4.png",
+      "boss": false
+    },
+    {
+      "id": 165,
+      "name": "Minotaur (Maxim Mode)",
+      "update": 134888249,
+      "hp": 2880,
+      "icon": "sprites/enemy_a5.png",
+      "boss": false
+    },
+    {
+      "id": 166,
+      "name": "Balloon (Maxim Mode)",
+      "update": 134875421,
+      "hp": 18,
+      "icon": "sprites/enemy_a6.png",
+      "boss": false
+    },
+    {
+      "id": 167,
+      "name": "Big Balloon (Maxim Mode)",
+      "update": 134877837,
+      "hp": 45,
+      "icon": "sprites/enemy_a7.png",
+      "boss": false
+    },
+    {
+      "id": 168,
+      "name": "Bone Archer (Maxim Mode)",
+      "update": 134483289,
+      "hp": 126,
+      "icon": "sprites/enemy_a8.png",
+      "boss": false
+    },
+    {
+      "id": 169,
+      "name": "Ruler Sword (Maxim Mode)",
+      "update": 134590937,
+      "hp": 360,
+      "icon": "sprites/enemy_a9.png",
+      "boss": false
+    },
+    {
+      "id": 170,
+      "name": "Disc Armor (Maxim Mode)",
+      "update": 134451009,
+      "hp": 234,
+      "icon": "sprites/enemy_aa.png",
+      "boss": false
+    },
+    {
+      "id": 171,
+      "name": "Devil (Maxim Mode)",
+      "update": 134470249,
+      "hp": 2880,
+      "icon": "sprites/enemy_ab.png",
+      "boss": false
+    },
+    {
+      "id": 172,
+      "name": "Merman (Maxim Mode)",
+      "update": 134518129,
+      "hp": 180,
+      "icon": "sprites/enemy_ac.png",
+      "boss": false
+    },
+    {
+      "id": 173,
+      "name": "Fishman (Maxim Mode)",
+      "update": 134521249,
+      "hp": 180,
+      "icon": "sprites/enemy_ad.png",
+      "boss": false
+    },
+    {
+      "id": 174,
+      "name": "Arabaki (Maxim Mode)",
+      "update": 134940209,
+      "hp": 18,
+      "icon": "sprites/enemy_ae.png",
+      "boss": false
+    },
+    {
+      "id": 175,
+      "name": "Ruler Sword Lv2 (Maxim Mode)",
+      "update": 134593249,
+      "hp": 360,
+      "icon": "sprites/enemy_af.png",
+      "boss": false
+    },
+    {
+      "id": 176,
+      "name": "Feather Demon (Maxim Mode)",
+      "update": 134606005,
+      "hp": 306,
+      "icon": "sprites/enemy_b0.png",
+      "boss": false
+    },
+    {
+      "id": 177,
+      "name": "Guardian Armor (Maxim Mode)",
+      "update": 134852845,
+      "hp": 5400,
+      "icon": "sprites/enemy_b1.png",
+      "boss": false
+    },
+    {
+      "id": 178,
+      "name": "Boomerang Armor (Maxim Mode)",
+      "update": 134852929,
+      "hp": 900,
+      "icon": "sprites/enemy_b2.png",
+      "boss": false
+    },
+    {
+      "id": 179,
+      "name": "Giant Merman (Maxim Mode)",
+      "update": 134525489,
+      "hp": 3960,
+      "icon": "sprites/enemy_b3.png",
+      "boss": false
+    },
+    {
+      "id": 180,
+      "name": "Max Slimer (Maxim Mode)",
+      "update": 134561725,
+      "hp": 4140,
+      "icon": "sprites/enemy_b4.png",
+      "boss": false
+    },
+    {
+      "id": 181,
+      "name": "Fleaman Armor (Maxim Mode)",
+      "update": 134515565,
+      "hp": 27,
+      "icon": "sprites/enemy_b5.png",
+      "boss": false
+    },
+    {
+      "id": 182,
+      "name": "Gold Medusa (Maxim Mode)",
+      "update": 134920121,
+      "hp": 18,
+      "icon": "sprites/enemy_b6.png",
+      "boss": false
+    },
+    {
+      "id": 183,
+      "name": "Mimic (Maxim Mode)",
+      "update": 134574393,
+      "hp": 126,
+      "icon": "sprites/enemy_b7.png",
+      "boss": false
+    },
+    {
+      "id": 184,
+      "name": "White Dragon Lv3 (Maxim Mode)",
+      "update": 134577533,
+      "hp": 180,
+      "icon": "sprites/enemy_b8.png",
+      "boss": false
+    },
+    {
+      "id": 185,
+      "name": "Skeleton Mirror (Maxim Mode)",
+      "update": 134911553,
+      "hp": 180,
+      "icon": "sprites/enemy_b9.png",
+      "boss": false
+    },
+    {
+      "id": 186,
+      "name": "O (Maxim Mode)",
+      "update": 134569085,
+      "hp": 180,
+      "icon": "sprites/enemy_ba.png",
+      "boss": false
+    },
+    {
+      "id": 187,
+      "name": "Harpy (Maxim Mode)",
+      "update": 134480421,
+      "hp": 216,
+      "icon": "sprites/enemy_bb.png",
+      "boss": false
+    },
+    {
+      "id": 188,
+      "name": "Axe Armor Lv2 (Maxim Mode)",
+      "update": 134515185,
+      "hp": 216,
+      "icon": "sprites/enemy_bc.png",
+      "boss": false
+    },
+    {
+      "id": 189,
+      "name": "Specter (Maxim Mode)",
+      "update": 134624433,
+      "hp": 108,
+      "icon": "sprites/enemy_bd.png",
+      "boss": false
+    },
+    {
+      "id": 190,
+      "name": "Bronze Guarder (Maxim Mode)",
+      "update": 134852789,
+      "hp": 126,
+      "icon": "sprites/enemy_be.png",
+      "boss": false
+    },
+    {
+      "id": 191,
+      "name": "Peeping Big (Maxim Mode)",
+      "update": 134870461,
+      "hp": 2250,
+      "icon": "sprites/enemy_bf.png",
+      "boss": false
+    },
+    {
+      "id": 192,
+      "name": "Legion (saint) (Maxim Mode)",
+      "update": 134950485,
+      "hp": 2160,
+      "icon": "sprites/enemy_c0.png",
+      "boss": false
+    },
+    {
+      "id": 193,
+      "name": "Shadow (Maxim Mode)",
+      "update": 134807757,
+      "hp": 1800,
+      "icon": "sprites/enemy_c1.png",
+      "boss": false
+    },
+    {
+      "id": 194,
+      "name": "Melty Zombie (Maxim Mode)",
+      "update": 134530045,
+      "hp": 180,
+      "icon": "sprites/enemy_c2.png",
+      "boss": false
+    },
+    {
+      "id": 195,
+      "name": "Bone Liquid (Maxim Mode)",
+      "update": 134923509,
+      "hp": 36,
+      "icon": "sprites/enemy_c3.png",
+      "boss": false
+    },
+    {
+      "id": 196,
+      "name": "Ruler Sword Lv3 (Maxim Mode)",
+      "update": 134597529,
+      "hp": 360,
+      "icon": "sprites/enemy_c4.png",
+      "boss": false
+    },
+    {
+      "id": 197,
+      "name": "Poison Lizard (Maxim Mode)",
+      "update": 134568649,
+      "hp": 180,
+      "icon": "sprites/enemy_c5.png",
+      "boss": false
+    },
+    {
+      "id": 198,
+      "name": "Pazuzu (Maxim Mode)",
+      "update": 134943201,
+      "hp": 3375,
+      "icon": "sprites/enemy_c6.png",
+      "boss": false
+    },
+    {
+      "id": 199,
+      "name": "Spriggan (Maxim Mode)",
+      "update": 134930009,
+      "hp": 180,
+      "icon": "sprites/enemy_c7.png",
+      "boss": false
+    },
+    {
+      "id": 200,
+      "name": "Gorgon (Maxim Mode)",
+      "update": 134491685,
+      "hp": 270,
+      "icon": "sprites/enemy_c8.png",
+      "boss": false
+    },
+    {
+      "id": 201,
+      "name": "Blaze Master (Maxim Mode)",
+      "update": 134566597,
+      "hp": 180,
+      "icon": "sprites/enemy_c9.png",
+      "boss": false
+    },
+    {
+      "id": 202,
+      "name": "Arthro Skeleton (Maxim Mode)",
+      "update": 134870245,
+      "hp": 900,
+      "icon": "sprites/enemy_ca.png",
+      "boss": false
+    },
+    {
+      "id": 203,
+      "name": "Rare Ghost (Maxim Mode)",
+      "update": 134934449,
+      "hp": 1,
+      "icon": "sprites/enemy_cb.png",
+      "boss": false
+    },
+    {
+      "id": 204,
+      "name": "Skeleton Glass (Maxim Mode)",
+      "update": 134858137,
+      "hp": 36,
+      "icon": "sprites/enemy_cc.png",
+      "boss": false
+    },
+    {
+      "id": 205,
+      "name": "Victory Armor (Maxim Mode)",
+      "update": 134465189,
+      "hp": 180,
+      "icon": "sprites/enemy_cd.png",
+      "boss": false
+    },
+    {
+      "id": 206,
+      "name": "Hammer-Hammer (Maxim Mode)",
+      "update": 134852901,
+      "hp": 900,
+      "icon": "sprites/enemy_ce.png",
+      "boss": false
+    },
+    {
+      "id": 207,
+      "name": "Disc Armor Lv2 (Maxim Mode)",
+      "update": 134587321,
+      "hp": 180,
+      "icon": "sprites/enemy_cf.png",
+      "boss": false
+    },
+    {
+      "id": 208,
+      "name": "Minotaur Lv2 (Maxim Mode)",
+      "update": 134897433,
+      "hp": 2700,
+      "icon": "sprites/enemy_d0.png",
+      "boss": false
+    },
+    {
+      "id": 209,
+      "name": "Legion (corpse) (Maxim Mode)",
+      "update": 134960893,
+      "hp": 2970,
+      "icon": "sprites/enemy_d1.png",
+      "boss": false
+    },
+    {
+      "id": 210,
+      "name": "Talos (Maxim Mode)",
+      "update": 134821793,
+      "hp": 2700,
+      "icon": "sprites/enemy_d2.png",
+      "boss": false
+    },
+    {
+      "id": 211,
+      "name": "Death (Maxim Mode)",
+      "update": 134532997,
+      "hp": 2520,
+      "icon": "sprites/enemy_d3.png",
+      "boss": false
+    },
+    {
+      "id": 212,
+      "name": "Death (Maxim Mode)",
+      "update": 134544645,
+      "hp": 1800,
+      "icon": "sprites/enemy_d4.png",
+      "boss": false
+    },
+    {
+      "id": 213,
+      "name": "Pixie (Maxim Mode)",
+      "update": 134515157,
+      "hp": 180,
+      "icon": "sprites/enemy_d5.png",
+      "boss": false
+    },
+    {
+      "id": 214,
+      "name": "Sylph (Maxim Mode)",
+      "update": 134553053,
+      "hp": 180,
+      "icon": "sprites/enemy_d6.png",
+      "boss": false
+    },
+    {
+      "id": 215,
+      "name": "Master Lizard (Maxim Mode)",
+      "update": 134553513,
+      "hp": 180,
+      "icon": "sprites/enemy_d7.png",
+      "boss": false
+    },
+    {
+      "id": 216,
+      "name": "Owl (Maxim Mode)",
+      "update": 134477577,
+      "hp": 126,
+      "icon": "sprites/enemy_d8.png",
+      "boss": false
+    },
+    {
+      "id": 217,
+      "name": "Clear Bone (Maxim Mode)",
+      "update": 134858105,
+      "hp": 36,
+      "icon": "sprites/enemy_d9.png",
+      "boss": false
+    },
+    {
+      "id": 218,
+      "name": "Jp Bonepillar (Maxim Mode)",
+      "update": 134929813,
+      "hp": 36,
+      "icon": "sprites/enemy_da.png",
+      "boss": false
+    },
+    {
+      "id": 219,
+      "name": "Simon Wraith (Maxim Mode)",
+      "update": 134936533,
+      "hp": 180,
+      "icon": "sprites/enemy_db.png",
+      "boss": false
+    },
+    {
+      "id": 220,
+      "name": "Pike Master (Maxim Mode)",
+      "update": 134852957,
+      "hp": 900,
+      "icon": "sprites/enemy_dc.png",
+      "boss": false
+    },
+    {
+      "id": 221,
+      "name": "Cyclops (Maxim Mode)",
+      "update": 134879613,
+      "hp": 2340,
+      "icon": "sprites/enemy_dd.png",
+      "boss": false
+    },
+    {
+      "id": 222,
+      "name": "Maxim (Maxim Mode)",
+      "update": 134644293,
+      "hp": 2700,
+      "icon": "sprites/enemy_de.png",
+      "boss": false
+    },
+    {
+      "id": 223,
+      "name": "Dracula Wraith (Maxim Mode)",
+      "update": 134976469,
+      "hp": 1125,
+      "icon": "sprites/enemy_df.png",
+      "boss": false
+    },
+    {
+      "id": 224,
+      "name": "Dracula Wraith (Maxim Mode)",
+      "update": 134969757,
+      "hp": 3333,
+      "icon": "sprites/enemy_e0.png",
+      "boss": false
+    },
+    {
+      "id": 225,
+      "name": "Fleamen (fall from ceiling) (Maxim Mode)",
+      "update": 134586993,
+      "hp": 1,
+      "icon": "sprites/enemy_e1.png",
+      "boss": false
+    },
+    {
+      "id": 226,
+      "name": "Tiny Devil (fly down from ceiling) (Maxim Mode)",
+      "update": 134586653,
+      "hp": 1,
+      "icon": "sprites/enemy_e2.png",
+      "boss": false
+    },
+    {
+      "id": 227,
+      "name": "Spawner Timer (Maxim Mode)",
+      "update": 134917289,
+      "hp": 1,
+      "controllerOnly": true
+    },
+    {
+      "id": 228,
+      "name": "Spawner Timer (Maxim Mode)",
+      "update": 134917941,
+      "hp": 1,
+      "controllerOnly": true
+    },
+    {
+      "id": 229,
+      "name": "Unused, nothing (Maxim Mode)",
+      "update": 134918673,
+      "hp": 1,
+      "controllerOnly": true
+    },
+    {
+      "id": 230,
+      "name": "Unused, nothing (Maxim Mode)",
+      "update": 134918681,
+      "hp": 1,
+      "controllerOnly": true
+    },
+    {
+      "id": 231,
+      "name": "Spawner (Maxim Mode)",
+      "update": 134918693,
+      "hp": 1,
+      "controllerOnly": true
+    },
+    {
+      "id": 232,
+      "name": "Floating Corpse (Maxim Mode)",
+      "update": 134920141,
+      "hp": 1,
+      "icon": "sprites/enemy_e8.png",
+      "boss": false
+    },
+    {
+      "id": 233,
+      "name": "Candle (Maxim Mode)",
+      "update": 134980205,
+      "hp": 1,
+      "icon": "sprites/enemy_e9.png",
+      "boss": false
+    },
+    {
+      "id": 234,
+      "name": "Pazuzu (breaks through wall) (Maxim Mode)",
+      "update": 134941801,
+      "hp": 1,
+      "icon": "sprites/enemy_ea.png",
+      "boss": false
+    },
+    {
+      "id": 235,
+      "name": "Skeleton Mirror (in mirror) (Maxim Mode)",
+      "update": 134948521,
+      "hp": 1,
+      "icon": "sprites/enemy_eb.png",
+      "boss": false
+    },
+    {
+      "id": 236,
+      "name": "Revenge Armor (spawns Talos) (Maxim Mode)",
+      "update": 134631389,
+      "hp": 1,
+      "icon": "sprites/enemy_ec.png",
+      "boss": false
+    },
+    {
+      "id": 237,
+      "name": "Slime (comes from pipe) (Maxim Mode)",
+      "update": 134587053,
+      "hp": 1,
+      "icon": "sprites/enemy_ed.png",
+      "boss": false
+    },
+    {
+      "id": 238,
+      "name": "Skeleton Glass (in glass) (Maxim Mode)",
+      "update": 134947965,
+      "hp": 1,
+      "icon": "sprites/enemy_ee.png",
+      "boss": false
+    },
+    {
+      "id": 239,
+      "name": "Unused, nothing (Maxim Mode)",
+      "update": 134587329,
+      "hp": 18,
+      "controllerOnly": true
+    },
+    {
+      "id": 240,
+      "name": "Unused, nothing (Maxim Mode)",
+      "update": 134587337,
+      "hp": 18,
+      "controllerOnly": true
+    },
+    {
+      "id": 241,
+      "name": "Unused, nothing (Maxim Mode)",
+      "update": 134587345,
+      "hp": 144,
+      "controllerOnly": true
+    },
+    {
+      "id": 242,
+      "name": "Unused, nothing (Maxim Mode)",
+      "update": 134587353,
+      "hp": 180,
+      "controllerOnly": true
+    },
+    {
+      "id": 243,
+      "name": "Unused, nothing (Maxim Mode)",
+      "update": 134587361,
+      "hp": 180,
+      "controllerOnly": true
+    },
+    {
+      "id": 244,
+      "name": "Talos (Maxim Mode)",
+      "update": 134835409,
+      "hp": 4500,
+      "icon": "sprites/enemy_f4.png",
+      "boss": false
+    },
+    {
+      "id": 245,
+      "name": "Peeping Eye (behind curtain) (Maxim Mode)",
+      "update": 134645377,
+      "hp": 180,
+      "icon": "sprites/enemy_f5.png",
+      "boss": false
+    },
+    {
+      "id": 246,
+      "name": "Revenge Armor (Maxim Mode)",
+      "update": 134852873,
+      "hp": 9999,
+      "icon": "sprites/enemy_f6.png",
+      "boss": false
+    },
+    {
+      "id": 247,
+      "name": "Red Skeleton (drips down) (Maxim Mode)",
+      "update": 134920673,
+      "hp": 900,
+      "icon": "sprites/enemy_f7.png",
+      "boss": false
+    },
+    {
+      "id": 248,
+      "name": "Unused Slime Man (Maxim Mode)",
+      "update": 134581865,
+      "hp": 180,
+      "icon": "sprites/enemy_f8.png",
+      "boss": false
+    },
+    {
+      "id": 249,
+      "name": "Glitchy Bat? (Maxim Mode)",
+      "update": 134268645,
+      "hp": 1,
+      "icon": "sprites/enemy_f9.png",
+      "boss": false
+    }
+  ]
+}

@@ -4,10 +4,21 @@ This patch raises the maximum damage in the North American PlayStation release
 of Breath of Fire III from 9,999 to 32,767.
 
 Damage is still calculated normally. Weak attacks are unchanged, while attacks
-that would have stopped at 9,999 can now deal and display their actual damage up
-to 32,767. Healing and other battle behavior are left unchanged.
+that would have stopped at 9,999 can now deal and display their actual damage
+up to 32,767. Healing and other battle behavior are left unchanged.
 
-## Supported game
+## Contents
+
+- [01] [Supported game](#01-supported-game)
+- [02] [Requirements](#02-requirements)
+- [03] [Applying the patch](#03-applying-the-patch)
+- [04] [Technical notes](#04-technical-notes)
+- [05] [Optional test build](#05-optional-test-build)
+- [06] [Save files](#06-save-files)
+
+<a id="supported-game"></a>
+
+## [01] Supported game
 
 - Breath of Fire III, USA v1.1
 - Disc ID: SLUS-00422
@@ -18,13 +29,17 @@ to 32,767. Healing and other battle behavior are left unchanged.
 The patcher rejects an incorrect disc image instead of attempting a blind
 patch. It always creates a new file and never modifies the original in place.
 
-## Requirements
+<a id="requirements"></a>
+
+## [02] Requirements
 
 - Python 3.10 or newer
 - A legally obtained copy of the supported disc
 - `chdman` only if a CHD output is wanted
 
-## Applying the patch
+<a id="applying-the-patch"></a>
+
+## [03] Applying the patch
 
 Extract or obtain the original raw Track 1 BIN, then run:
 
@@ -32,9 +47,9 @@ Extract or obtain the original raw Track 1 BIN, then run:
 python patch_bof3_max_damage.py "Breath of Fire III (v1.1) (Track 1).bin" "Breath of Fire III (v1.1) (32767 Damage) (Track 1).bin"
 ```
 
-Keep the original Track 2 audio BIN. Update a copy of the CUE sheet so its first
-`FILE` line names the patched Track 1 file. The patched BIN/CUE can be played
-directly or converted back to CHD:
+Keep the original Track 2 audio BIN. Update a copy of the CUE sheet so its
+first `FILE` line names the patched Track 1 file. The patched BIN/CUE can be
+played directly or converted back to CHD:
 
 ```text
 chdman createcd -i "Breath of Fire III (v1.1) (32767 Damage).cue" -o "Breath of Fire III (v1.1) (32767 Damage).chd"
@@ -44,7 +59,9 @@ chdman verify -i "Breath of Fire III (v1.1) (32767 Damage).chd"
 Expected patched Track 1 SHA-256:
 `90aa5cc17d39a9b5cf191b1b54024410ee3d03b2105337153b5e15733f71eaf7`
 
-## Technical notes
+<a id="technical-notes"></a>
+
+## [04] Technical notes
 
 The damage calculation is in `BATTLE.EMI`, which appears twice on the disc as
 `BATTLE.EMI` and `BATTLE2.EMI`. Both copies are patched. The original routine
@@ -56,10 +73,12 @@ The patcher updates the affected Mode 2 Form 1 sectors and regenerates their
 EDC and ECC data. The two modified raw sectors are LBAs 392 and 734.
 
 32,767 is the safe maximum for this small patch because the battle result is
-passed through signed 16-bit fields. Values from 32,768 through 65,535 would be
-interpreted as negative without a much larger rewrite of the battle system.
+passed through signed 16-bit fields. Values from 32,768 through 65,535 would
+be interpreted as negative without a much larger rewrite of the battle system.
 
-## Optional test build
+<a id="optional-test-build"></a>
+
+## [05] Optional test build
 
 The source includes a debug option that forces the value immediately before
 the final clamp. This is useful for testing the five-digit display:
@@ -72,9 +91,10 @@ Do not use a forced-damage image for normal play. The option affects actions
 routed through the shared physical-damage routine. A normal release should be
 created without `--force-damage`.
 
-## Save files
+<a id="save-files"></a>
+
+## [06] Save files
 
 The patch does not change save data. Emulators that name memory cards or save
 states after the disc filename may require the existing save file to be copied
 or renamed for the patched image.
-

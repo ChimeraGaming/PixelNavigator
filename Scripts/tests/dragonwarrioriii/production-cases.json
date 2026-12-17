@@ -1,0 +1,427 @@
+{
+  "scope": "Fresh natural original-ROM hardware pixels, independently verified at VBlank IRQ entry before DMA. Moving local sprites retain actual hardware coordinates; world pixel fixtures are naturally stopped because native world camera can be one displayed frame ahead while scrolling. Continuous world movement remains independently proven in native CPU/state tests. Captured and unavailable VRAM1 paths use independent fresh Atlas instances.",
+  "frames": [
+    "motion/00-none-2",
+    "raster-motion/irq-001",
+    "motion/03-none-29",
+    "raster-right/irq-001",
+    "raster-beast/irq-001",
+    "raster-king/irq-001",
+    "raster-pot-before/irq-001",
+    "raster-pot-after/irq-001",
+    "raster-town/irq-001",
+    "raster-world-north-known/irq-001",
+    "raster-world-east/irq-001"
+  ],
+  "treasure": {
+    "before": "raster-pot-before/irq-001",
+    "after": "raster-pot-after/irq-001",
+    "mapKey": "map-85-4001",
+    "type": 34,
+    "id": 1,
+    "label": "TinyMedal"
+  },
+  "coldAnimation": {
+    "cold": "raster-cold/irq-004",
+    "warmup": "raster-cold/irq-002",
+    "static": "motion/00-none-2"
+  },
+  "effects": [
+    {
+      "stem": "raster-smoke/irq-001",
+      "fxType": 1,
+      "bounds": [
+        0,
+        0,
+        160,
+        144
+      ],
+      "scope": "Full original 160x144 frame with native smoke effect; no dialogue"
+    },
+    {
+      "stem": "raster-smoke/irq-002",
+      "fxType": 1,
+      "bounds": [
+        0,
+        0,
+        160,
+        144
+      ],
+      "scope": "Full original 160x144 frame with native smoke effect; no dialogue"
+    },
+    {
+      "stem": "raster-smoke/irq-003",
+      "fxType": 1,
+      "bounds": [
+        0,
+        0,
+        160,
+        144
+      ],
+      "scope": "Full original 160x144 frame with native smoke effect; no dialogue"
+    },
+    {
+      "stem": "raster-award/irq-001",
+      "fxType": 2,
+      "bounds": [
+        0,
+        0,
+        160,
+        96
+      ],
+      "scope": "Original reward icon and field scene above unavoidable dialogue; bottom48 dialogue pixels excluded explicitly"
+    },
+    {
+      "stem": "raster-award/irq-002",
+      "fxType": 2,
+      "bounds": [
+        0,
+        0,
+        160,
+        96
+      ],
+      "scope": "Original reward icon and field scene above unavoidable dialogue; bottom48 dialogue pixels excluded explicitly"
+    },
+    {
+      "stem": "raster-award/irq-003",
+      "fxType": 2,
+      "bounds": [
+        0,
+        0,
+        160,
+        96
+      ],
+      "scope": "Original reward icon and field scene above unavoidable dialogue; bottom48 dialogue pixels excluded explicitly"
+    }
+  ],
+  "scenes": [
+    {
+      "stem": "raster-waterfall-idle/irq-001",
+      "bounds": [
+        0,
+        0,
+        160,
+        144
+      ],
+      "scope": "Full original native waterfall viewport, IRQ coherent before DMA; includes original controlled character and waterfall objects"
+    },
+    {
+      "stem": "raster-waterfall-idle/irq-002",
+      "bounds": [
+        0,
+        0,
+        160,
+        144
+      ],
+      "scope": "Full original native waterfall viewport, IRQ coherent before DMA; includes original controlled character and waterfall objects"
+    },
+    {
+      "stem": "raster-waterfall-idle/irq-003",
+      "bounds": [
+        0,
+        0,
+        160,
+        144
+      ],
+      "scope": "Full original native waterfall viewport, IRQ coherent before DMA; includes original controlled character and waterfall objects"
+    },
+    {
+      "stem": "raster-waterfall-scroll/irq-001",
+      "bounds": [
+        0,
+        0,
+        160,
+        144
+      ],
+      "scope": "Full original native waterfall viewport, IRQ coherent before DMA; includes original controlled character and waterfall objects"
+    },
+    {
+      "stem": "raster-waterfall-scroll/irq-002",
+      "bounds": [
+        0,
+        0,
+        160,
+        144
+      ],
+      "scope": "Full original native waterfall viewport, IRQ coherent before DMA; includes original controlled character and waterfall objects"
+    },
+    {
+      "stem": "raster-waterfall-scroll/irq-003",
+      "bounds": [
+        0,
+        0,
+        160,
+        144
+      ],
+      "scope": "Full original native waterfall viewport, IRQ coherent before DMA; includes original controlled character and waterfall objects"
+    },
+    {
+      "stem": "raster-waterfall-stopped/irq-001",
+      "bounds": [
+        0,
+        46,
+        160,
+        144
+      ],
+      "scope": "Native waterfall and original actors below top46 STAT dialogue rows; top dialogue rows explicitly excluded"
+    },
+    {
+      "stem": "raster-waterfall-stopped/irq-002",
+      "bounds": [
+        0,
+        46,
+        160,
+        144
+      ],
+      "scope": "Native waterfall and original actors below top46 STAT dialogue rows; top dialogue rows explicitly excluded"
+    },
+    {
+      "stem": "raster-waterfall-stopped/irq-003",
+      "bounds": [
+        0,
+        46,
+        160,
+        144
+      ],
+      "scope": "Native waterfall and original actors below top46 STAT dialogue rows; top dialogue rows explicitly excluded"
+    },
+    {
+      "stem": "raster-waterfall-question-bg/irq-001",
+      "bounds": [
+        0,
+        46,
+        160,
+        144
+      ],
+      "scope": "Native waterfall and original actors below top46 STAT dialogue rows; top dialogue rows explicitly excluded"
+    },
+    {
+      "stem": "raster-waterfall-question-bg/irq-002",
+      "bounds": [
+        0,
+        46,
+        160,
+        144
+      ],
+      "scope": "Native waterfall and original actors below top46 STAT dialogue rows; top dialogue rows explicitly excluded"
+    },
+    {
+      "stem": "raster-waterfall-question-bg/irq-003",
+      "bounds": [
+        0,
+        46,
+        160,
+        144
+      ],
+      "scope": "Native waterfall and original actors below top46 STAT dialogue rows; top dialogue rows explicitly excluded"
+    }
+  ],
+  "sceneTransition": {
+    "forest": "motion/00-none-2",
+    "scene": "raster-waterfall-idle/irq-001",
+    "field": "questions/pulse-100",
+    "scope": "Production poll on one native reader/Atlas session holds exact prior map through native LCD-off fade/reload/unready graphics, uses initial splash only before first map, swaps when waterfall/cave are ready; native fade comes from captured castle approach as a general loading-state fixture. Fixture-only memory transport simulates a disconnection and 24 one-pixel late-camera advances; those cases make no synthetic pixel-accuracy claim. Both displays preserve all23040 original waterfall pixels.",
+    "fade": "castle-approach/00-up-121",
+    "transition": "questions/pulse-050",
+    "unready": "raster-cold/irq-004"
+  },
+  "offscreenActors": [
+    {
+      "stem": "user-kingroom/current",
+      "externalCapture": "kingroom",
+      "mapKey": "map-85-56ea",
+      "scope": "Actual user read-only captured room; no VRAM1 or screenshot; original NPC metadata and ROM glyphs only",
+      "actors": [
+        {
+          "record": 4,
+          "x": 224,
+          "y": 112,
+          "glyph": 70,
+          "direction": 0,
+          "pose": 1,
+          "offscreen": true,
+          "evicted": true
+        },
+        {
+          "record": 5,
+          "x": 256,
+          "y": 128,
+          "glyph": 72,
+          "direction": 0,
+          "pose": 0,
+          "offscreen": true,
+          "evicted": true
+        },
+        {
+          "record": 7,
+          "x": 192,
+          "y": 176,
+          "glyph": 64,
+          "direction": 0,
+          "pose": 0,
+          "offscreen": true,
+          "evicted": true
+        },
+        {
+          "record": 8,
+          "x": 256,
+          "y": 176,
+          "glyph": 64,
+          "direction": 0,
+          "pose": 0,
+          "offscreen": true,
+          "evicted": true
+        }
+      ]
+    },
+    {
+      "stem": "throne/01-none-95",
+      "mapKey": "map-85-56ea",
+      "scope": "Natural scrolled room with evicted king and retained original pose",
+      "actors": [
+        {
+          "record": 4,
+          "x": 224,
+          "y": 112,
+          "glyph": 70,
+          "direction": 0,
+          "pose": 1,
+          "offscreen": true,
+          "evicted": true
+        },
+        {
+          "record": 5,
+          "x": 256,
+          "y": 128,
+          "glyph": 72,
+          "direction": 0,
+          "pose": 1,
+          "offscreen": true,
+          "evicted": false
+        }
+      ]
+    },
+    {
+      "stem": "castle-king/02-up-416",
+      "mapKey": "map-85-56ea",
+      "scope": "Natural moving approach to throne room; native offscreen metadata, no moving-frame offscreen screenshot claim; genuine chronological phase7 warmup two native frames earlier, with byte-identical reproduction of target WRAM/IO/OAM/VRAM/palettes, resolves expected cold phase0 deferral",
+      "actors": [
+        {
+          "record": 4,
+          "x": 224,
+          "y": 112,
+          "glyph": 70,
+          "direction": 0,
+          "pose": 1,
+          "offscreen": true,
+          "evicted": true
+        },
+        {
+          "record": 5,
+          "x": 256,
+          "y": 128,
+          "glyph": 72,
+          "direction": 0,
+          "pose": 1,
+          "offscreen": true,
+          "evicted": false
+        }
+      ],
+      "warmup": "offscreen-approach-warmup/clock-076"
+    },
+    {
+      "stem": "raster-king/irq-001",
+      "mapKey": "map-85-56ea",
+      "scope": "Fresh IRQ visible king pose1 and allocated native slots; existing full-frame pixel oracle retained separately",
+      "actors": [
+        {
+          "record": 4,
+          "x": 224,
+          "y": 112,
+          "glyph": 70,
+          "direction": 0,
+          "pose": 1,
+          "offscreen": false,
+          "evicted": false
+        },
+        {
+          "record": 5,
+          "x": 256,
+          "y": 128,
+          "glyph": 72,
+          "direction": 0,
+          "pose": 1,
+          "offscreen": false,
+          "evicted": false
+        },
+        {
+          "record": 7,
+          "x": 192,
+          "y": 176,
+          "glyph": 64,
+          "direction": 0,
+          "pose": 1,
+          "offscreen": false,
+          "evicted": false
+        },
+        {
+          "record": 8,
+          "x": 256,
+          "y": 176,
+          "glyph": 64,
+          "direction": 0,
+          "pose": 1,
+          "offscreen": false,
+          "evicted": false
+        }
+      ]
+    },
+    {
+      "stem": "king-audience/00-free",
+      "mapKey": "map-85-56ea",
+      "scope": "Natural visible pose0 phase independent of the pose1 and offscreen allocation cases",
+      "actors": [
+        {
+          "record": 4,
+          "x": 224,
+          "y": 112,
+          "glyph": 70,
+          "direction": 0,
+          "pose": 0,
+          "offscreen": false,
+          "evicted": false
+        },
+        {
+          "record": 5,
+          "x": 256,
+          "y": 128,
+          "glyph": 72,
+          "direction": 0,
+          "pose": 0,
+          "offscreen": false,
+          "evicted": false
+        },
+        {
+          "record": 7,
+          "x": 192,
+          "y": 176,
+          "glyph": 64,
+          "direction": 0,
+          "pose": 0,
+          "offscreen": false,
+          "evicted": false
+        },
+        {
+          "record": 8,
+          "x": 256,
+          "y": 176,
+          "glyph": 64,
+          "direction": 0,
+          "pose": 0,
+          "offscreen": false,
+          "evicted": false
+        }
+      ]
+    }
+  ]
+}

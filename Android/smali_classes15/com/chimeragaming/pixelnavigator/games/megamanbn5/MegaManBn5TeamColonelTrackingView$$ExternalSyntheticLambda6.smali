@@ -1,0 +1,42 @@
+.class public final synthetic Lcom/chimeragaming/pixelnavigator/games/megamanbn5/MegaManBn5TeamColonelTrackingView$$ExternalSyntheticLambda6;
+.super Ljava/lang/Object;
+.source "D8$$SyntheticClass"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic f$0:Lcom/chimeragaming/pixelnavigator/games/megamanbn5/MegaManBn5TeamColonelTrackingView;
+
+.field public final synthetic f$1:Lcom/chimeragaming/pixelnavigator/games/megamanbn5/MegaManBn5TeamColonelTrackingView$Session;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/chimeragaming/pixelnavigator/games/megamanbn5/MegaManBn5TeamColonelTrackingView;Lcom/chimeragaming/pixelnavigator/games/megamanbn5/MegaManBn5TeamColonelTrackingView$Session;)V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/chimeragaming/pixelnavigator/games/megamanbn5/MegaManBn5TeamColonelTrackingView$$ExternalSyntheticLambda6;->f$0:Lcom/chimeragaming/pixelnavigator/games/megamanbn5/MegaManBn5TeamColonelTrackingView;
+
+    iput-object p2, p0, Lcom/chimeragaming/pixelnavigator/games/megamanbn5/MegaManBn5TeamColonelTrackingView$$ExternalSyntheticLambda6;->f$1:Lcom/chimeragaming/pixelnavigator/games/megamanbn5/MegaManBn5TeamColonelTrackingView$Session;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 2
+
+    .line 0
+    iget-object v0, p0, Lcom/chimeragaming/pixelnavigator/games/megamanbn5/MegaManBn5TeamColonelTrackingView$$ExternalSyntheticLambda6;->f$0:Lcom/chimeragaming/pixelnavigator/games/megamanbn5/MegaManBn5TeamColonelTrackingView;
+
+    iget-object v1, p0, Lcom/chimeragaming/pixelnavigator/games/megamanbn5/MegaManBn5TeamColonelTrackingView$$ExternalSyntheticLambda6;->f$1:Lcom/chimeragaming/pixelnavigator/games/megamanbn5/MegaManBn5TeamColonelTrackingView$Session;
+
+    invoke-virtual {v0, v1}, Lcom/chimeragaming/pixelnavigator/games/megamanbn5/MegaManBn5TeamColonelTrackingView;->lambda$onAttachedToWindow$2$com-chimeragaming-pixelnavigator-games-megamanbn5-MegaManBn5TeamColonelTrackingView(Lcom/chimeragaming/pixelnavigator/games/megamanbn5/MegaManBn5TeamColonelTrackingView$Session;)V
+
+    return-void
+.end method

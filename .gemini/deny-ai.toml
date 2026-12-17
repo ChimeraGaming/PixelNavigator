@@ -1,0 +1,5 @@
+[[rule]]
+toolName = "*"
+decision = "deny"
+priority = 999
+denyMessage = "AI agent access is prohibited by the repository maintainer."

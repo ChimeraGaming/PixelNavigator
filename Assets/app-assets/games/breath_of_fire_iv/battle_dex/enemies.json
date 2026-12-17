@@ -1,0 +1,5071 @@
+{
+  "schema": 2,
+  "sourceBuild": "SLUS-01324",
+  "enemies": [
+    {
+      "drops": [
+        {
+          "name": "Spirit Ring",
+          "rateRank": 7,
+          "nativeItemId": 810
+        }
+      ],
+      "steal": {
+        "name": "Moon Tears",
+        "rateRank": 7,
+        "nativeItemId": 36
+      },
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "A-tur",
+      "hp": 43000,
+      "ap": 1000,
+      "power": 260,
+      "defense": 125,
+      "agility": 105,
+      "intelligence": 100,
+      "experience": 50000,
+      "zenny": 0,
+      "spriteId": 157,
+      "key": "a_tur",
+      "nativeSource": "/BIN/BWORLD/BOSS020.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "drops": [
+        {
+          "name": "Water Ward",
+          "rateRank": 7,
+          "nativeItemId": 816
+        }
+      ],
+      "steal": {
+        "name": "Water Bomb",
+        "rateRank": 7,
+        "nativeItemId": 29
+      },
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Agiel",
+      "hp": 1200,
+      "ap": 100,
+      "power": 80,
+      "defense": 60,
+      "agility": 35,
+      "intelligence": 5,
+      "experience": 2500,
+      "zenny": 0,
+      "spriteId": 154,
+      "key": "agiel",
+      "nativeSource": "/BIN/BWORLD/BOSS018.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "drops": [
+        {
+          "name": "Fish-head",
+          "rateRank": 7,
+          "nativeItemId": 21
+        }
+      ],
+      "steal": {
+        "name": "Deep Diver",
+        "rateRank": 7,
+        "nativeItemId": 840
+      },
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Angler",
+      "hp": 22000,
+      "ap": 250,
+      "power": 260,
+      "defense": 130,
+      "agility": 105,
+      "intelligence": 200,
+      "experience": 12000,
+      "zenny": 1300,
+      "spriteId": 138,
+      "key": "angler",
+      "nativeSource": "/BIN/BWORLD/BOSS031.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "key": "archer",
+      "name": "Archer",
+      "hp": 600,
+      "ap": 20,
+      "power": 50,
+      "defense": 35,
+      "agility": 13,
+      "intelligence": 8,
+      "experience": 130,
+      "zenny": 30,
+      "steal": {
+        "name": "Healing Herb",
+        "rateRank": 5,
+        "nativeItemId": 1
+      },
+      "drops": [],
+      "learnableSkills": [],
+      "sprite": "archer.png",
+      "spriteId": 179,
+      "nativeSource": "/BIN/BWORLD/AREAB128.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "armor",
+      "name": "Armor",
+      "hp": 580,
+      "ap": 36,
+      "power": 30,
+      "defense": 28,
+      "agility": 17,
+      "intelligence": 8,
+      "experience": 80,
+      "zenny": 55,
+      "steal": {
+        "name": "Raptor Claws",
+        "rateRank": 3,
+        "nativeItemId": 326
+      },
+      "drops": [
+        {
+          "name": "Cuirass",
+          "rateRank": 1,
+          "nativeItemId": 515
+        }
+      ],
+      "learnableSkills": [
+        "Wild swing"
+      ],
+      "sprite": "armor.png",
+      "spriteId": 60,
+      "nativeSource": "/BIN/BWORLD/AREAB044.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "army_bat",
+      "name": "Army Bat",
+      "hp": 8,
+      "ap": 45,
+      "power": 45,
+      "defense": 1,
+      "agility": 33,
+      "intelligence": 2,
+      "experience": 30,
+      "zenny": 20,
+      "steal": {
+        "name": "Berries",
+        "rateRank": 3,
+        "nativeItemId": 6
+      },
+      "drops": [],
+      "learnableSkills": [],
+      "sprite": "armybat.png",
+      "spriteId": 116,
+      "nativeSource": "/BIN/BWORLD/AREAB028.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "drops": [
+        {
+          "name": "Ivory Bangle",
+          "rateRank": 2,
+          "nativeItemId": 793
+        }
+      ],
+      "steal": {
+        "name": "Royal Sword",
+        "rateRank": 2,
+        "nativeItemId": 276
+      },
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Astral",
+      "hp": 60000,
+      "ap": 1000,
+      "power": 300,
+      "defense": 140,
+      "agility": 115,
+      "intelligence": 60,
+      "experience": 0,
+      "zenny": 0,
+      "spriteId": 167,
+      "key": "astral",
+      "nativeSource": "/BIN/BWORLD/BOSS026.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "drops": [
+        {
+          "name": "Wind Ward",
+          "rateRank": 7,
+          "nativeItemId": 815
+        }
+      ],
+      "steal": {
+        "name": "Weather Vane",
+        "rateRank": 7,
+        "nativeItemId": 23
+      },
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Azeus",
+      "hp": 1200,
+      "ap": 100,
+      "power": 80,
+      "defense": 60,
+      "agility": 35,
+      "intelligence": 5,
+      "experience": 2500,
+      "zenny": 0,
+      "spriteId": 153,
+      "key": "azeus",
+      "nativeSource": "/BIN/BWORLD/BOSS018.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "drops": [
+        {
+          "name": "PointedStick",
+          "rateRank": 3,
+          "nativeItemId": 287
+        }
+      ],
+      "steal": {
+        "name": "Apple",
+        "rateRank": 5,
+        "nativeItemId": 7
+      },
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Baby Goo",
+      "hp": 2800,
+      "ap": 50,
+      "power": 195,
+      "defense": 110,
+      "agility": 70,
+      "intelligence": 999,
+      "experience": 1700,
+      "zenny": 300,
+      "spriteId": 194,
+      "key": "baby_goo",
+      "nativeSource": "/BIN/BWORLD/AREAB099.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "key": "bad_coil",
+      "name": "Bad Coil",
+      "hp": 1400,
+      "ap": 60,
+      "power": 100,
+      "defense": 70,
+      "agility": 10,
+      "intelligence": 20,
+      "experience": 310,
+      "zenny": 80,
+      "steal": {
+        "name": "Vitamin",
+        "rateRank": 3,
+        "nativeItemId": 2
+      },
+      "drops": [
+        {
+          "name": "Ginseng",
+          "rateRank": 2,
+          "nativeItemId": 37
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "bad_coil.png",
+      "spriteId": 43,
+      "nativeSource": "/BIN/BWORLD/AREAB048.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "bandit",
+      "name": "Bandit",
+      "hp": 500,
+      "ap": 10,
+      "power": 37,
+      "defense": 22,
+      "agility": 18,
+      "intelligence": 12,
+      "experience": 60,
+      "zenny": 80,
+      "steal": {
+        "name": "Moon Sword",
+        "rateRank": 3,
+        "nativeItemId": 262
+      },
+      "drops": [
+        {
+          "name": "Healing Herb",
+          "rateRank": 6,
+          "nativeItemId": 1
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "bandit.png",
+      "spriteId": 24,
+      "nativeSource": "/BIN/BWORLD/AREAB117.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "beetroop",
+      "name": "BeeTroop",
+      "hp": 800,
+      "ap": 34,
+      "power": 38,
+      "defense": 23,
+      "agility": 20,
+      "intelligence": 15,
+      "experience": 120,
+      "zenny": 100,
+      "steal": {
+        "name": "Healing Herb",
+        "rateRank": 7,
+        "nativeItemId": 1
+      },
+      "drops": [],
+      "learnableSkills": [
+        "Wild Swing"
+      ],
+      "sprite": "beetroop.png",
+      "spriteId": 20,
+      "nativeSource": "/BIN/BWORLD/AREAB036.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "beihl",
+      "name": "Beihl",
+      "hp": 5000,
+      "ap": 130,
+      "power": 230,
+      "defense": 130,
+      "agility": 50,
+      "intelligence": 3,
+      "experience": 3000,
+      "zenny": 380,
+      "steal": {
+        "name": "Ouroboros",
+        "rateRank": 2,
+        "nativeItemId": 297
+      },
+      "drops": [
+        {
+          "name": "Magic Shard",
+          "rateRank": 2,
+          "nativeItemId": 17
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "beihl.png",
+      "spriteId": 97,
+      "nativeSource": "/BIN/BWORLD/AREAB102.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "drops": [
+        {
+          "name": "Magic Shard",
+          "rateRank": 6,
+          "nativeItemId": 17
+        }
+      ],
+      "steal": {
+        "name": "Wisdom Seed",
+        "rateRank": 5,
+        "nativeItemId": 8
+      },
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Bellwyd",
+      "hp": 1300,
+      "ap": 160,
+      "power": 360,
+      "defense": 300,
+      "agility": 185,
+      "intelligence": 280,
+      "experience": 1000,
+      "zenny": 50,
+      "spriteId": 148,
+      "key": "bellwyd",
+      "nativeSource": "/BIN/BWORLD/BOSS015.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "key": "berserkr",
+      "name": "Berserkr",
+      "hp": 1500,
+      "ap": 100,
+      "power": 160,
+      "defense": 90,
+      "agility": 1,
+      "intelligence": 30,
+      "experience": 1000,
+      "zenny": 200,
+      "steal": {
+        "name": "Aurum",
+        "rateRank": 4,
+        "nativeItemId": 35
+      },
+      "drops": [
+        {
+          "name": "Bent Screw",
+          "rateRank": 6,
+          "nativeItemId": 114
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "berserkr.png",
+      "spriteId": 126,
+      "nativeSource": "/BIN/BWORLD/AREAB084.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "drops": [
+        {
+          "name": "Protein",
+          "rateRank": 1,
+          "nativeItemId": 19
+        }
+      ],
+      "steal": {
+        "name": "Loins",
+        "rateRank": 3,
+        "nativeItemId": 87
+      },
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Bilbao",
+      "hp": 1700,
+      "ap": 80,
+      "power": 210,
+      "defense": 160,
+      "agility": 125,
+      "intelligence": 1,
+      "experience": 2800,
+      "zenny": 230,
+      "spriteId": 96,
+      "key": "bilbao",
+      "nativeSource": "/BIN/BWORLD/AREAB107.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "drops": [
+        {
+          "name": "Ginseng",
+          "rateRank": 1,
+          "nativeItemId": 37
+        }
+      ],
+      "steal": {
+        "name": "Roast",
+        "rateRank": 3,
+        "nativeItemId": 85
+      },
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Bilboa",
+      "hp": 2500,
+      "ap": 20,
+      "power": 65,
+      "defense": 25,
+      "agility": 30,
+      "intelligence": 1,
+      "experience": 230,
+      "zenny": 80,
+      "spriteId": 181,
+      "key": "bilboa",
+      "nativeSource": "/BIN/BWORLD/AREAB113.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "drops": [
+        {
+          "name": "Protein",
+          "rateRank": 1,
+          "nativeItemId": 19
+        }
+      ],
+      "steal": {
+        "name": "Roast",
+        "rateRank": 2,
+        "nativeItemId": 85
+      },
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Bilbul",
+      "hp": 780,
+      "ap": 20,
+      "power": 80,
+      "defense": 40,
+      "agility": 50,
+      "intelligence": 25,
+      "experience": 280,
+      "zenny": 60,
+      "spriteId": 69,
+      "key": "bilbul",
+      "nativeSource": "/BIN/BWORLD/AREAB118.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "drops": [
+        {
+          "name": "Belladonna",
+          "rateRank": 2,
+          "nativeItemId": 33
+        }
+      ],
+      "steal": {
+        "name": "Dark Draught",
+        "rateRank": 2,
+        "nativeItemId": 111
+      },
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "BlackGoo",
+      "hp": 2300,
+      "ap": 50,
+      "power": 240,
+      "defense": 180,
+      "agility": 175,
+      "intelligence": 220,
+      "experience": 3200,
+      "zenny": 550,
+      "spriteId": 10,
+      "key": "blackgoo",
+      "nativeSource": "/BIN/BWORLD/AREAB099.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "key": "bloodbat",
+      "name": "BloodBat",
+      "hp": 300,
+      "ap": 16,
+      "power": 72,
+      "defense": 40,
+      "agility": 50,
+      "intelligence": 20,
+      "experience": 180,
+      "zenny": 80,
+      "steal": {
+        "name": "Straw",
+        "rateRank": 3,
+        "nativeItemId": 77
+      },
+      "drops": [
+        {
+          "name": "Life Shard",
+          "rateRank": 1,
+          "nativeItemId": 16
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "bloodbat.png",
+      "spriteId": 22,
+      "nativeSource": "/BIN/BWORLD/AREAB051.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "blue_cap",
+      "name": "Blue Cap",
+      "hp": 950,
+      "ap": 20,
+      "power": 76,
+      "defense": 45,
+      "agility": 18,
+      "intelligence": 1,
+      "experience": 190,
+      "zenny": 40,
+      "steal": {
+        "name": "Bird Drop",
+        "rateRank": 5,
+        "nativeItemId": 112
+      },
+      "drops": [
+        {
+          "name": "Water Bomb",
+          "rateRank": 3,
+          "nativeItemId": 29
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "blue_cap.png",
+      "spriteId": 25,
+      "nativeSource": "/BIN/BWORLD/AREAB113.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "blueball",
+      "name": "BlueBall",
+      "hp": 1300,
+      "ap": 30,
+      "power": 96,
+      "defense": 56,
+      "agility": 60,
+      "intelligence": 13,
+      "experience": 380,
+      "zenny": 60,
+      "steal": {
+        "name": "Water Seed",
+        "rateRank": 3,
+        "nativeItemId": 90
+      },
+      "drops": [
+        {
+          "name": "Croc Tear",
+          "rateRank": 4,
+          "nativeItemId": 10
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "blueball.png",
+      "spriteId": 5,
+      "nativeSource": "/BIN/BWORLD/AREAB118.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "drops": [
+        {
+          "name": "Life Shard",
+          "rateRank": 6,
+          "nativeItemId": 16
+        }
+      ],
+      "steal": null,
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Bokta",
+      "hp": 1500,
+      "ap": 100,
+      "power": 62,
+      "defense": 50,
+      "agility": 40,
+      "intelligence": 10,
+      "experience": 300,
+      "zenny": 60,
+      "spriteId": 44,
+      "key": "bokta",
+      "nativeSource": "/BIN/BWORLD/AREAB030.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "key": "bollor",
+      "name": "Bollor",
+      "hp": 1400,
+      "ap": 15,
+      "power": 105,
+      "defense": 60,
+      "agility": 20,
+      "intelligence": 50,
+      "experience": 330,
+      "zenny": 150,
+      "steal": {
+        "name": "Weather Vane",
+        "rateRank": 3,
+        "nativeItemId": 23
+      },
+      "drops": [
+        {
+          "name": "Weather Wand",
+          "rateRank": 2,
+          "nativeItemId": 338
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "bollor.png",
+      "spriteId": 41,
+      "nativeSource": "/BIN/BWORLD/AREAB069.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "bolt_trp",
+      "name": "Bolt Trp",
+      "hp": 200,
+      "ap": 60,
+      "power": 120,
+      "defense": 80,
+      "agility": 90,
+      "intelligence": 40,
+      "experience": 850,
+      "zenny": 180,
+      "steal": {
+        "name": "Bent Screw",
+        "rateRank": 3,
+        "nativeItemId": 114
+      },
+      "drops": [
+        {
+          "name": "FeatherSword",
+          "rateRank": 2,
+          "nativeItemId": 270
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "bolt_trp.png",
+      "spriteId": 94,
+      "nativeSource": "/BIN/BWORLD/AREAB127.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "boltarch",
+      "name": "BoltArch",
+      "hp": 200,
+      "ap": 70,
+      "power": 130,
+      "defense": 90,
+      "agility": 100,
+      "intelligence": 40,
+      "experience": 850,
+      "zenny": 250,
+      "steal": {
+        "name": "Bent Screw",
+        "rateRank": 3,
+        "nativeItemId": 114
+      },
+      "drops": [
+        {
+          "name": "Lgt.Clothing",
+          "rateRank": 2,
+          "nativeItemId": 538
+        }
+      ],
+      "learnableSkills": [
+        "Double Blow",
+        "Mind Flay",
+        "MultiStrike"
+      ],
+      "sprite": "boltarch.png",
+      "spriteId": 93,
+      "nativeSource": "/BIN/BWORLD/AREAB127.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "boltmage",
+      "name": "BoltMage",
+      "hp": 200,
+      "ap": 120,
+      "power": 125,
+      "defense": 80,
+      "agility": 120,
+      "intelligence": 50,
+      "experience": 900,
+      "zenny": 230,
+      "steal": {
+        "name": "Bent Screw",
+        "rateRank": 3,
+        "nativeItemId": 114
+      },
+      "drops": [
+        {
+          "name": "Wisdom Ring",
+          "rateRank": 2,
+          "nativeItemId": 781
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "boltmage.png",
+      "spriteId": 95,
+      "nativeSource": "/BIN/BWORLD/AREAB127.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "bot",
+      "name": "Bot",
+      "hp": 1100,
+      "ap": 26,
+      "power": 81,
+      "defense": 52,
+      "agility": 25,
+      "intelligence": 15,
+      "experience": 330,
+      "zenny": 0,
+      "steal": {
+        "name": "Bent Screw",
+        "rateRank": 6,
+        "nativeItemId": 114
+      },
+      "drops": [
+        {
+          "name": "Aurum",
+          "rateRank": 5,
+          "nativeItemId": 35
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "bot.png",
+      "spriteId": 57,
+      "nativeSource": "/BIN/BWORLD/AREAB055.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "bttlsuit",
+      "name": "BttlSuit",
+      "hp": 3500,
+      "ap": 65,
+      "power": 162,
+      "defense": 120,
+      "agility": 35,
+      "intelligence": 40,
+      "experience": 1800,
+      "zenny": 280,
+      "steal": {
+        "name": "Stunner",
+        "rateRank": 2,
+        "nativeItemId": 331
+      },
+      "drops": [
+        {
+          "name": "Gideon'sGarb",
+          "rateRank": 2,
+          "nativeItemId": 542
+        }
+      ],
+      "learnableSkills": [
+        "Focus",
+        "Wild Swing"
+      ],
+      "sprite": "bttlsuit.png",
+      "spriteId": 79,
+      "nativeSource": "/BIN/BWORLD/AREAB121.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "cadaver",
+      "name": "Cadaver",
+      "hp": 1000,
+      "ap": 10,
+      "power": 50,
+      "defense": 5,
+      "agility": 16,
+      "intelligence": 10,
+      "experience": 65,
+      "zenny": 32,
+      "steal": {
+        "name": "Chain Cap",
+        "rateRank": 2,
+        "nativeItemId": 514
+      },
+      "drops": [
+        {
+          "name": "Rotten Meat",
+          "rateRank": 2,
+          "nativeItemId": 113
+        }
+      ],
+      "learnableSkills": [
+        "Feint"
+      ],
+      "sprite": "cadaver.png",
+      "spriteId": 64,
+      "nativeSource": "/BIN/BWORLD/AREAB123.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "drops": [
+        {
+          "name": "MultiVitamin",
+          "rateRank": 2,
+          "nativeItemId": 3
+        }
+      ],
+      "steal": {
+        "name": "Electrode",
+        "rateRank": 3,
+        "nativeItemId": 27
+      },
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Cairn",
+      "hp": 1000,
+      "ap": 50,
+      "power": 220,
+      "defense": 310,
+      "agility": 120,
+      "intelligence": 50,
+      "experience": 2000,
+      "zenny": 800,
+      "spriteId": 13,
+      "key": "cairn",
+      "nativeSource": "/BIN/BWORLD/AREAB063.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "key": "cap",
+      "name": "Cap",
+      "hp": 170,
+      "ap": 13,
+      "power": 18,
+      "defense": 10,
+      "agility": 9,
+      "intelligence": 1,
+      "experience": 7,
+      "zenny": 8,
+      "steal": {
+        "name": "Berries",
+        "rateRank": 4,
+        "nativeItemId": 6
+      },
+      "drops": [
+        {
+          "name": "Healing Herb",
+          "rateRank": 2,
+          "nativeItemId": 1
+        }
+      ],
+      "learnableSkills": [
+        "Distracted"
+      ],
+      "sprite": "cap.png",
+      "spriteId": 9,
+      "nativeSource": "/BIN/BWORLD/AREAB117.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "catrpilr",
+      "name": "Catrpilr",
+      "hp": 600,
+      "ap": 20,
+      "power": 62,
+      "defense": 35,
+      "agility": 10,
+      "intelligence": 1,
+      "experience": 90,
+      "zenny": 50,
+      "steal": {
+        "name": "Berries",
+        "rateRank": 4,
+        "nativeItemId": 6
+      },
+      "drops": [
+        {
+          "name": "Panacea",
+          "rateRank": 2,
+          "nativeItemId": 14
+        }
+      ],
+      "learnableSkills": [
+        "Feint"
+      ],
+      "sprite": "",
+      "spriteId": 30,
+      "nativeSource": "/BIN/BWORLD/AREAB038.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "chingol",
+      "name": "Chingol",
+      "hp": 4000,
+      "ap": 86,
+      "power": 215,
+      "defense": 100,
+      "agility": 16,
+      "intelligence": 8,
+      "experience": 2300,
+      "zenny": 380,
+      "steal": {
+        "name": "Toothpick",
+        "rateRank": 5,
+        "nativeItemId": 822
+      },
+      "drops": [
+        {
+          "name": "Holy Mantle",
+          "rateRank": 2,
+          "nativeItemId": 791
+        }
+      ],
+      "learnableSkills": [
+        "Shadowwalk"
+      ],
+      "sprite": "chingol.png",
+      "spriteId": 38,
+      "nativeSource": "/BIN/BWORLD/AREAB098.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "drops": [
+        {
+          "name": "Magic Shard",
+          "rateRank": 6,
+          "nativeItemId": 17
+        }
+      ],
+      "steal": null,
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Chkom",
+      "hp": 1600,
+      "ap": 100,
+      "power": 60,
+      "defense": 50,
+      "agility": 45,
+      "intelligence": 20,
+      "experience": 320,
+      "zenny": 50,
+      "spriteId": 45,
+      "key": "chkom",
+      "nativeSource": "/BIN/BWORLD/AREAB030.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "key": "chopam",
+      "name": "Chopam",
+      "hp": 10000,
+      "ap": 30,
+      "power": 250,
+      "defense": 10,
+      "agility": 100,
+      "intelligence": 50,
+      "experience": 4000,
+      "zenny": 5000,
+      "steal": {
+        "name": "Mass Driver",
+        "rateRank": 1,
+        "nativeItemId": 334
+      },
+      "drops": [
+        {
+          "name": "Chopam Plate",
+          "rateRank": 6,
+          "nativeItemId": 532
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "chopam.png",
+      "spriteId": 189,
+      "nativeSource": "/BIN/BWORLD/AREAB083.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "drops": [],
+      "steal": {
+        "name": "Soul Gem",
+        "rateRank": 4,
+        "nativeItemId": 811
+      },
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Copycat",
+      "hp": 2000,
+      "ap": 30,
+      "power": 100,
+      "defense": 60,
+      "agility": 50,
+      "intelligence": 20,
+      "experience": 1000,
+      "zenny": 800,
+      "spriteId": 67,
+      "key": "copycat",
+      "nativeSource": "/BIN/BWORLD/AREAB047.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "key": "cracker",
+      "name": "Cracker",
+      "hp": 800,
+      "ap": 20,
+      "power": 68,
+      "defense": 44,
+      "agility": 70,
+      "intelligence": 120,
+      "experience": 240,
+      "zenny": 75,
+      "steal": {
+        "name": "Berries",
+        "rateRank": 4,
+        "nativeItemId": 6
+      },
+      "drops": [
+        {
+          "name": "Swallow Eye",
+          "rateRank": 1,
+          "nativeItemId": 20
+        }
+      ],
+      "learnableSkills": [
+        "Mind Flay"
+      ],
+      "sprite": "cracker.png",
+      "spriteId": 120,
+      "nativeSource": "/BIN/BWORLD/AREAB106.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "crawler",
+      "name": "Crawler",
+      "hp": 950,
+      "ap": 40,
+      "power": 83,
+      "defense": 50,
+      "agility": 50,
+      "intelligence": 1,
+      "experience": 260,
+      "zenny": 60,
+      "steal": {
+        "name": "Tail",
+        "rateRank": 3,
+        "nativeItemId": 845
+      },
+      "drops": [],
+      "learnableSkills": [
+        "Air Raid"
+      ],
+      "sprite": "crawler.png",
+      "spriteId": 118,
+      "nativeSource": "/BIN/BWORLD/AREAB065.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "cyclops",
+      "name": "Cyclops",
+      "hp": 10000,
+      "ap": 100,
+      "power": 230,
+      "defense": 60,
+      "agility": 100,
+      "intelligence": 5,
+      "experience": 3500,
+      "zenny": 200,
+      "steal": {
+        "name": "StrengthSeed",
+        "rateRank": 4,
+        "nativeItemId": 96
+      },
+      "drops": [],
+      "learnableSkills": [],
+      "sprite": "cyclops.png",
+      "spriteId": 62,
+      "nativeSource": "/BIN/BWORLD/AREAB090.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "deathbot",
+      "name": "DeathBot",
+      "hp": 3000,
+      "ap": 300,
+      "power": 160,
+      "defense": 100,
+      "agility": 100,
+      "intelligence": 45,
+      "experience": 1800,
+      "zenny": 350,
+      "steal": {
+        "name": "Aurum",
+        "rateRank": 3,
+        "nativeItemId": 35
+      },
+      "drops": [
+        {
+          "name": "Repeater",
+          "rateRank": 1,
+          "nativeItemId": 320
+        }
+      ],
+      "learnableSkills": [
+        "Spirit Blast"
+      ],
+      "sprite": "death_bot.png",
+      "spriteId": 125,
+      "nativeSource": "/BIN/BWORLD/AREAB085.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "decoy",
+      "name": "Decoy",
+      "hp": 2500,
+      "ap": 10,
+      "power": 128,
+      "defense": 70,
+      "agility": 110,
+      "intelligence": 1,
+      "experience": 880,
+      "zenny": 150,
+      "steal": {
+        "name": "Mouth Gag",
+        "rateRank": 3,
+        "nativeItemId": 44
+      },
+      "drops": [
+        {
+          "name": "Dancer",
+          "rateRank": 4,
+          "nativeItemId": 834
+        }
+      ],
+      "learnableSkills": [
+        "Blind"
+      ],
+      "sprite": "decoy.png",
+      "spriteId": 102,
+      "nativeSource": "/BIN/BWORLD/AREAB077.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "drops": [],
+      "steal": null,
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Diviner",
+      "hp": 2500,
+      "ap": 1000,
+      "power": 300,
+      "defense": 100,
+      "agility": 100,
+      "intelligence": 40,
+      "experience": 5000,
+      "zenny": 0,
+      "spriteId": 165,
+      "key": "diviner",
+      "nativeSource": "/BIN/BWORLD/BOSS028.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "drops": [
+        {
+          "name": "Moon Tears",
+          "rateRank": 7,
+          "nativeItemId": 36
+        }
+      ],
+      "steal": {
+        "name": "Belladonna",
+        "rateRank": 7,
+        "nativeItemId": 33
+      },
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Dragonne",
+      "hp": 30000,
+      "ap": 1000,
+      "power": 250,
+      "defense": 140,
+      "agility": 105,
+      "intelligence": 100,
+      "experience": 60000,
+      "zenny": 3000,
+      "spriteId": 168,
+      "key": "dragonne",
+      "nativeSource": "/BIN/BWORLD/BOSS030.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "key": "drake",
+      "name": "Drake",
+      "hp": 1000,
+      "ap": 30,
+      "power": 60,
+      "defense": 38,
+      "agility": 1,
+      "intelligence": 50,
+      "experience": 220,
+      "zenny": 210,
+      "steal": {
+        "name": "Moon Sword",
+        "rateRank": 2,
+        "nativeItemId": 262
+      },
+      "drops": [
+        {
+          "name": "Fire Seed",
+          "rateRank": 1,
+          "nativeItemId": 88
+        }
+      ],
+      "learnableSkills": [
+        "Burn",
+        "Flame Strike"
+      ],
+      "sprite": "drake.png",
+      "spriteId": 99,
+      "nativeSource": "/BIN/BWORLD/AREAB040.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "egg_gang",
+      "name": "Egg Gang",
+      "hp": 2000,
+      "ap": 60,
+      "power": 150,
+      "defense": 100,
+      "agility": 35,
+      "intelligence": 40,
+      "experience": 1100,
+      "zenny": 350,
+      "steal": {
+        "name": "Wisdom Seed",
+        "rateRank": 2,
+        "nativeItemId": 8
+      },
+      "drops": [
+        {
+          "name": "Protein",
+          "rateRank": 2,
+          "nativeItemId": 19
+        }
+      ],
+      "learnableSkills": [
+        "Magic Ball"
+      ],
+      "sprite": "egg_gang.png",
+      "spriteId": 85,
+      "nativeSource": "/BIN/BWORLD/AREAB109.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "elitetrp",
+      "name": "EliteTrp",
+      "hp": 1000,
+      "ap": 100,
+      "power": 330,
+      "defense": 220,
+      "agility": 180,
+      "intelligence": 100,
+      "experience": 800,
+      "zenny": 0,
+      "steal": null,
+      "drops": [],
+      "learnableSkills": [
+        "Target"
+      ],
+      "sprite": "elitetrp.png",
+      "spriteId": 166,
+      "nativeSource": "/BIN/BWORLD/BOSS024.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "drops": [],
+      "steal": null,
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Evoker",
+      "hp": 2500,
+      "ap": 1000,
+      "power": 300,
+      "defense": 100,
+      "agility": 100,
+      "intelligence": 40,
+      "experience": 5000,
+      "zenny": 0,
+      "spriteId": 165,
+      "key": "evoker",
+      "nativeSource": "/BIN/BWORLD/BOSS024.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "key": "eye_goo",
+      "name": "Eye Goo",
+      "hp": 150,
+      "ap": 5,
+      "power": 16,
+      "defense": 12,
+      "agility": 3,
+      "intelligence": 1,
+      "experience": 8,
+      "zenny": 6,
+      "steal": {
+        "name": "Croc Tear",
+        "rateRank": 4,
+        "nativeItemId": 10
+      },
+      "drops": [
+        {
+          "name": "Healing Herb",
+          "rateRank": 2,
+          "nativeItemId": 1
+        }
+      ],
+      "learnableSkills": [
+        "Rest"
+      ],
+      "sprite": "eye_goo.png",
+      "spriteId": 2,
+      "nativeSource": "/BIN/BWORLD/AREAB130.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "drops": [
+        {
+          "name": "Magic Shard",
+          "rateRank": 7,
+          "nativeItemId": 17
+        }
+      ],
+      "steal": null,
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Fantam",
+      "hp": 5000,
+      "ap": 1000,
+      "power": 66,
+      "defense": 40,
+      "agility": 45,
+      "intelligence": 20,
+      "experience": 5000,
+      "zenny": 1800,
+      "spriteId": 133,
+      "key": "fantam",
+      "nativeSource": "/BIN/BWORLD/BOSS005.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "key": "fiend",
+      "name": "Fiend",
+      "hp": 1300,
+      "ap": 40,
+      "power": 86,
+      "defense": 50,
+      "agility": 45,
+      "intelligence": 20,
+      "experience": 300,
+      "zenny": 350,
+      "steal": {
+        "name": "Belladonna",
+        "rateRank": 3,
+        "nativeItemId": 33
+      },
+      "drops": [
+        {
+          "name": "Diamond Ring",
+          "rateRank": 2,
+          "nativeItemId": 803
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "fiend.png",
+      "spriteId": 8,
+      "nativeSource": "/BIN/BWORLD/AREAB130.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "fireant",
+      "name": "FireAnt",
+      "hp": 2000,
+      "ap": 50,
+      "power": 105,
+      "defense": 57,
+      "agility": 75,
+      "intelligence": 15,
+      "experience": 840,
+      "zenny": 430,
+      "steal": {
+        "name": "Fire Seed",
+        "rateRank": 4,
+        "nativeItemId": 88
+      },
+      "drops": [],
+      "learnableSkills": [
+        "Flame Strike"
+      ],
+      "sprite": "fireant.png",
+      "spriteId": 128,
+      "nativeSource": "/BIN/BWORLD/AREAB115.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "drops": [
+        {
+          "name": "Bell Collar",
+          "rateRank": 2,
+          "nativeItemId": 790
+        }
+      ],
+      "steal": {
+        "name": "Icicle",
+        "rateRank": 2,
+        "nativeItemId": 30
+      },
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "FireWing",
+      "hp": 2700,
+      "ap": 100,
+      "power": 205,
+      "defense": 110,
+      "agility": 90,
+      "intelligence": 1,
+      "experience": 1800,
+      "zenny": 150,
+      "spriteId": 70,
+      "key": "firewing",
+      "nativeSource": "/BIN/BWORLD/AREAB103.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "key": "firewyd",
+      "name": "Firewyd",
+      "hp": 900,
+      "ap": 36,
+      "power": 62,
+      "defense": 36,
+      "agility": 30,
+      "intelligence": 50,
+      "experience": 280,
+      "zenny": 65,
+      "steal": {
+        "name": "ScorchedRice",
+        "rateRank": 3,
+        "nativeItemId": 34
+      },
+      "drops": [
+        {
+          "name": "Fire Seed",
+          "rateRank": 2,
+          "nativeItemId": 88
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "firewyd.png",
+      "spriteId": 16,
+      "nativeSource": "/BIN/BWORLD/AREAB032.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "flue_goo",
+      "name": "Flue Goo",
+      "hp": 320,
+      "ap": 5,
+      "power": 38,
+      "defense": 14,
+      "agility": 13,
+      "intelligence": 1,
+      "experience": 40,
+      "zenny": 16,
+      "steal": {
+        "name": "Healing Herb",
+        "rateRank": 4,
+        "nativeItemId": 1
+      },
+      "drops": [
+        {
+          "name": "Vitamin",
+          "rateRank": 2,
+          "nativeItemId": 2
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "flue_goo.png",
+      "spriteId": 12,
+      "nativeSource": "/BIN/BWORLD/AREAB117.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "fragrans",
+      "name": "Fragrans",
+      "hp": 1500,
+      "ap": 80,
+      "power": 95,
+      "defense": 70,
+      "agility": 60,
+      "intelligence": 40,
+      "experience": 350,
+      "zenny": 700,
+      "steal": {
+        "name": "Knockout Gas",
+        "rateRank": 3,
+        "nativeItemId": 41
+      },
+      "drops": [
+        {
+          "name": "Ivory Dice",
+          "rateRank": 1,
+          "nativeItemId": 38
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "fragrans.png",
+      "spriteId": 36,
+      "nativeSource": "/BIN/BWORLD/AREAB125.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "fungoid",
+      "name": "Fungoid",
+      "hp": 420,
+      "ap": 35,
+      "power": 38,
+      "defense": 13,
+      "agility": 30,
+      "intelligence": 25,
+      "experience": 45,
+      "zenny": 25,
+      "steal": {
+        "name": "Healing Herb",
+        "rateRank": 4,
+        "nativeItemId": 1
+      },
+      "drops": [
+        {
+          "name": "Panacea",
+          "rateRank": 2,
+          "nativeItemId": 14
+        }
+      ],
+      "learnableSkills": [
+        "Command"
+      ],
+      "sprite": "fungoid.png",
+      "spriteId": 37,
+      "nativeSource": "/BIN/BWORLD/AREAB011.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "gasser",
+      "name": "Gasser",
+      "hp": 350,
+      "ap": 20,
+      "power": 32,
+      "defense": 14,
+      "agility": 12,
+      "intelligence": 5,
+      "experience": 18,
+      "zenny": 13,
+      "steal": {
+        "name": "Antidote",
+        "rateRank": 6,
+        "nativeItemId": 11
+      },
+      "drops": [
+        {
+          "name": "Healing Herb",
+          "rateRank": 5,
+          "nativeItemId": 1
+        }
+      ],
+      "learnableSkills": [
+        "Chlorine"
+      ],
+      "sprite": "gasser.png",
+      "spriteId": 15,
+      "nativeSource": "/BIN/BWORLD/AREAB004.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "gecko",
+      "name": "Gecko",
+      "hp": 4500,
+      "ap": 120,
+      "power": 230,
+      "defense": 120,
+      "agility": 110,
+      "intelligence": 300,
+      "experience": 3800,
+      "zenny": 20,
+      "steal": {
+        "name": "Dragon Scale",
+        "rateRank": 3,
+        "nativeItemId": 39
+      },
+      "drops": [
+        {
+          "name": "Ascension",
+          "rateRank": 1,
+          "nativeItemId": 272
+        }
+      ],
+      "learnableSkills": [
+        "Cleave",
+        "Triple Blow"
+      ],
+      "sprite": "gecko.png",
+      "spriteId": 100,
+      "nativeSource": "/BIN/BWORLD/AREAB103.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "drops": [
+        {
+          "name": "Taser",
+          "rateRank": 2,
+          "nativeItemId": 32
+        }
+      ],
+      "steal": {
+        "name": "Aurum",
+        "rateRank": 3,
+        "nativeItemId": 35
+      },
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Generatr",
+      "hp": 1500,
+      "ap": 400,
+      "power": 125,
+      "defense": 70,
+      "agility": 1,
+      "intelligence": 15,
+      "experience": 700,
+      "zenny": 800,
+      "spriteId": 185,
+      "key": "generatr",
+      "nativeSource": "/BIN/BWORLD/AREAB108.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "key": "ghost",
+      "name": "Ghost",
+      "hp": 230,
+      "ap": 12,
+      "power": 30,
+      "defense": 20,
+      "agility": 8,
+      "intelligence": 10,
+      "experience": 20,
+      "zenny": 50,
+      "steal": {
+        "name": "Popper",
+        "rateRank": 3,
+        "nativeItemId": 835
+      },
+      "drops": [
+        {
+          "name": "Knockout Gas",
+          "rateRank": 3,
+          "nativeItemId": 41
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "ghost.png",
+      "spriteId": 23,
+      "nativeSource": "/BIN/BWORLD/AREAB004.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "drops": [
+        {
+          "name": "Light Bangle",
+          "rateRank": 7,
+          "nativeItemId": 801
+        }
+      ],
+      "steal": {
+        "name": "Wisdom Fruit",
+        "rateRank": 7,
+        "nativeItemId": 9
+      },
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Glebe",
+      "hp": 17500,
+      "ap": 150,
+      "power": 128,
+      "defense": 75,
+      "agility": 60,
+      "intelligence": 22,
+      "experience": 15000,
+      "zenny": 12000,
+      "spriteId": 161,
+      "key": "glebe",
+      "nativeSource": "/BIN/BWORLD/BOSS023.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "key": "gntroach",
+      "name": "GntRoach",
+      "hp": 900,
+      "ap": 30,
+      "power": 80,
+      "defense": 25,
+      "agility": 75,
+      "intelligence": 50,
+      "experience": 290,
+      "zenny": 120,
+      "steal": {
+        "name": "Healing Herb",
+        "rateRank": 4,
+        "nativeItemId": 1
+      },
+      "drops": [
+        {
+          "name": "Vitamin",
+          "rateRank": 2,
+          "nativeItemId": 2
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "gntroach.png",
+      "spriteId": 63,
+      "nativeSource": "/BIN/BWORLD/AREAB040.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "gold_fly",
+      "name": "Gold Fly",
+      "hp": 1100,
+      "ap": 20,
+      "power": 185,
+      "defense": 40,
+      "agility": 100,
+      "intelligence": 40,
+      "experience": 400,
+      "zenny": 1200,
+      "steal": {
+        "name": "Strike Seed",
+        "rateRank": 3,
+        "nativeItemId": 100
+      },
+      "drops": [
+        {
+          "name": "Antidote",
+          "rateRank": 6,
+          "nativeItemId": 11
+        }
+      ],
+      "learnableSkills": [
+        "Chlorine",
+        "Snap"
+      ],
+      "sprite": "gold_fly.png",
+      "spriteId": 66,
+      "nativeSource": "/BIN/BWORLD/AREAB124.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "goldgang",
+      "name": "GoldGang",
+      "hp": 2500,
+      "ap": 60,
+      "power": 152,
+      "defense": 130,
+      "agility": 350,
+      "intelligence": 40,
+      "experience": 800,
+      "zenny": 10000,
+      "steal": {
+        "name": "Light Bangle",
+        "rateRank": 2,
+        "nativeItemId": 801
+      },
+      "drops": [
+        {
+          "name": "Divine Helm",
+          "rateRank": 1,
+          "nativeItemId": 775
+        }
+      ],
+      "learnableSkills": [
+        "Resist"
+      ],
+      "sprite": "gold_gang.png",
+      "spriteId": 86,
+      "nativeSource": "/BIN/BWORLD/AREAB109.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "gonger",
+      "name": "Gonger",
+      "hp": 1600,
+      "ap": 20,
+      "power": 175,
+      "defense": 140,
+      "agility": 20,
+      "intelligence": 60,
+      "experience": 1100,
+      "zenny": 130,
+      "steal": {
+        "name": "Phoenix Seed",
+        "rateRank": 4,
+        "nativeItemId": 94
+      },
+      "drops": [
+        {
+          "name": "Life Shard",
+          "rateRank": 2,
+          "nativeItemId": 16
+        }
+      ],
+      "learnableSkills": [
+        "Timed Blow"
+      ],
+      "sprite": "gonger.png",
+      "spriteId": 113,
+      "nativeSource": "/BIN/BWORLD/AREAB119.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "gonghead",
+      "name": "Gonghead",
+      "hp": 550,
+      "ap": 20,
+      "power": 30,
+      "defense": 36,
+      "agility": 16,
+      "intelligence": 6,
+      "experience": 75,
+      "zenny": 50,
+      "steal": {
+        "name": "Healing Herb",
+        "rateRank": 4,
+        "nativeItemId": 1
+      },
+      "drops": [
+        {
+          "name": "Dragon Scale",
+          "rateRank": 1,
+          "nativeItemId": 39
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "gonghead.png",
+      "spriteId": 55,
+      "nativeSource": "/BIN/BWORLD/AREAB091.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "goo_king",
+      "name": "Goo King",
+      "hp": 15000,
+      "ap": 200,
+      "power": 200,
+      "defense": 115,
+      "agility": 200,
+      "intelligence": 100,
+      "experience": 3000,
+      "zenny": 1000,
+      "steal": {
+        "name": "Apple",
+        "rateRank": 6,
+        "nativeItemId": 7
+      },
+      "drops": [
+        {
+          "name": "GooKingSword",
+          "rateRank": 1,
+          "nativeItemId": 277
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "goo_king.png",
+      "spriteId": 11,
+      "nativeSource": "/BIN/BWORLD/AREAB099.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "goocount",
+      "name": "GooCount",
+      "hp": 1000,
+      "ap": 50,
+      "power": 52,
+      "defense": 33,
+      "agility": 200,
+      "intelligence": 3,
+      "experience": 50,
+      "zenny": 30,
+      "steal": {
+        "name": "Apple",
+        "rateRank": 4,
+        "nativeItemId": 7
+      },
+      "drops": [
+        {
+          "name": "Ginseng",
+          "rateRank": 1,
+          "nativeItemId": 37
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "goo_count.png",
+      "spriteId": 50,
+      "nativeSource": "/BIN/BWORLD/AREAB111.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "goonurse",
+      "name": "GooNurse",
+      "hp": 1200,
+      "ap": 200,
+      "power": 200,
+      "defense": 90,
+      "agility": 135,
+      "intelligence": 200,
+      "experience": 400,
+      "zenny": 250,
+      "steal": {
+        "name": "Apple",
+        "rateRank": 5,
+        "nativeItemId": 7
+      },
+      "drops": [
+        {
+          "name": "Vitamins",
+          "rateRank": 2,
+          "nativeItemId": 5
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "goo_nurse.png",
+      "spriteId": 68,
+      "nativeSource": "/BIN/BWORLD/AREAB099.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "drops": [
+        {
+          "name": "UV Goggles",
+          "rateRank": 2,
+          "nativeItemId": 788
+        }
+      ],
+      "steal": {
+        "name": "Eye drops",
+        "rateRank": 6,
+        "nativeItemId": 12
+      },
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Grunt A",
+      "hp": 1300,
+      "ap": 40,
+      "power": 72,
+      "defense": 48,
+      "agility": 40,
+      "intelligence": 35,
+      "experience": 800,
+      "zenny": 150,
+      "spriteId": 141,
+      "key": "grunt_a",
+      "nativeSource": "/BIN/BWORLD/BOSS010.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "drops": [
+        {
+          "name": "UV Goggles",
+          "rateRank": 2,
+          "nativeItemId": 788
+        }
+      ],
+      "steal": {
+        "name": "Molotov",
+        "rateRank": 6,
+        "nativeItemId": 25
+      },
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Grunt B",
+      "hp": 1400,
+      "ap": 80,
+      "power": 72,
+      "defense": 48,
+      "agility": 45,
+      "intelligence": 30,
+      "experience": 800,
+      "zenny": 150,
+      "spriteId": 142,
+      "key": "grunt_b",
+      "nativeSource": "/BIN/BWORLD/BOSS010.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "drops": [
+        {
+          "name": "UV Goggles",
+          "rateRank": 3,
+          "nativeItemId": 788
+        }
+      ],
+      "steal": {
+        "name": "Knockout Gas",
+        "rateRank": 6,
+        "nativeItemId": 41
+      },
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Grunt C",
+      "hp": 1500,
+      "ap": 40,
+      "power": 73,
+      "defense": 45,
+      "agility": 60,
+      "intelligence": 38,
+      "experience": 1000,
+      "zenny": 200,
+      "spriteId": 143,
+      "key": "grunt_c",
+      "nativeSource": "/BIN/BWORLD/BOSS010.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "key": "guardian",
+      "name": "Guardian",
+      "hp": 2500,
+      "ap": 30,
+      "power": 165,
+      "defense": 100,
+      "agility": 80,
+      "intelligence": 10,
+      "experience": 1600,
+      "zenny": 450,
+      "steal": {
+        "name": "Iron Scraps",
+        "rateRank": 6,
+        "nativeItemId": 82
+      },
+      "drops": [
+        {
+          "name": "Repeater",
+          "rateRank": 1,
+          "nativeItemId": 320
+        }
+      ],
+      "learnableSkills": [
+        "Double Blow",
+        "Triple Blow"
+      ],
+      "sprite": "guardian.png",
+      "spriteId": 188,
+      "nativeSource": "/BIN/BWORLD/AREAB085.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "gulper",
+      "name": "Gulper",
+      "hp": 1000,
+      "ap": 8,
+      "power": 84,
+      "defense": 50,
+      "agility": 60,
+      "intelligence": 10,
+      "experience": 250,
+      "zenny": 105,
+      "steal": null,
+      "drops": [
+        {
+          "name": "Magic Shard",
+          "rateRank": 1,
+          "nativeItemId": 17
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "gulper.png",
+      "spriteId": 92,
+      "nativeSource": "/BIN/BWORLD/AREAB070.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "horseman",
+      "name": "Horseman",
+      "hp": 6000,
+      "ap": 300,
+      "power": 230,
+      "defense": 110,
+      "agility": 100,
+      "intelligence": 20,
+      "experience": 3500,
+      "zenny": 400,
+      "steal": {
+        "name": "Cleaver",
+        "rateRank": 2,
+        "nativeItemId": 284
+      },
+      "drops": [
+        {
+          "name": "Mist Armor",
+          "rateRank": 2,
+          "nativeItemId": 527
+        }
+      ],
+      "learnableSkills": [
+        "Triple Blow"
+      ],
+      "sprite": "horseman.png",
+      "spriteId": 115,
+      "nativeSource": "/BIN/BWORLD/AREAB097.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "ibomb",
+      "name": "Ibomb",
+      "hp": 1000,
+      "ap": 65,
+      "power": 100,
+      "defense": 150,
+      "agility": 1,
+      "intelligence": 30,
+      "experience": 1100,
+      "zenny": 300,
+      "steal": {
+        "name": "Vitamin",
+        "rateRank": 3,
+        "nativeItemId": 2
+      },
+      "drops": [
+        {
+          "name": "Napalm",
+          "rateRank": 3,
+          "nativeItemId": 31
+        }
+      ],
+      "learnableSkills": [
+        "Air Raid"
+      ],
+      "sprite": "ibomb.png",
+      "spriteId": 7,
+      "nativeSource": "/BIN/BWORLD/AREAB076.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "drops": [
+        {
+          "name": "Icicle",
+          "rateRank": 1,
+          "nativeItemId": 30
+        }
+      ],
+      "steal": {
+        "name": "Water Bomb",
+        "rateRank": 3,
+        "nativeItemId": 29
+      },
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Icebeak",
+      "hp": 1200,
+      "ap": 100,
+      "power": 80,
+      "defense": 48,
+      "agility": 50,
+      "intelligence": 1,
+      "experience": 320,
+      "zenny": 160,
+      "spriteId": 58,
+      "key": "icebeak",
+      "nativeSource": "/BIN/BWORLD/AREAB053.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "drops": [
+        {
+          "name": "HarmonicRing",
+          "rateRank": 7,
+          "nativeItemId": 820
+        }
+      ],
+      "steal": {
+        "name": "Vitamins",
+        "rateRank": 7,
+        "nativeItemId": 5
+      },
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Il",
+      "hp": 10000,
+      "ap": 1000,
+      "power": 220,
+      "defense": 90,
+      "agility": 1,
+      "intelligence": 10,
+      "experience": 25000,
+      "zenny": 0,
+      "spriteId": 149,
+      "key": "il",
+      "nativeSource": "/BIN/BWORLD/BOSS016.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "drops": [],
+      "steal": null,
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Infinity",
+      "hp": 9999,
+      "ap": 999,
+      "power": 190,
+      "defense": 190,
+      "agility": 150,
+      "intelligence": 190,
+      "experience": 0,
+      "zenny": 0,
+      "spriteId": 169,
+      "key": "infinity",
+      "nativeSource": "/BIN/BWORLD/BOSS029.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "key": "istalk",
+      "name": "Istalk",
+      "hp": 1500,
+      "ap": 1000,
+      "power": 110,
+      "defense": 75,
+      "agility": 90,
+      "intelligence": 50,
+      "experience": 430,
+      "zenny": 230,
+      "steal": {
+        "name": "Wisdom Seed",
+        "rateRank": 3,
+        "nativeItemId": 8
+      },
+      "drops": [
+        {
+          "name": "Wisdom Fruit",
+          "rateRank": 2,
+          "nativeItemId": 9
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "istalk.png",
+      "spriteId": 6,
+      "nativeSource": "/BIN/BWORLD/AREAB076.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "drops": [
+        {
+          "name": "Aurum",
+          "rateRank": 7,
+          "nativeItemId": 35
+        }
+      ],
+      "steal": null,
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Joh",
+      "hp": 1200,
+      "ap": 30,
+      "power": 25,
+      "defense": 13,
+      "agility": 13,
+      "intelligence": 10,
+      "experience": 100,
+      "zenny": 0,
+      "spriteId": 132,
+      "key": "joh",
+      "nativeSource": "/BIN/BWORLD/BOSS004.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "drops": [
+        {
+          "name": "SuperVitamin",
+          "rateRank": 7,
+          "nativeItemId": 4
+        }
+      ],
+      "steal": {
+        "name": "Wisdom Fruit",
+        "rateRank": 7,
+        "nativeItemId": 9
+      },
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Kahbo",
+      "hp": 18000,
+      "ap": 1000,
+      "power": 360,
+      "defense": 240,
+      "agility": 210,
+      "intelligence": 225,
+      "experience": 20000,
+      "zenny": 0,
+      "spriteId": 163,
+      "key": "kahbo",
+      "nativeSource": "/BIN/BWORLD/BOSS021.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "drops": [
+        {
+          "name": "ManlyClothes",
+          "rateRank": 7,
+          "nativeItemId": 543
+        }
+      ],
+      "steal": {
+        "name": "Ginseng",
+        "rateRank": 7,
+        "nativeItemId": 37
+      },
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Kahn",
+      "hp": 12000,
+      "ap": 200,
+      "power": 128,
+      "defense": 70,
+      "agility": 65,
+      "intelligence": 30,
+      "experience": 12000,
+      "zenny": 0,
+      "spriteId": 158,
+      "key": "kahn",
+      "nativeSource": "/BIN/BWORLD/BOSS027.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "drops": [
+        {
+          "name": "Ambrosia",
+          "rateRank": 7,
+          "nativeItemId": 22
+        }
+      ],
+      "steal": {
+        "name": "Wisdom Fruit",
+        "rateRank": 7,
+        "nativeItemId": 9
+      },
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Kamyu",
+      "hp": 28000,
+      "ap": 1000,
+      "power": 365,
+      "defense": 220,
+      "agility": 220,
+      "intelligence": 150,
+      "experience": 30000,
+      "zenny": 0,
+      "spriteId": 164,
+      "key": "kamyu",
+      "nativeSource": "/BIN/BWORLD/BOSS022.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "key": "karon",
+      "name": "Karon",
+      "hp": 5000,
+      "ap": 100,
+      "power": 200,
+      "defense": 95,
+      "agility": 3,
+      "intelligence": 15,
+      "experience": 3000,
+      "zenny": 800,
+      "steal": {
+        "name": "Skull Staff",
+        "rateRank": 2,
+        "nativeItemId": 298
+      },
+      "drops": [
+        {
+          "name": "Star Dress",
+          "rateRank": 1,
+          "nativeItemId": 555
+        }
+      ],
+      "learnableSkills": [
+        "Curse",
+        "Multistrike"
+      ],
+      "sprite": "karon.png",
+      "spriteId": 49,
+      "nativeSource": "/BIN/BWORLD/AREAB098.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "drops": [
+        {
+          "name": "Ambrosia",
+          "rateRank": 7,
+          "nativeItemId": 22
+        }
+      ],
+      "steal": {
+        "name": "Fire Ward",
+        "rateRank": 7,
+        "nativeItemId": 814
+      },
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Khafu",
+      "hp": 20000,
+      "ap": 1000,
+      "power": 365,
+      "defense": 220,
+      "agility": 230,
+      "intelligence": 120,
+      "experience": 22000,
+      "zenny": 0,
+      "spriteId": 145,
+      "key": "khafu",
+      "nativeSource": "/BIN/BWORLD/BOSS014.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "drops": [
+        {
+          "name": "Ambrosia",
+          "rateRank": 7,
+          "nativeItemId": 22
+        }
+      ],
+      "steal": null,
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Kham",
+      "hp": 15000,
+      "ap": 1000,
+      "power": 360,
+      "defense": 230,
+      "agility": 200,
+      "intelligence": 220,
+      "experience": 16000,
+      "zenny": 0,
+      "spriteId": 131,
+      "key": "kham",
+      "nativeSource": "/BIN/BWORLD/BOSS003.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "drops": [
+        {
+          "name": "Iron Scraps",
+          "rateRank": 6,
+          "nativeItemId": 82
+        }
+      ],
+      "steal": {
+        "name": "Flank",
+        "rateRank": 7,
+        "nativeItemId": 86
+      },
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "King Rat",
+      "hp": 200,
+      "ap": 30,
+      "power": 90,
+      "defense": 12,
+      "agility": 45,
+      "intelligence": 8,
+      "experience": 1200,
+      "zenny": 10,
+      "spriteId": 187,
+      "key": "king_rat",
+      "nativeSource": "/BIN/BWORLD/AREAB070.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "drops": [
+        {
+          "name": "Life Shard",
+          "rateRank": 6,
+          "nativeItemId": 16
+        }
+      ],
+      "steal": {
+        "name": "Wisdom Seed",
+        "rateRank": 5,
+        "nativeItemId": 8
+      },
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Klod",
+      "hp": 1300,
+      "ap": 80,
+      "power": 370,
+      "defense": 320,
+      "agility": 185,
+      "intelligence": 230,
+      "experience": 1500,
+      "zenny": 500,
+      "spriteId": 147,
+      "key": "klod",
+      "nativeSource": "/BIN/BWORLD/BOSS015.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "key": "kolpum",
+      "name": "Kolpum",
+      "hp": 3800,
+      "ap": 110,
+      "power": 220,
+      "defense": 100,
+      "agility": 95,
+      "intelligence": 58,
+      "experience": 2000,
+      "zenny": 450,
+      "steal": {
+        "name": "Elixer +",
+        "rateRank": 2,
+        "nativeItemId": 106
+      },
+      "drops": [
+        {
+          "name": "Slicer",
+          "rateRank": 1,
+          "nativeItemId": 273
+        }
+      ],
+      "learnableSkills": [
+        "Flame Strike",
+        "Wind Strike",
+        "Searing Sand",
+        "Holy Strike"
+      ],
+      "sprite": "kolpum.png",
+      "spriteId": 39,
+      "nativeSource": "/BIN/BWORLD/AREAB098.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "krabby",
+      "name": "Krabby",
+      "hp": 2800,
+      "ap": 80,
+      "power": 100,
+      "defense": 80,
+      "agility": 60,
+      "intelligence": 10,
+      "experience": 500,
+      "zenny": 200,
+      "steal": {
+        "name": "Knockout Gas",
+        "rateRank": 3,
+        "nativeItemId": 41
+      },
+      "drops": [],
+      "learnableSkills": [],
+      "sprite": "krabby.png",
+      "spriteId": 28,
+      "nativeSource": "/BIN/BWORLD/AREAB088.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "drops": [
+        {
+          "name": "Magic Shard",
+          "rateRank": 6,
+          "nativeItemId": 17
+        }
+      ],
+      "steal": null,
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Kyo",
+      "hp": 1800,
+      "ap": 100,
+      "power": 60,
+      "defense": 56,
+      "agility": 55,
+      "intelligence": 60,
+      "experience": 360,
+      "zenny": 30,
+      "spriteId": 47,
+      "key": "kyo",
+      "nativeSource": "/BIN/BWORLD/AREAB030.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "key": "lampkin",
+      "name": "Lampkin",
+      "hp": 3300,
+      "ap": 100,
+      "power": 220,
+      "defense": 100,
+      "agility": 999,
+      "intelligence": 50,
+      "experience": 1400,
+      "zenny": 300,
+      "steal": {
+        "name": "Vigor Seed",
+        "rateRank": 3,
+        "nativeItemId": 93
+      },
+      "drops": [
+        {
+          "name": "Wisdom Seed",
+          "rateRank": 2,
+          "nativeItemId": 8
+        }
+      ],
+      "learnableSkills": [
+        "Palliate"
+      ],
+      "sprite": "lampkin.png",
+      "spriteId": 35,
+      "nativeSource": "/BIN/BWORLD/AREAB124.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "lavoid",
+      "name": "Lavoid",
+      "hp": 3200,
+      "ap": 600,
+      "power": 220,
+      "defense": 150,
+      "agility": 120,
+      "intelligence": 80,
+      "experience": 2200,
+      "zenny": 600,
+      "steal": {
+        "name": "Magma Armor",
+        "rateRank": 3,
+        "nativeItemId": 522
+      },
+      "drops": [
+        {
+          "name": "Firecracker",
+          "rateRank": 2,
+          "nativeItemId": 26
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "lavoid.png",
+      "spriteId": 18,
+      "nativeSource": "/BIN/BWORLD/AREAB057.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "legion",
+      "name": "Legion",
+      "hp": 1200,
+      "ap": 40,
+      "power": 85,
+      "defense": 80,
+      "agility": 45,
+      "intelligence": 30,
+      "experience": 500,
+      "zenny": 120,
+      "steal": {
+        "name": "Vitamin",
+        "rateRank": 4,
+        "nativeItemId": 2
+      },
+      "drops": [
+        {
+          "name": "Protein",
+          "rateRank": 1,
+          "nativeItemId": 19
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "legion.png",
+      "spriteId": 191,
+      "nativeSource": "/BIN/BWORLD/AREAB114.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "lizardmn",
+      "name": "LizardMn",
+      "hp": 1700,
+      "ap": 100,
+      "power": 132,
+      "defense": 75,
+      "agility": 80,
+      "intelligence": 50,
+      "experience": 1000,
+      "zenny": 420,
+      "steal": {
+        "name": "Buckler",
+        "rateRank": 3,
+        "nativeItemId": 851
+      },
+      "drops": [
+        {
+          "name": "Firangi",
+          "rateRank": 1,
+          "nativeItemId": 269
+        }
+      ],
+      "learnableSkills": [
+        "Wind Strike"
+      ],
+      "sprite": "lizardmn.png",
+      "spriteId": 29,
+      "nativeSource": "/BIN/BWORLD/AREAB108.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "drops": [
+        {
+          "name": "Water Bomb",
+          "rateRank": 2,
+          "nativeItemId": 29
+        }
+      ],
+      "steal": {
+        "name": "Vitamin",
+        "rateRank": 3,
+        "nativeItemId": 2
+      },
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Loam",
+      "hp": 1300,
+      "ap": 28,
+      "power": 115,
+      "defense": 75,
+      "agility": 45,
+      "intelligence": 40,
+      "experience": 550,
+      "zenny": 80,
+      "spriteId": 162,
+      "key": "loam",
+      "nativeSource": "/BIN/BWORLD/BOSS023.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "key": "mage_goo",
+      "name": "Mage Goo",
+      "hp": 200,
+      "ap": 10,
+      "power": 19,
+      "defense": 15,
+      "agility": 8,
+      "intelligence": 2,
+      "experience": 12,
+      "zenny": 11,
+      "steal": {
+        "name": "Healing Herb",
+        "rateRank": 4,
+        "nativeItemId": 1
+      },
+      "drops": [
+        {
+          "name": "Wisdom Seed",
+          "rateRank": 2,
+          "nativeItemId": 8
+        }
+      ],
+      "learnableSkills": [
+        "Burn"
+      ],
+      "sprite": "mage_goo.png",
+      "spriteId": 1,
+      "nativeSource": "/BIN/BWORLD/AREAB130.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "drops": [
+        {
+          "name": "Flame Punch",
+          "rateRank": 7,
+          "nativeItemId": 336
+        }
+      ],
+      "steal": {
+        "name": "Apple",
+        "rateRank": 7,
+        "nativeItemId": 7
+      },
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Maman",
+      "hp": 3600,
+      "ap": 50,
+      "power": 42,
+      "defense": 25,
+      "agility": 20,
+      "intelligence": 10,
+      "experience": 1500,
+      "zenny": 450,
+      "spriteId": 129,
+      "key": "maman",
+      "nativeSource": "/BIN/BWORLD/BOSS001.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "key": "mandraga",
+      "name": "Mandraga",
+      "hp": 1700,
+      "ap": 80,
+      "power": 90,
+      "defense": 62,
+      "agility": 1,
+      "intelligence": 40,
+      "experience": 450,
+      "zenny": 300,
+      "steal": {
+        "name": "Mouth Gag",
+        "rateRank": 3,
+        "nativeItemId": 44
+      },
+      "drops": [
+        {
+          "name": "Jabbergrass",
+          "rateRank": 4,
+          "nativeItemId": 13
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "mandraga.png",
+      "spriteId": 177,
+      "nativeSource": "/BIN/BWORLD/AREAB125.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "drops": [
+        {
+          "name": "SuperVitamin",
+          "rateRank": 7,
+          "nativeItemId": 4
+        }
+      ],
+      "steal": {
+        "name": "Wisdom Fruit",
+        "rateRank": 7,
+        "nativeItemId": 9
+      },
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Marl",
+      "hp": 16000,
+      "ap": 200,
+      "power": 300,
+      "defense": 320,
+      "agility": 170,
+      "intelligence": 200,
+      "experience": 20000,
+      "zenny": 1000,
+      "spriteId": 146,
+      "key": "marl",
+      "nativeSource": "/BIN/BWORLD/BOSS015.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "key": "mask",
+      "name": "Mask",
+      "hp": 1300,
+      "ap": 20,
+      "power": 120,
+      "defense": 60,
+      "agility": 200,
+      "intelligence": 30,
+      "experience": 780,
+      "zenny": 250,
+      "steal": {
+        "name": "Hard Seed",
+        "rateRank": 3,
+        "nativeItemId": 97
+      },
+      "drops": [
+        {
+          "name": "Buckler",
+          "rateRank": 2,
+          "nativeItemId": 851
+        }
+      ],
+      "learnableSkills": [
+        "Counter"
+      ],
+      "sprite": "mask.png",
+      "spriteId": 59,
+      "nativeSource": "/BIN/BWORLD/AREAB129.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "maskcrab",
+      "name": "MaskCrab",
+      "hp": 1200,
+      "ap": 40,
+      "power": 100,
+      "defense": 78,
+      "agility": 40,
+      "intelligence": 10,
+      "experience": 450,
+      "zenny": 160,
+      "steal": {
+        "name": "Demon's Helm",
+        "rateRank": 2,
+        "nativeItemId": 849
+      },
+      "drops": [
+        {
+          "name": "Eye drops",
+          "rateRank": 5,
+          "nativeItemId": 12
+        }
+      ],
+      "learnableSkills": [
+        "Blind"
+      ],
+      "sprite": "maskcrab.png",
+      "spriteId": 182,
+      "nativeSource": "/BIN/BWORLD/AREAB067.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "mimic",
+      "name": "Mimic",
+      "hp": 10,
+      "ap": 100,
+      "power": 130,
+      "defense": 600,
+      "agility": 999,
+      "intelligence": 5,
+      "experience": 1000,
+      "zenny": 500,
+      "steal": {
+        "name": "Wisdom Fruit",
+        "rateRank": 2,
+        "nativeItemId": 9
+      },
+      "drops": [
+        {
+          "name": "Ivory Dice",
+          "rateRank": 3,
+          "nativeItemId": 38
+        }
+      ],
+      "learnableSkills": [
+        "Snap"
+      ],
+      "sprite": "mimic.png",
+      "spriteId": 178,
+      "nativeSource": "/BIN/BWORLD/AREAB076.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "mirror",
+      "name": "Mirror",
+      "hp": 1300,
+      "ap": 100,
+      "power": 120,
+      "defense": 60,
+      "agility": 200,
+      "intelligence": 30,
+      "experience": 600,
+      "zenny": 350,
+      "steal": {
+        "name": "Sage Seed",
+        "rateRank": 3,
+        "nativeItemId": 99
+      },
+      "drops": [
+        {
+          "name": "Buckler",
+          "rateRank": 2,
+          "nativeItemId": 851
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "mirror.png",
+      "spriteId": 184,
+      "nativeSource": "/BIN/BWORLD/AREAB129.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "morph",
+      "name": "Morph",
+      "hp": 2800,
+      "ap": 100,
+      "power": 140,
+      "defense": 75,
+      "agility": 50,
+      "intelligence": 100,
+      "experience": 680,
+      "zenny": 600,
+      "steal": null,
+      "drops": [
+        {
+          "name": "ScorchedRice",
+          "rateRank": 5,
+          "nativeItemId": 34
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "morph.png",
+      "spriteId": 193,
+      "nativeSource": "/BIN/BWORLD/AREAB107.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "morphgoo",
+      "name": "MorphGoo",
+      "hp": 2000,
+      "ap": 80,
+      "power": 160,
+      "defense": 85,
+      "agility": 60,
+      "intelligence": 20,
+      "experience": 1000,
+      "zenny": 300,
+      "steal": {
+        "name": "Elixer",
+        "rateRank": 2,
+        "nativeItemId": 105
+      },
+      "drops": [
+        {
+          "name": "Elixer +",
+          "rateRank": 1,
+          "nativeItemId": 106
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "morph_goo.png",
+      "spriteId": 190,
+      "nativeSource": "/BIN/BWORLD/AREAB087.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "mouse",
+      "name": "Mouse",
+      "hp": 380,
+      "ap": 30,
+      "power": 45,
+      "defense": 12,
+      "agility": 45,
+      "intelligence": 8,
+      "experience": 55,
+      "zenny": 25,
+      "steal": {
+        "name": "Ribs",
+        "rateRank": 3,
+        "nativeItemId": 84
+      },
+      "drops": [
+        {
+          "name": "Fish-head",
+          "rateRank": 1,
+          "nativeItemId": 21
+        }
+      ],
+      "learnableSkills": [
+        "Snap"
+      ],
+      "sprite": "mouse.png",
+      "spriteId": 73,
+      "nativeSource": "/BIN/BWORLD/AREAB029.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "mud_pup",
+      "name": "Mud Pup",
+      "hp": 800,
+      "ap": 56,
+      "power": 88,
+      "defense": 52,
+      "agility": 35,
+      "intelligence": 1,
+      "experience": 180,
+      "zenny": 65,
+      "steal": {
+        "name": "Knockout Gas",
+        "rateRank": 4,
+        "nativeItemId": 41
+      },
+      "drops": [
+        {
+          "name": "Fat Frog",
+          "rateRank": 1,
+          "nativeItemId": 843
+        }
+      ],
+      "learnableSkills": [
+        "Snooze"
+      ],
+      "sprite": "mud_pup.png",
+      "spriteId": 183,
+      "nativeSource": "/BIN/BWORLD/AREAB065.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "drops": [
+        {
+          "name": "Life Shard",
+          "rateRank": 6,
+          "nativeItemId": 16
+        }
+      ],
+      "steal": null,
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Nmago",
+      "hp": 1700,
+      "ap": 100,
+      "power": 60,
+      "defense": 48,
+      "agility": 20,
+      "intelligence": 33,
+      "experience": 340,
+      "zenny": 40,
+      "spriteId": 46,
+      "key": "nmago",
+      "nativeSource": "/BIN/BWORLD/AREAB030.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "key": "nut_mage",
+      "name": "Nut Mage",
+      "hp": 100,
+      "ap": 20,
+      "power": 56,
+      "defense": 25,
+      "agility": 1,
+      "intelligence": 35,
+      "experience": 200,
+      "zenny": 70,
+      "steal": {
+        "name": "Molotov",
+        "rateRank": 7,
+        "nativeItemId": 25
+      },
+      "drops": [
+        {
+          "name": "Berries",
+          "rateRank": 4,
+          "nativeItemId": 6
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "nut_mage.png",
+      "spriteId": 84,
+      "nativeSource": "/BIN/BWORLD/AREAB127.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "nutarchr",
+      "name": "NutArchr",
+      "hp": 110,
+      "ap": 20,
+      "power": 60,
+      "defense": 42,
+      "agility": 80,
+      "intelligence": 25,
+      "experience": 180,
+      "zenny": 50,
+      "steal": {
+        "name": "Face Guard",
+        "rateRank": 2,
+        "nativeItemId": 852
+      },
+      "drops": [
+        {
+          "name": "Berries",
+          "rateRank": 4,
+          "nativeItemId": 6
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "nutarchr.png",
+      "spriteId": 82,
+      "nativeSource": "/BIN/BWORLD/AREAB127.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "nuttroop",
+      "name": "NutTroop",
+      "hp": 120,
+      "ap": 20,
+      "power": 60,
+      "defense": 42,
+      "agility": 70,
+      "intelligence": 15,
+      "experience": 170,
+      "zenny": 60,
+      "steal": {
+        "name": "Scramasax",
+        "rateRank": 2,
+        "nativeItemId": 263
+      },
+      "drops": [
+        {
+          "name": "Berries",
+          "rateRank": 4,
+          "nativeItemId": 6
+        }
+      ],
+      "learnableSkills": [
+        "Double Blow"
+      ],
+      "sprite": "nut_troop.png",
+      "spriteId": 83,
+      "nativeSource": "/BIN/BWORLD/AREAB127.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "orochi",
+      "name": "Orochi",
+      "hp": 3500,
+      "ap": 480,
+      "power": 160,
+      "defense": 120,
+      "agility": 50,
+      "intelligence": 300,
+      "experience": 2500,
+      "zenny": 380,
+      "steal": {
+        "name": "MultiVitamin",
+        "rateRank": 3,
+        "nativeItemId": 3
+      },
+      "drops": [
+        {
+          "name": "Ivory Bangle",
+          "rateRank": 1,
+          "nativeItemId": 793
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "orochi.png",
+      "spriteId": 192,
+      "nativeSource": "/BIN/BWORLD/AREAB101.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "drops": [
+        {
+          "name": "Wisdom Fruit",
+          "rateRank": 7,
+          "nativeItemId": 9
+        }
+      ],
+      "steal": {
+        "name": "Apple",
+        "rateRank": 7,
+        "nativeItemId": 7
+      },
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Papan",
+      "hp": 13000,
+      "ap": 50,
+      "power": 380,
+      "defense": 220,
+      "agility": 205,
+      "intelligence": 200,
+      "experience": 10000,
+      "zenny": 750,
+      "spriteId": 144,
+      "key": "papan",
+      "nativeSource": "/BIN/BWORLD/BOSS013.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "key": "patrol",
+      "name": "Patrol",
+      "hp": 600,
+      "ap": 20,
+      "power": 65,
+      "defense": 50,
+      "agility": 50,
+      "intelligence": 1,
+      "experience": 220,
+      "zenny": 80,
+      "steal": {
+        "name": "Steel BPlate",
+        "rateRank": 2,
+        "nativeItemId": 557
+      },
+      "drops": [
+        {
+          "name": "Roast",
+          "rateRank": 2,
+          "nativeItemId": 85
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "patrol.png",
+      "spriteId": 114,
+      "nativeSource": "/BIN/BWORLD/AREAB026.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "pikeman",
+      "name": "Pikeman",
+      "hp": 500,
+      "ap": 20,
+      "power": 50,
+      "defense": 35,
+      "agility": 13,
+      "intelligence": 8,
+      "experience": 125,
+      "zenny": 30,
+      "steal": {
+        "name": "Healing Herb",
+        "rateRank": 7,
+        "nativeItemId": 1
+      },
+      "drops": [],
+      "learnableSkills": [],
+      "sprite": "pikeman.png",
+      "spriteId": 180,
+      "nativeSource": "/BIN/BWORLD/AREAB128.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "poppy",
+      "name": "Poppy",
+      "hp": 3300,
+      "ap": 100,
+      "power": 220,
+      "defense": 120,
+      "agility": 999,
+      "intelligence": 50,
+      "experience": 1600,
+      "zenny": 300,
+      "steal": {
+        "name": "Vigor Seed",
+        "rateRank": 3,
+        "nativeItemId": 93
+      },
+      "drops": [
+        {
+          "name": "Wisdom Seed",
+          "rateRank": 2,
+          "nativeItemId": 8
+        }
+      ],
+      "learnableSkills": [
+        "Curse"
+      ],
+      "sprite": "poppy.png",
+      "spriteId": 117,
+      "nativeSource": "/BIN/BWORLD/AREAB124.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "protobot",
+      "name": "ProtoBot",
+      "hp": 100,
+      "ap": 100,
+      "power": 95,
+      "defense": 20,
+      "agility": 75,
+      "intelligence": 15,
+      "experience": 400,
+      "zenny": 0,
+      "steal": {
+        "name": "Iron Scraps",
+        "rateRank": 6,
+        "nativeItemId": 82
+      },
+      "drops": [
+        {
+          "name": "Aurum",
+          "rateRank": 5,
+          "nativeItemId": 35
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "proto_bot.png",
+      "spriteId": 124,
+      "nativeSource": "/BIN/BWORLD/AREAB084.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "puppeter",
+      "name": "Puppeter",
+      "hp": 800,
+      "ap": 100,
+      "power": 140,
+      "defense": 70,
+      "agility": 120,
+      "intelligence": 40,
+      "experience": 1000,
+      "zenny": 200,
+      "steal": {
+        "name": "Panacea",
+        "rateRank": 4,
+        "nativeItemId": 14
+      },
+      "drops": [
+        {
+          "name": "Dark Draught",
+          "rateRank": 3,
+          "nativeItemId": 111
+        }
+      ],
+      "learnableSkills": [
+        "Feint",
+        "Chlorine"
+      ],
+      "sprite": "puppeteer.png",
+      "spriteId": 101,
+      "nativeSource": "/BIN/BWORLD/AREAB077.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "puspool",
+      "name": "Puspool",
+      "hp": 300,
+      "ap": 9,
+      "power": 32,
+      "defense": 28,
+      "agility": 10,
+      "intelligence": 4,
+      "experience": 60,
+      "zenny": 50,
+      "steal": {
+        "name": "Aurum",
+        "rateRank": 2,
+        "nativeItemId": 35
+      },
+      "drops": [
+        {
+          "name": "Silver Top",
+          "rateRank": 3,
+          "nativeItemId": 829
+        }
+      ],
+      "learnableSkills": [
+        "Molasses"
+      ],
+      "sprite": "",
+      "spriteId": 65,
+      "nativeSource": "/BIN/BWORLD/AREAB020.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "quisit",
+      "name": "Quisit",
+      "hp": 700,
+      "ap": 160,
+      "power": 230,
+      "defense": 120,
+      "agility": 100,
+      "intelligence": 250,
+      "experience": 1200,
+      "zenny": 90,
+      "steal": {
+        "name": "Straw",
+        "rateRank": 3,
+        "nativeItemId": 77
+      },
+      "drops": [
+        {
+          "name": "Balance Ring",
+          "rateRank": 2,
+          "nativeItemId": 789
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "quisit.png",
+      "spriteId": 98,
+      "nativeSource": "/BIN/BWORLD/AREAB102.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "rafresia",
+      "name": "Rafresia",
+      "hp": 1600,
+      "ap": 80,
+      "power": 88,
+      "defense": 60,
+      "agility": 65,
+      "intelligence": 40,
+      "experience": 700,
+      "zenny": 120,
+      "steal": {
+        "name": "Vitamin",
+        "rateRank": 4,
+        "nativeItemId": 2
+      },
+      "drops": [
+        {
+          "name": "Panacea",
+          "rateRank": 3,
+          "nativeItemId": 14
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "rafresia.png",
+      "spriteId": 176,
+      "nativeSource": "/BIN/BWORLD/AREAB125.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "rat",
+      "name": "Rat",
+      "hp": 100,
+      "ap": 36,
+      "power": 90,
+      "defense": 50,
+      "agility": 90,
+      "intelligence": 8,
+      "experience": 250,
+      "zenny": 200,
+      "steal": {
+        "name": "Berries",
+        "rateRank": 7,
+        "nativeItemId": 6
+      },
+      "drops": [
+        {
+          "name": "Toothpick",
+          "rateRank": 6,
+          "nativeItemId": 822
+        }
+      ],
+      "learnableSkills": [
+        "Chlorine"
+      ],
+      "sprite": "rat.png",
+      "spriteId": 42,
+      "nativeSource": "/BIN/BWORLD/AREAB028.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "drops": [
+        {
+          "name": "Fish-head",
+          "rateRank": 3,
+          "nativeItemId": 21
+        }
+      ],
+      "steal": {
+        "name": "Rotten Meat",
+        "rateRank": 5,
+        "nativeItemId": 113
+      },
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Rat Pack",
+      "hp": 600,
+      "ap": 36,
+      "power": 75,
+      "defense": 30,
+      "agility": 50,
+      "intelligence": 5,
+      "experience": 200,
+      "zenny": 5,
+      "spriteId": 80,
+      "key": "rat_pack",
+      "nativeSource": "/BIN/BWORLD/AREAB070.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "key": "red_cap",
+      "name": "Red Cap",
+      "hp": 300,
+      "ap": 16,
+      "power": 35,
+      "defense": 16,
+      "agility": 25,
+      "intelligence": 12,
+      "experience": 42,
+      "zenny": 25,
+      "steal": {
+        "name": "Waistcloth",
+        "rateRank": 3,
+        "nativeItemId": 534
+      },
+      "drops": [
+        {
+          "name": "Glass Domino",
+          "rateRank": 2,
+          "nativeItemId": 772
+        }
+      ],
+      "learnableSkills": [
+        "Command"
+      ],
+      "sprite": "red_cap.png",
+      "spriteId": 26,
+      "nativeSource": "/BIN/BWORLD/AREAB117.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "rider",
+      "name": "Rider",
+      "hp": 40000,
+      "ap": 1000,
+      "power": 600,
+      "defense": 210,
+      "agility": 130,
+      "intelligence": 320,
+      "experience": 10000,
+      "zenny": 10000,
+      "steal": {
+        "name": "King's Armor",
+        "rateRank": 2,
+        "nativeItemId": 528
+      },
+      "drops": [
+        {
+          "name": "Cursed Sword",
+          "rateRank": 6,
+          "nativeItemId": 278
+        }
+      ],
+      "learnableSkills": [
+        "Cleave"
+      ],
+      "sprite": "rider.png",
+      "spriteId": 186,
+      "nativeSource": "/BIN/BWORLD/AREAB075.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "roach",
+      "name": "Roach",
+      "hp": 800,
+      "ap": 30,
+      "power": 48,
+      "defense": 12,
+      "agility": 15,
+      "intelligence": 3,
+      "experience": 70,
+      "zenny": 30,
+      "steal": {
+        "name": "Croc Tear",
+        "rateRank": 4,
+        "nativeItemId": 10
+      },
+      "drops": [
+        {
+          "name": "Healing Herb",
+          "rateRank": 3,
+          "nativeItemId": 1
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "roach.png",
+      "spriteId": 51,
+      "nativeSource": "/BIN/BWORLD/AREAB029.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "rollob",
+      "name": "Rollob",
+      "hp": 1600,
+      "ap": 20,
+      "power": 105,
+      "defense": 60,
+      "agility": 1,
+      "intelligence": 10,
+      "experience": 400,
+      "zenny": 200,
+      "steal": {
+        "name": "Icicle",
+        "rateRank": 2,
+        "nativeItemId": 30
+      },
+      "drops": [
+        {
+          "name": "Taser",
+          "rateRank": 1,
+          "nativeItemId": 32
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "rollob.png",
+      "spriteId": 119,
+      "nativeSource": "/BIN/BWORLD/AREAB069.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "saltclaw",
+      "name": "SaltClaw",
+      "hp": 2500,
+      "ap": 40,
+      "power": 185,
+      "defense": 115,
+      "agility": 70,
+      "intelligence": 50,
+      "experience": 2200,
+      "zenny": 350,
+      "steal": {
+        "name": "Belladonna",
+        "rateRank": 5,
+        "nativeItemId": 33
+      },
+      "drops": [],
+      "learnableSkills": [
+        "Reversal"
+      ],
+      "sprite": "saltclaw.png",
+      "spriteId": 89,
+      "nativeSource": "/BIN/BWORLD/AREAB120.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "sandclaw",
+      "name": "Sandclaw",
+      "hp": 1800,
+      "ap": 5,
+      "power": 125,
+      "defense": 75,
+      "agility": 40,
+      "intelligence": 58,
+      "experience": 700,
+      "zenny": 450,
+      "steal": {
+        "name": "Glass Shard",
+        "rateRank": 4,
+        "nativeItemId": 81
+      },
+      "drops": [
+        {
+          "name": "Earth Claws",
+          "rateRank": 2,
+          "nativeItemId": 341
+        }
+      ],
+      "learnableSkills": [
+        "Searing Sand"
+      ],
+      "sprite": "sandclaw.png",
+      "spriteId": 90,
+      "nativeSource": "/BIN/BWORLD/AREAB072.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "saruga",
+      "name": "Saruga",
+      "hp": 1500,
+      "ap": 60,
+      "power": 95,
+      "defense": 65,
+      "agility": 70,
+      "intelligence": 20,
+      "experience": 500,
+      "zenny": 280,
+      "steal": {
+        "name": "Speed Boots",
+        "rateRank": 2,
+        "nativeItemId": 782
+      },
+      "drops": [
+        {
+          "name": "Target Seed",
+          "rateRank": 3,
+          "nativeItemId": 104
+        }
+      ],
+      "learnableSkills": [
+        "Blitz"
+      ],
+      "sprite": "saruga.png",
+      "spriteId": 108,
+      "nativeSource": "/BIN/BWORLD/AREAB114.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "scavengr",
+      "name": "Scavengr",
+      "hp": 4000,
+      "ap": 100,
+      "power": 215,
+      "defense": 160,
+      "agility": 50,
+      "intelligence": 170,
+      "experience": 2500,
+      "zenny": 220,
+      "steal": {
+        "name": "Vitamin",
+        "rateRank": 6,
+        "nativeItemId": 2
+      },
+      "drops": [
+        {
+          "name": "MultiVitamin",
+          "rateRank": 2,
+          "nativeItemId": 3
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "scavengr.png",
+      "spriteId": 78,
+      "nativeSource": "/BIN/BWORLD/AREAB091.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "scorpion",
+      "name": "Scorpion",
+      "hp": 280,
+      "ap": 7,
+      "power": 20,
+      "defense": 17,
+      "agility": 13,
+      "intelligence": 1,
+      "experience": 20,
+      "zenny": 10,
+      "steal": {
+        "name": "Eye drops",
+        "rateRank": 5,
+        "nativeItemId": 12
+      },
+      "drops": [
+        {
+          "name": "Vitamin",
+          "rateRank": 1,
+          "nativeItemId": 2
+        }
+      ],
+      "learnableSkills": [
+        "Blind"
+      ],
+      "sprite": "scorpion.png",
+      "spriteId": 34,
+      "nativeSource": "/BIN/BWORLD/AREAB027.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "sepoy",
+      "name": "Sepoy",
+      "hp": 2000,
+      "ap": 50,
+      "power": 105,
+      "defense": 60,
+      "agility": 100,
+      "intelligence": 35,
+      "experience": 650,
+      "zenny": 280,
+      "steal": {
+        "name": "Demon's Helm",
+        "rateRank": 3,
+        "nativeItemId": 849
+      },
+      "drops": [
+        {
+          "name": "HiddenDagger",
+          "rateRank": 1,
+          "nativeItemId": 286
+        }
+      ],
+      "learnableSkills": [
+        "Focus"
+      ],
+      "sprite": "sepoy.png",
+      "spriteId": 40,
+      "nativeSource": "/BIN/BWORLD/AREAB069.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "shade",
+      "name": "Shade",
+      "hp": 999,
+      "ap": 45,
+      "power": 180,
+      "defense": 90,
+      "agility": 110,
+      "intelligence": 250,
+      "experience": 450,
+      "zenny": 20,
+      "steal": {
+        "name": "Power food",
+        "rateRank": 1,
+        "nativeItemId": 18
+      },
+      "drops": [
+        {
+          "name": "Protein",
+          "rateRank": 1,
+          "nativeItemId": 19
+        }
+      ],
+      "learnableSkills": [
+        "Molasses",
+        "Snap"
+      ],
+      "sprite": "shade.png",
+      "spriteId": 122,
+      "nativeSource": "/BIN/BWORLD/AREAB104.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "shadow",
+      "name": "Shadow",
+      "hp": 1500,
+      "ap": 90,
+      "power": 170,
+      "defense": 105,
+      "agility": 90,
+      "intelligence": 100,
+      "experience": 1500,
+      "zenny": 400,
+      "steal": {
+        "name": "Dodge Seed",
+        "rateRank": 2,
+        "nativeItemId": 102
+      },
+      "drops": [
+        {
+          "name": "HiddenDagger",
+          "rateRank": 2,
+          "nativeItemId": 286
+        }
+      ],
+      "learnableSkills": [
+        "Disembowel",
+        "Target"
+      ],
+      "sprite": "shadow.png",
+      "spriteId": 121,
+      "nativeSource": "/BIN/BWORLD/AREAB107.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "drops": [
+        {
+          "name": "Fish-head",
+          "rateRank": 7,
+          "nativeItemId": 21
+        }
+      ],
+      "steal": {
+        "name": "Antidote",
+        "rateRank": 7,
+        "nativeItemId": 11
+      },
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Skulfish",
+      "hp": 2400,
+      "ap": 350,
+      "power": 32,
+      "defense": 18,
+      "agility": 13,
+      "intelligence": 30,
+      "experience": 429,
+      "zenny": 291,
+      "spriteId": 130,
+      "key": "skulfish",
+      "nativeSource": "/BIN/BWORLD/BOSS002.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "key": "skullen",
+      "name": "Skullen",
+      "hp": 3000,
+      "ap": 180,
+      "power": 230,
+      "defense": 105,
+      "agility": 500,
+      "intelligence": 70,
+      "experience": 2800,
+      "zenny": 250,
+      "steal": {
+        "name": "Target Seed",
+        "rateRank": 2,
+        "nativeItemId": 104
+      },
+      "drops": [
+        {
+          "name": "Wisdom Seed",
+          "rateRank": 2,
+          "nativeItemId": 8
+        }
+      ],
+      "learnableSkills": [
+        "Counter"
+      ],
+      "sprite": "skullen.png",
+      "spriteId": 75,
+      "nativeSource": "/BIN/BWORLD/AREAB102.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "smasher",
+      "name": "Smasher",
+      "hp": 1200,
+      "ap": 20,
+      "power": 50,
+      "defense": 75,
+      "agility": 20,
+      "intelligence": 40,
+      "experience": 400,
+      "zenny": 200,
+      "steal": {
+        "name": "Swallow Eye",
+        "rateRank": 2,
+        "nativeItemId": 20
+      },
+      "drops": [
+        {
+          "name": "Raptor Claws",
+          "rateRank": 3,
+          "nativeItemId": 326
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "smasher.png",
+      "spriteId": 14,
+      "nativeSource": "/BIN/BWORLD/AREAB129.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "snapfly",
+      "name": "Snapfly",
+      "hp": 3200,
+      "ap": 80,
+      "power": 125,
+      "defense": 105,
+      "agility": 10,
+      "intelligence": 50,
+      "experience": 1300,
+      "zenny": 800,
+      "steal": {
+        "name": "Firecracker",
+        "rateRank": 2,
+        "nativeItemId": 26
+      },
+      "drops": [
+        {
+          "name": "Flamethrower",
+          "rateRank": 2,
+          "nativeItemId": 319
+        }
+      ],
+      "learnableSkills": [
+        "Flame Strike"
+      ],
+      "sprite": "snapfly.png",
+      "spriteId": 32,
+      "nativeSource": "/BIN/BWORLD/AREAB116.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "drops": [
+        {
+          "name": "Wooden Rod",
+          "rateRank": 7,
+          "nativeItemId": 823
+        }
+      ],
+      "steal": {
+        "name": "Bird Drop",
+        "rateRank": 7,
+        "nativeItemId": 112
+      },
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Sparrow",
+      "hp": 600,
+      "ap": 30,
+      "power": 46,
+      "defense": 30,
+      "agility": 50,
+      "intelligence": 3,
+      "experience": 250,
+      "zenny": 100,
+      "spriteId": 136,
+      "key": "sparrow",
+      "nativeSource": "/BIN/BWORLD/BOSS008.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "key": "spectre",
+      "name": "Spectre",
+      "hp": 800,
+      "ap": 16,
+      "power": 42,
+      "defense": 10,
+      "agility": 12,
+      "intelligence": 35,
+      "experience": 300,
+      "zenny": 30,
+      "steal": {
+        "name": "Headband",
+        "rateRank": 3,
+        "nativeItemId": 40
+      },
+      "drops": [
+        {
+          "name": "Magic Shard",
+          "rateRank": 2,
+          "nativeItemId": 17
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "spectre.png",
+      "spriteId": 74,
+      "nativeSource": "/BIN/BWORLD/AREAB052.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "sporeon",
+      "name": "Sporeon",
+      "hp": 1800,
+      "ap": 35,
+      "power": 128,
+      "defense": 80,
+      "agility": 50,
+      "intelligence": 60,
+      "experience": 600,
+      "zenny": 230,
+      "steal": {
+        "name": "Antidote",
+        "rateRank": 6,
+        "nativeItemId": 11
+      },
+      "drops": [
+        {
+          "name": "Panacea",
+          "rateRank": 3,
+          "nativeItemId": 14
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "sporeon.png",
+      "spriteId": 87,
+      "nativeSource": "/BIN/BWORLD/AREAB109.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "squirt",
+      "name": "Squirt",
+      "hp": 1000,
+      "ap": 40,
+      "power": 110,
+      "defense": 75,
+      "agility": 60,
+      "intelligence": 35,
+      "experience": 500,
+      "zenny": 280,
+      "steal": {
+        "name": "Iron Scraps",
+        "rateRank": 2,
+        "nativeItemId": 82
+      },
+      "drops": [
+        {
+          "name": "Icicle",
+          "rateRank": 2,
+          "nativeItemId": 30
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "",
+      "spriteId": 91,
+      "nativeSource": "/BIN/BWORLD/AREAB072.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "stargazr",
+      "name": "StarGazr",
+      "hp": 5500,
+      "ap": 30,
+      "power": 190,
+      "defense": 85,
+      "agility": 75,
+      "intelligence": 200,
+      "experience": 2200,
+      "zenny": 800,
+      "steal": {
+        "name": "Wisdom Seed",
+        "rateRank": 2,
+        "nativeItemId": 8
+      },
+      "drops": [
+        {
+          "name": "Shaman'sRing",
+          "rateRank": 1,
+          "nativeItemId": 808
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "stargazr.png",
+      "spriteId": 103,
+      "nativeSource": "/BIN/BWORLD/AREAB100.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "stingfly",
+      "name": "Stingfly",
+      "hp": 2800,
+      "ap": 80,
+      "power": 110,
+      "defense": 50,
+      "agility": 100,
+      "intelligence": 50,
+      "experience": 1040,
+      "zenny": 800,
+      "steal": null,
+      "drops": [
+        {
+          "name": "Flamethrower",
+          "rateRank": 1,
+          "nativeItemId": 319
+        }
+      ],
+      "learnableSkills": [
+        "Last Resort",
+        "Target"
+      ],
+      "sprite": "stingfly.png",
+      "spriteId": 33,
+      "nativeSource": "/BIN/BWORLD/AREAB116.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "tadpole",
+      "name": "Tadpole",
+      "hp": 580,
+      "ap": 18,
+      "power": 38,
+      "defense": 21,
+      "agility": 16,
+      "intelligence": 48,
+      "experience": 55,
+      "zenny": 35,
+      "steal": {
+        "name": "Baby Frog",
+        "rateRank": 4,
+        "nativeItemId": 841
+      },
+      "drops": [
+        {
+          "name": "Toad",
+          "rateRank": 1,
+          "nativeItemId": 842
+        }
+      ],
+      "learnableSkills": [
+        "Snooze"
+      ],
+      "sprite": "tadpole.png",
+      "spriteId": 31,
+      "nativeSource": "/BIN/BWORLD/AREAB022.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "tar_baby",
+      "name": "Tar Baby",
+      "hp": 600,
+      "ap": 60,
+      "power": 125,
+      "defense": 8,
+      "agility": 88,
+      "intelligence": 50,
+      "experience": 650,
+      "zenny": 120,
+      "steal": {
+        "name": "Aurum",
+        "rateRank": 2,
+        "nativeItemId": 35
+      },
+      "drops": [
+        {
+          "name": "Old Tire",
+          "rateRank": 4,
+          "nativeItemId": 115
+        }
+      ],
+      "learnableSkills": [
+        "Molasses"
+      ],
+      "sprite": "tar_baby.png",
+      "spriteId": 77,
+      "nativeSource": "/BIN/BWORLD/AREAB129.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "titan",
+      "name": "Titan",
+      "hp": 15000,
+      "ap": 100,
+      "power": 320,
+      "defense": 150,
+      "agility": 200,
+      "intelligence": 50,
+      "experience": 6000,
+      "zenny": 1000,
+      "steal": {
+        "name": "StrengthSeed",
+        "rateRank": 6,
+        "nativeItemId": 96
+      },
+      "drops": [],
+      "learnableSkills": [
+        "KnockOut",
+        "Spirit Blast"
+      ],
+      "sprite": "titan.png",
+      "spriteId": 106,
+      "nativeSource": "/BIN/BWORLD/AREAB104.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "toxicfly",
+      "name": "ToxicFly",
+      "hp": 100,
+      "ap": 10,
+      "power": 32,
+      "defense": 13,
+      "agility": 18,
+      "intelligence": 4,
+      "experience": 45,
+      "zenny": 15,
+      "steal": {
+        "name": "Twister",
+        "rateRank": 4,
+        "nativeItemId": 832
+      },
+      "drops": [
+        {
+          "name": "Antidote",
+          "rateRank": 4,
+          "nativeItemId": 11
+        }
+      ],
+      "learnableSkills": [
+        "Chlorine"
+      ],
+      "sprite": "toxicfly.png",
+      "spriteId": 21,
+      "nativeSource": "/BIN/BWORLD/AREAB088.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "trean",
+      "name": "Trean",
+      "hp": 60000,
+      "ap": 1000,
+      "power": 500,
+      "defense": 100,
+      "agility": 999,
+      "intelligence": 10,
+      "experience": 8000,
+      "zenny": 1000,
+      "steal": {
+        "name": "Berries",
+        "rateRank": 5,
+        "nativeItemId": 6
+      },
+      "drops": [
+        {
+          "name": "Nunchaku",
+          "rateRank": 4,
+          "nativeItemId": 310
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "trean.png",
+      "spriteId": 72,
+      "nativeSource": "/BIN/BWORLD/AREAB126.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "troop",
+      "name": "Troop",
+      "hp": 500,
+      "ap": 100,
+      "power": 58,
+      "defense": 45,
+      "agility": 200,
+      "intelligence": 10,
+      "experience": 200,
+      "zenny": 100,
+      "steal": {
+        "name": "Healing Herb",
+        "rateRank": 4,
+        "nativeItemId": 1
+      },
+      "drops": [
+        {
+          "name": "Glass Domino",
+          "rateRank": 2,
+          "nativeItemId": 772
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "troop.png",
+      "spriteId": 111,
+      "nativeSource": "/BIN/BWORLD/AREAB021.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "trunked",
+      "name": "Trunked",
+      "hp": 30000,
+      "ap": 10,
+      "power": 100,
+      "defense": 50,
+      "agility": 800,
+      "intelligence": 2,
+      "experience": 5000,
+      "zenny": 1000,
+      "steal": {
+        "name": "Berries",
+        "rateRank": 5,
+        "nativeItemId": 6
+      },
+      "drops": [
+        {
+          "name": "Ivory Dice",
+          "rateRank": 3,
+          "nativeItemId": 38
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "trunked.png",
+      "spriteId": 72,
+      "nativeSource": "/BIN/BWORLD/AREAB126.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "drops": [
+        {
+          "name": "Ambrosia",
+          "rateRank": 7,
+          "nativeItemId": 22
+        }
+      ],
+      "steal": {
+        "name": "Royal Armor",
+        "rateRank": 2,
+        "nativeItemId": 556
+      },
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Tyrant",
+      "hp": 60000,
+      "ap": 1000,
+      "power": 350,
+      "defense": 140,
+      "agility": 120,
+      "intelligence": 200,
+      "experience": 0,
+      "zenny": 0,
+      "spriteId": 174,
+      "key": "tyrant",
+      "nativeSource": "/BIN/BWORLD/BOSS025.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "drops": [
+        {
+          "name": "Life Shard",
+          "rateRank": 6,
+          "nativeItemId": 16
+        }
+      ],
+      "steal": null,
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Udy",
+      "hp": 1900,
+      "ap": 100,
+      "power": 64,
+      "defense": 50,
+      "agility": 48,
+      "intelligence": 40,
+      "experience": 380,
+      "zenny": 20,
+      "spriteId": 48,
+      "key": "udy",
+      "nativeSource": "/BIN/BWORLD/AREAB030.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "drops": [
+        {
+          "name": "Fire Ward",
+          "rateRank": 7,
+          "nativeItemId": 814
+        }
+      ],
+      "steal": {
+        "name": "Molotov",
+        "rateRank": 7,
+        "nativeItemId": 25
+      },
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Umadap",
+      "hp": 1200,
+      "ap": 100,
+      "power": 80,
+      "defense": 60,
+      "agility": 35,
+      "intelligence": 10,
+      "experience": 2500,
+      "zenny": 0,
+      "spriteId": 152,
+      "key": "umadap",
+      "nativeSource": "/BIN/BWORLD/BOSS018.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "key": "warder",
+      "name": "Warder",
+      "hp": 600,
+      "ap": 300,
+      "power": 200,
+      "defense": 230,
+      "agility": 15,
+      "intelligence": 130,
+      "experience": 3000,
+      "zenny": 400,
+      "steal": {
+        "name": "Angel's Vest",
+        "rateRank": 1,
+        "nativeItemId": 554
+      },
+      "drops": [
+        {
+          "name": "Spirit Ring",
+          "rateRank": 1,
+          "nativeItemId": 810
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "warder.png",
+      "spriteId": 104,
+      "nativeSource": "/BIN/BWORLD/AREAB100.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "warlok",
+      "name": "Warlok",
+      "hp": 3500,
+      "ap": 100,
+      "power": 190,
+      "defense": 90,
+      "agility": 110,
+      "intelligence": 150,
+      "experience": 2800,
+      "zenny": 650,
+      "steal": {
+        "name": "Skull Staff",
+        "rateRank": 2,
+        "nativeItemId": 298
+      },
+      "drops": [
+        {
+          "name": "PhantomDress",
+          "rateRank": 2,
+          "nativeItemId": 552
+        }
+      ],
+      "learnableSkills": [],
+      "sprite": "warlok.png",
+      "spriteId": 112,
+      "nativeSource": "/BIN/BWORLD/AREAB123.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "wizard",
+      "name": "Wizard",
+      "hp": 1800,
+      "ap": 25,
+      "power": 105,
+      "defense": 50,
+      "agility": 40,
+      "intelligence": 20,
+      "experience": 500,
+      "zenny": 400,
+      "steal": {
+        "name": "Headband",
+        "rateRank": 2,
+        "nativeItemId": 40
+      },
+      "drops": [
+        {
+          "name": "WardingStaff",
+          "rateRank": 2,
+          "nativeItemId": 294
+        }
+      ],
+      "learnableSkills": [
+        "Bad Back"
+      ],
+      "sprite": "wizard.png",
+      "spriteId": 53,
+      "nativeSource": "/BIN/BWORLD/AREAB068.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "drops": [
+        {
+          "name": "Cupid's Lyre",
+          "rateRank": 7,
+          "nativeItemId": 792
+        }
+      ],
+      "steal": {
+        "name": "Moon Tears",
+        "rateRank": 7,
+        "nativeItemId": 36
+      },
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Won-qu",
+      "hp": 32000,
+      "ap": 1000,
+      "power": 195,
+      "defense": 100,
+      "agility": 90,
+      "intelligence": 40,
+      "experience": 30000,
+      "zenny": 0,
+      "spriteId": 156,
+      "key": "won_qu",
+      "nativeSource": "/BIN/BWORLD/BOSS019.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "key": "wyd",
+      "name": "Wyd",
+      "hp": 900,
+      "ap": 34,
+      "power": 58,
+      "defense": 36,
+      "agility": 15,
+      "intelligence": 25,
+      "experience": 140,
+      "zenny": 65,
+      "steal": {
+        "name": "Berries",
+        "rateRank": 5,
+        "nativeItemId": 6
+      },
+      "drops": [
+        {
+          "name": "PointedStick",
+          "rateRank": 2,
+          "nativeItemId": 287
+        }
+      ],
+      "learnableSkills": [
+        "Eddy",
+        "Feign Swing"
+      ],
+      "sprite": "wyd.png",
+      "spriteId": 4,
+      "nativeSource": "/BIN/BWORLD/AREAB032.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "yaen",
+      "name": "Yaen",
+      "hp": 1000,
+      "ap": 100,
+      "power": 93,
+      "defense": 30,
+      "agility": 60,
+      "intelligence": 15,
+      "experience": 360,
+      "zenny": 160,
+      "steal": {
+        "name": "PoisonPowder",
+        "rateRank": 3,
+        "nativeItemId": 43
+      },
+      "drops": [
+        {
+          "name": "Antidote",
+          "rateRank": 6,
+          "nativeItemId": 11
+        }
+      ],
+      "learnableSkills": [
+        "Chlorine",
+        "Rest"
+      ],
+      "sprite": "yaen.png",
+      "spriteId": 107,
+      "nativeSource": "/BIN/BWORLD/AREAB114.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "drops": [
+        {
+          "name": "Earth Ward",
+          "rateRank": 7,
+          "nativeItemId": 817
+        }
+      ],
+      "steal": {
+        "name": "Electrode",
+        "rateRank": 7,
+        "nativeItemId": 27
+      },
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Yeleb",
+      "hp": 1200,
+      "ap": 100,
+      "power": 80,
+      "defense": 60,
+      "agility": 35,
+      "intelligence": 5,
+      "experience": 2500,
+      "zenny": 0,
+      "spriteId": 155,
+      "key": "yeleb",
+      "nativeSource": "/BIN/BWORLD/BOSS018.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "drops": [
+        {
+          "name": "Ice Punch",
+          "rateRank": 7,
+          "nativeItemId": 337
+        }
+      ],
+      "steal": {
+        "name": "Aurum",
+        "rateRank": 7,
+        "nativeItemId": 35
+      },
+      "learnableSkills": [],
+      "sprite": "",
+      "rewardsVerified": true,
+      "name": "Ymechaf",
+      "hp": 6000,
+      "ap": 100,
+      "power": 52,
+      "defense": 33,
+      "agility": 1,
+      "intelligence": 4,
+      "experience": 2000,
+      "zenny": 0,
+      "spriteId": 134,
+      "key": "ymechaf",
+      "nativeSource": "/BIN/BWORLD/BOSS006.EMI;1",
+      "skillsVerified": false
+    },
+    {
+      "key": "zaurus",
+      "name": "Zaurus",
+      "hp": 5600,
+      "ap": 100,
+      "power": 150,
+      "defense": 80,
+      "agility": 85,
+      "intelligence": 30,
+      "experience": 2000,
+      "zenny": 350,
+      "steal": {
+        "name": "Vitamin",
+        "rateRank": 4,
+        "nativeItemId": 2
+      },
+      "drops": [
+        {
+          "name": "MultiVitamin",
+          "rateRank": 2,
+          "nativeItemId": 3
+        }
+      ],
+      "learnableSkills": [
+        "Magic Ball"
+      ],
+      "sprite": "zaurus.png",
+      "spriteId": 54,
+      "nativeSource": "/BIN/BWORLD/AREAB130.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "zombie",
+      "name": "Zombie",
+      "hp": 650,
+      "ap": 0,
+      "power": 29,
+      "defense": 1,
+      "agility": 8,
+      "intelligence": 1,
+      "experience": 17,
+      "zenny": 20,
+      "steal": {
+        "name": "Bandana",
+        "rateRank": 3,
+        "nativeItemId": 769
+      },
+      "drops": [
+        {
+          "name": "Glass Domino",
+          "rateRank": 2,
+          "nativeItemId": 772
+        }
+      ],
+      "learnableSkills": [
+        "Feign Swing",
+        "Distracted"
+      ],
+      "sprite": "zombie.png",
+      "spriteId": 17,
+      "nativeSource": "/BIN/BWORLD/AREAB123.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    },
+    {
+      "key": "zombiedr",
+      "name": "ZombieDr",
+      "hp": 1800,
+      "ap": 100,
+      "power": 80,
+      "defense": 10,
+      "agility": 42,
+      "intelligence": 4,
+      "experience": 260,
+      "zenny": 90,
+      "steal": {
+        "name": "FightingRobe",
+        "rateRank": 2,
+        "nativeItemId": 536
+      },
+      "drops": [
+        {
+          "name": "Panacea",
+          "rateRank": 3,
+          "nativeItemId": 14
+        }
+      ],
+      "learnableSkills": [
+        "Feint"
+      ],
+      "sprite": "zombiedr.png",
+      "spriteId": 76,
+      "nativeSource": "/BIN/BWORLD/AREAB123.EMI;1",
+      "skillsVerified": true,
+      "rewardsVerified": true
+    }
+  ]
+}

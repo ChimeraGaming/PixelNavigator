@@ -1,0 +1,22 @@
+{
+  "romMd5": "0b1ea12c364366c69b0393e74bff864a",
+  "graphics": 4085276,
+  "palette": 4083900,
+  "frameBytes": 128,
+  "frames": 4,
+  "displayedFrame": 0,
+  "cellWidth": 16,
+  "count": 8,
+  "transparentIndex": 0,
+  "flags": [
+    2151,
+    2152,
+    2153,
+    2154,
+    2155,
+    2156,
+    2157,
+    2158
+  ],
+  "graphicsSha256": "c2ebe3333bbd88ddd8d44105eba66563f36625e162e81f345972e28ecc0e0035"
+}
